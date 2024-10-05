@@ -24,3 +24,4 @@ To use a stand arrow, right click it once to find out what stand it has. If you 
 ***
 
 ### Giving Stands to Mobs
+You can grant stands to worthy mobs 
