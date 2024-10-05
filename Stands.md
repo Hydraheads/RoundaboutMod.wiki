@@ -3,7 +3,7 @@ Test
 
 
 ***
-### Controls (Summon, Barrage, etc)
+### Controls
 To summon or de-summon your stand, press the R key by default (can be changed in the Minecraft controls menu). While your stand is summoned, on the top left corner of the screen you will see the controls for most of its moves.
 
 But many stands with humanoid bodies also have **additional moves** such as punches and barrage attacks that replace your left mouse buttons while active. 
