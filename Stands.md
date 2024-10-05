@@ -10,3 +10,5 @@ But many stands with humanoid bodies also have **additional moves** such as punc
 Left clicking / using the attack key will cause your stand to use its normal or punch attack. Right clicking / using the interact key, in most cases, will make your stand block, similar to a shield. 
 
 To use a **barrage attack**, hold right click to block and simply left click once. So long as you continue to hold block, your barrage will charge and then begin once the purple meter reaches the end.
+
+Lastly, there is a Power Inventory key which in the future will go into detail about your stand's moves, so you won't need to check the wiki for a broad overview. But for now, that key does nothing of note.
