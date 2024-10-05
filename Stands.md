@@ -21,5 +21,6 @@ Stand arrows are crafted with meteorites. Small meteors spawn on the surface of 
 Alternatively, you can get stand arrows from archaeology, and it is especially common in suspicious sand, which can sometimes even yield beetle arrows (a rare variant that is not different functionally, it just has a different look).
 
 To use a stand arrow, right click it once to find out what stand it has. If you do not like the stand, you can sneak/crouch + right click to spend 1 level of experience to get a different stand on the arrow. Once you found a stand you like, you can hold and release right click to use 15 experience levels to get the stand.
+***
 
 ### Giving Stands to Mobs
