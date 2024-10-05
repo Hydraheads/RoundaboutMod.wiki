@@ -14,6 +14,6 @@ Lastly, there is a Power Inventory key which in the future will go into detail a
 
 
 ***
-### Stand Arrows
+### Stand Arrows and Meteors
 
 In creative mode,  To get a stand arrow, you can craft it from meteorite which is found both by killing enemy stand user mobs, and by mining out small meteors that spawn on the surface of the overworld. You can also get a stand arrow from archaeology.
