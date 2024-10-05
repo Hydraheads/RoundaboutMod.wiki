@@ -4,3 +4,9 @@ Test
 
 ***
 ### Controls
+To summon or de-summon your stand, press the R key by default (can be changed in the Minecraft controls menu). While your stand is summoned, on the top left corner of the screen you will see the controls for most of its moves.
+
+But many stands with humanoid bodies also have **additional moves** such as punches and barrage attacks that replace your left mouse buttons while active. 
+Left clicking / using the attack key will cause your stand to use its normal or punch attack. Right clicking / using the interact key, in most cases, will make your stand block, similar to a shield. 
+
+To use a barrage attack, hold right click to block and simply left click once. So long as you continue to hold block, your barrage will charge and then begin once the purple meter reaches the end.
