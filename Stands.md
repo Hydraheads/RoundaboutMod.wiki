@@ -24,4 +24,11 @@ To use a stand arrow, right click it once to find out what stand it has. If you 
 ***
 
 ### Giving Stands to Mobs
-You can grant stands to worthy mobs 
+You can grant stands to worthy mobs by shooting the stand arrow from a bow, much like a regular arrow. To learn if a mob is worthy, hold the stand arrow in your hand and approach them. If they are worthy, the arrow will start vibrating, and pointing forward the closer you are to the worthy mob. Once the arrow is shot at from the bow, it will magnetize towards the worthy mob, so be careful nothing else gets hit while it homes in. Mobs have a 1/20 chance of being worthy by default. 
+
+If a mob who is not worthy is hit by a stand arrow, they will take damage overtime from the stand virus. Depending on the stand that is on the arrow, it will have an additional effect as the stand inside begins to reject its new user. For example, Star Platinum punches its rejected user. After the effect wears off, if the unworthy mob survives, the mob will not acquire a stand. Players who are without a stand or below level 15 will get stand rejections if hit by the arrow, otherwise nothing will happen to them.
+
+You can also throw a stand disc at worthy mobs, if your stand has a throw ability.
+
+### Repairing Stand Arrows
+Every time the arrow hits a mob, it loses 1 durability. Once the durability is at zero, it can be fully recharged by crafting with 1 meteorite. Alternatively, you can use an anvil and meteor ingots, but this is far less effective.
