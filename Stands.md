@@ -31,3 +31,7 @@ You can also throw a stand disc at worthy mobs, if your stand has a throw abilit
 
 ### Repairing Stand Arrows
 Every time the arrow hits a mob, it loses 1 durability. Once the durability is at zero, it can be fully recharged by crafting with 1 meteorite. Alternatively, you can use an anvil and meteor ingots, but this is far less effective.
+
+***
+### Removing and Switching stands
+If you want to change the stand you have, or go back to being without a stand, craft a stand disc from soul sand and nether quartz. Right clicking the disc will put your stand onto it. Right clicking the disc again will give you back your stand. You can also give the disc to other players.
