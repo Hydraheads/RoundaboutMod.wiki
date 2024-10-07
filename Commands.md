@@ -1,8 +1,11 @@
+# Primary Commands
+
 `/summon pig ~ ~ ~ {roundabout.isWorthy:true}`
 Use this command to spawn a worthy mob.
 
+***
 
-*** Debug Commands
+# Debug Commands
 Currently, some commands exist for debug reasons, and are only in the Fabric version of the mod (due to them being irrelevant to people not making the mod)
 
 `/drSummon`
