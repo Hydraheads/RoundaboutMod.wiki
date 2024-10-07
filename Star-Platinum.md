@@ -2,4 +2,6 @@ Star Platinum is a powerful close-ranged stand which also has the ability to pre
 
 # Moveset
 
-## Test
+## Primary Attacks
+
+## Key Attacks
