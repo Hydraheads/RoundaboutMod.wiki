@@ -6,7 +6,7 @@ Use this command to spawn a worthy mob.
 ***
 
 # Debug Commands
-Currently, some commands exist for debug reasons, and are only in the Fabric version of the mod (due to them being irrelevant to people not making the mod)
+Currently, some commands exist for debug reasons, and are only in the Fabric version of the mod (due to them being irrelevant to people not making the mod). DR stands for Debug Roundabout.
 
 `/drSummon`
 Summons a The World from a mob, making it a stand user.
