@@ -28,3 +28,22 @@ Press Z to start. This move slows you down, but after winding up, it releases an
 
 ### Impale
 Crouching and pressing Z triggers impale, letting you move at full speed when sneaking. After 1.4 seconds of pressing, you launch the attack, which inflicts good damage, knockback, and level 3 bleed. It also breaks shield. Impale is a close ranged attack with a 3 block range, so you have to get in quite close to land it. Check the white indicator in the middle of the screen to see if you are in range. Can be canceled on hit.
+
+### Dash
+Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown. Shares a cooldown with stand leap.
+
+### Stand Leap / Rebound Leap
+Crouching and pressing C stand leaps, letting you jump onto the block you are looking at if it is close enough. The move has a vertical bias, meaning you can jump much higher than you can jump far. It also negates fall damage if you land within a reasonable time frame.
+
+While in a stand leap, if you make contact with a wall and press C, you can do up to three additional stand leap wall jumps towards the direction your cursor is facing. The first of these travels pretty far, but subsequent rebounds are reduced.
+
+### Fall Bracing
+Pressing C while falling triggers fall bracing, letting you absorb a large amount of fall damage.
+
+### Vaulting
+Pressing C while in the air and facing a ledge lets you grab the ledge with your stand, pushing you above it. This is useful for climbing trees, or making risky jumps.
+
+### Time Stop
+Pressing V starts charging a Time Stop, and pressing V again (or waiting for it to fully charge) lets you stop time.
+
+In stopped time, water stops flowing, fire stops spreading, textures stop move, old particles freeze, the rain stops moving, furnaces and other tile entities stop in place, and chests only move when interacted with.
