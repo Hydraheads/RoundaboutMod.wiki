@@ -44,7 +44,7 @@ Pressing C while falling triggers fall bracing, letting you absorb a large amoun
 ### Vaulting
 Pressing C while in the air and facing a ledge lets you grab the ledge with your stand, pushing you above it. This is useful for climbing trees, or making risky jumps.
 
-## Time Stop
+### Time Stop
 Pressing V starts charging a Time Stop, and pressing V again (or waiting for it to fully charge) lets you stop time. The longer you charge the move, the more time you get, at the risk of being hit while charging and having it canceled. The more time you use in a time stop, the longer the cooldown is. 
 
 In stopped time, water stops flowing, fire stops spreading, textures stop move, old particles freeze, the rain stops moving, furnaces and other tile entities stop in place, and chests only move when interacted with. Mobs are completely immobilized, but can be moved around with the power grab. Projectiles created in a time stop slow down, and immediately stop in front of targets.
