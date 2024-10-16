@@ -13,7 +13,7 @@ Hold right click, and then left click once to start charging a barrage. It slows
 Crouch and start charging barrage to charge the kick barrage. This variation charges faster, but does not daze enemies.
 
 ## Key Attacks
-### Power Grab
+### Power Grab / Power Throw
 When facing a block, press X to grab it. This works with most blocks. You can then throw the blocks by left clicking. If you aim a block at the ground, the block is placed, so this ability is great for building. If aimed at mobs, the damage of the blocks scales to how hard they are. Certain blocks have different properties, like web blocks slowing down enemies, glass blocks inflicting bleed, and slime blocks causing greater knockback. You can Also place the blocks with X, and right click to pocket them, adding them to your inventory. This makes the move a form of silk touch, and effective at grabbing inconvenient blocks like Obsidian. In Adventure mode, it does not destroy blocks, and you cannot pocket the copies you pick up. But you can still throw copies for damage.
 
 If you are sneaking, the ability grabs your currently held item from your inventory instead. Average items are quite weak when thrown, but weapons use their power and enchants, and damage is amplified at or above critical hit level. Throwing certain items uses them (nametags, music discs on jukebox, stand discs on worthy mobs, and many more). Specific items have more damage to them, like iron nuggets which also trigger bearing shot sounds. Arrows, Snowballs, Eggs, splash potions, tridents, stand arrows etc can be thrown with different parameters than usual. Bricks break glass in survival mode.
