@@ -24,3 +24,6 @@ If you get super close to a mob, and it has your max health or less, you can pic
 Press Z, the world will float towards your cursor, on and offset in front of you. When it makes contact with a mob, it will strike them with good damage, and inflict bleed. This move can be used after a 3 hit punch combo to finish off mobs. It is also very effective for chasing down running players, and reaching mobs beyond a gap. Once the world makes contact with a block, stays out for too long, or exceeds its 10 meter range, it retracts. It also picks up speed the longer it uses the move, so you can move your cursor around to make it build momentum like a wrecking ball.
 
 If you press X while the world is using assault, it switches to block grab mode, and will ignore mobs. When it touches a block in this mode, it will pick it up, making it useful for reaching high up ores in mines.
+
+### Impale
+Crouching and pressing Z triggers impale, letting you move at full speed when sneaking. After 1.4 seconds of pressing, you launch the attack, which inflicts good damage, knockback, and level 3 bleed. It also breaks shield. Impale is a close ranged attack with a 3 block range, so you have to get in quite close to land it. Check the white indicator in the middle of the screen to see if you are in range.
