@@ -44,6 +44,10 @@ Pressing C while falling triggers fall bracing, letting you absorb a large amoun
 Pressing C while in the air and facing a ledge lets you grab the ledge with your stand, pushing you above it. This is useful for climbing trees, or making risky jumps.
 
 ### Time Stop
-Pressing V starts charging a Time Stop, and pressing V again (or waiting for it to fully charge) lets you stop time.
+Pressing V starts charging a Time Stop, and pressing V again (or waiting for it to fully charge) lets you stop time. The longer you charge the move, the more time you get, at the risk of being hit while charging and having it canceled. The more time you use in a time stop, the longer the cooldown is. 
 
 In stopped time, water stops flowing, fire stops spreading, textures stop move, old particles freeze, the rain stops moving, furnaces and other tile entities stop in place, and chests only move when interacted with.
+
+When mobs are damage in stopped time, they start to glow white to indicate how much damage you have done to them. The more hits you do and the more damage you inflict, the more white they glow. When time resumes, all of the built up damage is dealt to the mobs at once, with the "time" damage source. While you can do enough damage to kill a normal mob in stopped time, this is not the case with player, who have a damage cap, and 1 second of invulnerability after time damage is dealt. Alternatively, you can set up attacks with projectiles like knives, and when time resumes they will get hit by those. You cannot hit an opponent with knives and deal time damage at the same time, so pick one means of attacking.
+
+If you crouch and stop time, you perform Impulse Time Stop. The only difference being you only have to press the key once, so it comes out instantly, and gives you a single second of time stop. This variation is intended to help you dodge projectiles coming at you fast frame-perfect, so you can evade a skeleton arrow easily for instance.
