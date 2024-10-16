@@ -13,5 +13,8 @@ Hold right click, and then left click once to start charging a barrage. It slows
 Crouch and start charging barrage to charge the kick barrage. This variation charges faster, but does not daze enemies.
 
 ## Key Attacks
-### Power Grab
+### Power Grab / Power Throw
 When facing a block, press X to grab it. This works with most blocks. You can then throw the blocks by left clicking. If you aim a block at the ground, the block is placed, so this ability is great for building. If aimed at mobs, the damage of the blocks scales to how hard they are. Certain blocks have different properties, like web blocks slowing down enemies, glass blocks inflicting bleed, and slime blocks causing greater knockback. You can Also place the blocks with X, and right click to pocket them, adding them to your inventory. This makes the move a form of silk touch, and effective at grabbing inconvenient blocks like Obsidian. In Adventure mode, it does not destroy blocks, and you cannot pocket the copies you pick up. But you can still throw copies for damage.
+
+### Scoping and Sniping
+Pressing Z while your stand is blocking or holding something triggers scope, which zooms your camera in like a spyglass. You also gain a night vision-like effect, making it useful for mining. It has three levels that you can switch between by repeatedly pressing Z. Unlike The World, Star Platinum's Power Throw has the added property of making thrown blocks and items not lose speed or gravity for a few seconds, and you can scope while holding them. This means you can effectively snipe mobs from far away with perfect accuracy.
