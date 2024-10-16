@@ -22,3 +22,6 @@ If you get super close to a mob, and it has your max health or less, you can pic
 
 ### Scoping and Sniping
 Pressing Z while your stand is blocking or holding something triggers scope, which zooms your camera in like a spyglass. You also gain a night vision-like effect, making it useful for mining. It has three levels that you can switch between by repeatedly pressing Z. Unlike The World, Star Platinum's Power Throw has the added property of making thrown blocks and items not lose speed or gravity for a few seconds, and you can scope while holding them. This means you can effectively snipe mobs from far away with perfect accuracy.
+
+### Impale
+Crouching and pressing Z triggers impale, letting you move at full speed when sneaking. After 1.4 seconds of pressing, you launch the attack, which inflicts good damage, knockback, and level 3 bleed. It also breaks shield. Impale is a close ranged attack with a 3 block range, so you have to get in quite close to land it. Check the white indicator in the middle of the screen to see if you are in range.
