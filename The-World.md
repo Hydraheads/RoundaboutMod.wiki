@@ -23,6 +23,8 @@ If you get super close to a mob, and it has your max health or less, you can pic
 ### Assault
 Press Z, the world will float towards your cursor, on and offset in front of you. When it makes contact with a mob, it will strike them with good damage, and inflict bleed. This move can be used after a 3 hit punch combo to finish off mobs. It is also very effective for chasing down running players, and reaching mobs beyond a gap. Once the world makes contact with a block, stays out for too long, or exceeds its 10 meter range, it retracts. It also picks up speed the longer it uses the move, so you can move your cursor around to make it build momentum like a wrecking ball. Can be canceled on hit.
 
+
+
 If you press X while the world is using assault, it switches to block grab mode, and will ignore mobs. When it touches a block in this mode, it will pick it up, making it useful for reaching high up ores in mines.
 
 ### Impale
@@ -41,3 +43,16 @@ Pressing C while falling triggers fall bracing, letting you absorb a large amoun
 
 ### Vaulting
 Pressing C while in the air and facing a ledge lets you grab the ledge with your stand, pushing you above it. This is useful for climbing trees, or making risky jumps.
+
+## Time Stop
+Pressing V starts charging a Time Stop, and pressing V again (or waiting for it to fully charge) lets you stop time. The longer you charge the move, the more time you get, at the risk of being hit while charging and having it canceled. The more time you use in a time stop, the longer the cooldown is. 
+
+In stopped time, water stops flowing, fire stops spreading, textures stop move, old particles freeze, the rain stops moving, furnaces and other tile entities stop in place, and chests only move when interacted with. Mobs are completely immobilized, but can be moved around with the power grab. Projectiles created in a time stop slow down, and immediately stop in front of targets.
+
+When mobs are damaged in stopped time, they start to glow white to indicate how much damage you have done to them. The more hits you do and the more damage you inflict, the more white they glow. When time resumes, all of the built up damage is dealt to the mobs at once, with the "time" damage source. While you can do enough damage to kill a normal mob in stopped time, this is not the case with player, who have a damage cap, and 1 second of invulnerability after time damage is dealt. Alternatively, you can set up attacks with projectiles like knives, and when time resumes they will get hit by those. You cannot hit an opponent with knives when time resumes, and deal time damage at the same time, so pick one means of attacking.
+
+If you crouch and stop time, you perform Impulse Time Stop. The only difference being you only have to press the key once, so it comes out instantly, and gives you a single second of time stop. This variation is intended to help you dodge projectiles coming at you fast frame-perfect, so you can evade a skeleton arrow easily for instance.
+
+The cooldown for Time Stop is calculated by how much time you use, as well as whether or not you attack, eat, or spawn projectiles in stopped time.
+
+When Time Stop is fully charged for The World, 4 seconds are added, bringing it to a grand total of 9 seconds.
