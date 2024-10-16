@@ -9,6 +9,9 @@ Left click to throw a punch, click again or hold down click to continue a three 
 Sneak/Crouch and hold Left click to start charging the attack. Release whenever you'd like- the longer it is charged, the more damage and knockback it has. At full charge, it disables shields. Has more damage than Star Platinum's counterpart when fully charged.
 ### Barrage
 Hold right click, and then left click once to start charging a barrage. It slows you down, and if you are hit during the process it is canceled. However, once fully charged, the barrage begins. It is an extremely powerful attack that sends mobs flying at the end, and prevents them from attacking you or doing much of anything for its duration. To remain cinematic, only the last hit kills, because when mobs are at low health the other hits do a very miniscule amount of damage. Releasing right click cancels the attack as well. The cooldown depends on how much of the move you use, so cancel early to get it back faster. If you hit someone who is charging or using a barrage, you will begin to barrage clash with them, and have to time filling up the meter like a horse jump bar to win.
+
+If you press Z while Barraging with The World, it becomes a forward barrage, making The World slowly float forward detached from you. It has a maximum range of 10 blocks, and unlike Star Platinum, it deals the full damage. Be careful, because you lose the ability to maneuver it without canceling and restarting the attack.
+
 ### Kick Barrage
 Crouch and start charging barrage to charge the kick barrage. This variation charges faster, but does not daze enemies.
 
