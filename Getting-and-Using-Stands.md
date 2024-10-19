@@ -15,6 +15,8 @@ Lastly, there is a Power Inventory key which in the future will go into detail a
 
 ***
 ### Stand Arrows and Meteors
+![image](https://github.com/user-attachments/assets/955fd585-63a9-4ebd-bb83-90edb8064047)
+
 
 Stand arrows are crafted with meteorites. Small meteors spawn on the surface of the overworld, and they can be mined with an iron pickaxe. But you can also get meteorites by killing stand user mobs.
 
@@ -23,7 +25,7 @@ Alternatively, you can get stand arrows from archaeology, and it is especially c
 To use a stand arrow, right click it once to find out what stand it has. If you do not like the stand, you can sneak/crouch + right click to spend 1 level of experience to get a different stand on the arrow. Once you found a stand you like, you can hold and release right click to use 15 experience levels to get the stand.
 
 ### Giving Stands to Mobs
-![image](https://github.com/user-attachments/assets/9988965f-61b7-4aab-8803-638969bf70f1)
+![378049613-9988965f-61b7-4aab-8803-638969bf70f1](https://github.com/user-attachments/assets/0a8461c1-3476-42f7-8cc4-eb15242a8f10)
 
 You can grant stands to worthy mobs by shooting the stand arrow from a bow or crossbow, much like a regular arrow. To learn if a mob is worthy, hold the stand arrow in your hand and approach them. If they are worthy, the arrow will start vibrating, and pointing forward the closer you are to the worthy mob. Once the arrow is shot at from the bow, it will magnetize towards the worthy mob, so be careful nothing else gets hit while it homes in. Mobs have a 1/20 chance of being worthy by default, and a 1/200 chance of spawning with a stand. 
 
