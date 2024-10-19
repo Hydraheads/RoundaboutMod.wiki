@@ -24,6 +24,7 @@ To use a stand arrow, right click it once to find out what stand it has. If you 
 
 ### Giving Stands to Mobs
 ![image](https://github.com/user-attachments/assets/9988965f-61b7-4aab-8803-638969bf70f1)
+
 You can grant stands to worthy mobs by shooting the stand arrow from a bow or crossbow, much like a regular arrow. To learn if a mob is worthy, hold the stand arrow in your hand and approach them. If they are worthy, the arrow will start vibrating, and pointing forward the closer you are to the worthy mob. Once the arrow is shot at from the bow, it will magnetize towards the worthy mob, so be careful nothing else gets hit while it homes in. Mobs have a 1/20 chance of being worthy by default, and a 1/200 chance of spawning with a stand. 
 
 Stand User mobs use the abilities of the stand, sometimes differently depending on the mob. Peaceful mobs become neutral when they have a stand, and villagers will de-summon their stand and flee if their health gets low.
