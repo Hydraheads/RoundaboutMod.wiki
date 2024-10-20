@@ -1,6 +1,6 @@
 # Crafting
 ![GlaiveRecipe](https://github.com/user-attachments/assets/470607b9-e554-42df-aad0-925199fbceaf)
-![NetheriteGlaiveSmithing](https://github.com/user-attachments/assets/f0bfb2b2-e37c-41b9-9f34-b5721bde8361)
+![NetheriteGlaiveSmithing](https://github.com/user-attachments/assets/47ba89b3-3bc2-40d1-b23a-cc87bba88665)
 # Properties
 Glaives are a class of melee weapons that fall between swords and axes in speed and damage. In addition to normal left-click attacks, glaives can be charged with right-click to perform a strong attack that deals approximately double damage and causes the target to [bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed).
 
