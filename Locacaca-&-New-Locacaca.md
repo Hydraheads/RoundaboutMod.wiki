@@ -13,6 +13,8 @@ Petrification Effects:
 * Arm (Nondominant): Prevents use of offhand items.
 * Leg: Player walks 18% slower.
 
+If you switch your dominant hand in skin settings, you can effectively switch arm curses.
+
 ## How to Obtain
 Locacaca can be found growing in Jungle biomes and Locacaca Pits can be found in Shipwreck structure chests. Locacaca Pits can be planted in any dirt variant to grow a Locacaca plant and, once fully grown, can be repeatedly harvested similar to Sweet Berry Bushes. Locacaca Pits can be crafted from Locacaca.
 
@@ -29,6 +31,8 @@ Petrification Transfer Effects (On mobs):
 * Heart: 40 Damage
 * Arm: 20 Damage + Mining Fatigue
 * Leg: 20 Damage + Slowness
+
+If two players are fusing, and the one who is not eating the New Locacaca has a curse already, the exchange will instead switch curses between players.
 
 ## How to Obtain
 Breaking a fully-grown Locacaca plant causes 1 Locacaca Branch to drop. Locacaca Branches can be planted onto cactus to create a New Locacaca plant. Upon growing to full size, New Locacaca plants transform their cactus into a Rooted Cactus and will grow New Locacaca that can be repeatedly harvested, similar to Sweet Berry Bushes and normal Locacaca plants.
