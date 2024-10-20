@@ -1,5 +1,8 @@
 # Locacaca
-![Locacaca](https://github.com/user-attachments/assets/1d5f0f26-eb27-450c-9564-9aa21f714d23)
+![LocacacaPit](https://github.com/user-attachments/assets/c39c2a60-1f55-4900-a5f7-ad0f946b26f7)
+![LocacacaGrowth](https://github.com/user-attachments/assets/7f78ceca-2993-41f3-9c43-f48e875abcac)
+![Locacaca](https://github.com/user-attachments/assets/a8dfa30c-e773-4b3b-9155-355fb7f15cfd)
+
 ## Properties
 Locacaca are a food item that fully heals the player in exchange for transforming a random part of the player's body to stone. Once a player has been turned to stone, any Locacaca eaten will cure the petrified part instead of healing the player and will petrify a new body part. Petrification is cured on death or can be transferred to another nearby player or mob by eating a New Locacaca.
 
