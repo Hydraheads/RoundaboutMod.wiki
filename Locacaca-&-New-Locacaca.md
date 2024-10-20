@@ -2,7 +2,6 @@
 ![LocacacaPit](https://github.com/user-attachments/assets/3eb6a77a-f65e-4179-a713-fdbbadcfedb9)
 ![LocacacaGrowth](https://github.com/user-attachments/assets/da5e94ba-5dd5-4b1a-82a1-53ba1a63af90)
 ![Locacaca](https://github.com/user-attachments/assets/5f46b909-5b33-4a9f-b0ad-6c771ad4996b)
-
 ## Properties
 Locacaca are a food item that fully heals the player in exchange for transforming a random part of the player's body to stone. Once a player has been turned to stone, any Locacaca eaten will cure the petrified part instead of healing the player and will petrify a new body part. Petrification is cured on death or can be transferred to another nearby player or mob by eating a New Locacaca.
 
@@ -18,7 +17,9 @@ Petrification Effects:
 Locacaca can be found growing in Jungle biomes and Locacaca Pits can be found in Shipwreck structure chests. Locacaca Pits can be planted in any dirt variant to grow a Locacaca plant and, once fully grown, can be repeatedly harvested similar to Sweet Berry Bushes. Locacaca Pits can be crafted from Locacaca.
 
 # New Locacaca
-![NewLocacaca](https://github.com/user-attachments/assets/2412bbef-d44c-43fe-b7ae-bb3b4301ad14)
+![LocacacaBranch](https://github.com/user-attachments/assets/cb2324a4-8c36-4d58-b5a1-c8d39f8736d1)
+![NewLocacacaGrowth](https://github.com/user-attachments/assets/0303b934-eac4-4e0a-9ee3-7906ebf35b2c)
+![NewLocacaca](https://github.com/user-attachments/assets/f190d09b-edd0-4959-bd0e-1d75076b62b8)
 ## Properties
 New Locacaca are a food item that fully heals the player in exchange for transferring the damage to a nearby player or mob. If the user is has been petrified by eating a Locacaca, eating a New Locacaca will transfer the petrification to a nearby player or mob instead of healing the user. Transferred petrification is translated to heavy damage and a corresponding effect when transferred to mobs.
 
