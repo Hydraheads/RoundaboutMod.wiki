@@ -7,11 +7,11 @@ Locacaca are a food item that fully heals the player in exchange for transformin
 
 Petrification Effects:
 * Head: Applies a visual overlay, similar to a Pumpkin, decreasing effective field of view.
-* Chest: Drown 4x Faster (Not including TW's air tanks)
+* Chest: Drown 4x Faster (Not including TW's air tanks), and walk 15% slower.
 * Heart: Take 1 damage per second. Heart texture in HUD is modified.
 * Arm (Dominant): Reduced melee and mining speed.
 * Arm (Nondominant): Prevents use of offhand items.
-* Leg: Player walks 20% slower.
+* Leg: Player walks 18% slower.
 
 ## How to Obtain
 Locacaca can be found growing in Jungle biomes and Locacaca Pits can be found in Shipwreck structure chests. Locacaca Pits can be planted in any dirt variant to grow a Locacaca plant and, once fully grown, can be repeatedly harvested similar to Sweet Berry Bushes. Locacaca Pits can be crafted from Locacaca.
