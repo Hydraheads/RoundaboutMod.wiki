@@ -17,9 +17,9 @@ Petrification Effects:
 Locacaca can be found growing in Jungle biomes and Locacaca Pits can be found in Shipwreck structure chests. Locacaca Pits can be planted in any dirt variant to grow a Locacaca plant and, once fully grown, can be repeatedly harvested similar to Sweet Berry Bushes. Locacaca Pits can be crafted from Locacaca.
 
 # New Locacaca
-![LocacacaBranch](https://github.com/user-attachments/assets/a2455a66-eef0-4e4e-b32b-a37b2ed42410)
-![NewLocacacaGrowth](https://github.com/user-attachments/assets/185562d0-2904-4139-8d8f-d3c0bd4b7628)
-![NewLocacaca](https://github.com/user-attachments/assets/10bba5fb-2824-4ff9-830b-8940d984ecdd)
+![LocacacaBranch](https://github.com/user-attachments/assets/0f996ff0-3f3c-4932-87ec-3db28f3fac0f)
+![NewLocacacaGrowth](https://github.com/user-attachments/assets/5f209528-126f-49b8-a099-6031f2614c2c)
+![NewLocacaca](https://github.com/user-attachments/assets/a29a3c04-30bf-4b51-983e-c35549ce315d)
 ## Properties
 New Locacaca are a food item that fully heals the player in exchange for transferring the damage to a nearby player or mob. If the user is has been petrified by eating a Locacaca, eating a New Locacaca will transfer the petrification to a nearby player or mob instead of healing the user. Transferred petrification is translated to heavy damage and a corresponding effect when transferred to mobs.
 
