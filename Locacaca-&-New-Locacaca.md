@@ -12,7 +12,7 @@ Petrification Effects:
 * Leg: Player walks 20% slower.
 
 ## How to Obtain
-Locacaca can be found growing in Jungle biomes and Locacaca Pits can be found in Shipwreck structure chests. Locacaca Pits can be planted in any dirt variant to grow a Locacaca plant and, once fully grown, can be repeatedly harvested similar to Sweet Berry Bushes. Additional Locacaca Pits can be crafted from Locacaca.
+Locacaca can be found growing in Jungle biomes and Locacaca Pits can be found in Shipwreck structure chests. Locacaca Pits can be planted in any dirt variant to grow a Locacaca plant and, once fully grown, can be repeatedly harvested similar to Sweet Berry Bushes. Locacaca Pits can be crafted from Locacaca.
 
 # New Locacaca
 ![NewLocacaca](https://github.com/user-attachments/assets/2412bbef-d44c-43fe-b7ae-bb3b4301ad14)
