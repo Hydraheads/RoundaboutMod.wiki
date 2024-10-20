@@ -1,7 +1,7 @@
 # Primary Commands
 
 ## Gamerule Commands
-`/gamerule roundaboutStandGriefing` - If turned off, prevents stands or their abilities (ex: block grab) from affecting placed blocks.<br/>
+`/gamerule roundaboutStandGriefing` - If turned off, prevents stands or their abilities (ex: block grab) from affecting blocks.<br/>
 
 `/gamerule roundaboutMobGrabbing` - If turned off, Star Platinum and The World become unable to grab mobs.<br/>
 
