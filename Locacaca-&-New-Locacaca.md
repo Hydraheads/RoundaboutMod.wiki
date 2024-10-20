@@ -32,7 +32,7 @@ Petrification Transfer Effects (On mobs):
 * Arm: 20 Damage + Mining Fatigue
 * Leg: 20 Damage + Slowness
 
-If two players are fusing, and the one who is not eating the New Locacaca has a curse already, the exchange will instead switch curses between players.
+If two players are fusing parts together via eating a new Locacaca, and the one who is not eating the fruit has a curse already, the exchange will instead switch curses between the players.
 
 ## How to Obtain
 Breaking a fully-grown Locacaca plant causes 1 Locacaca Branch to drop. Locacaca Branches can be planted onto cactus to create a New Locacaca plant. Upon growing to full size, New Locacaca plants transform their cactus into a Rooted Cactus and will grow New Locacaca that can be repeatedly harvested, similar to Sweet Berry Bushes and normal Locacaca plants.
