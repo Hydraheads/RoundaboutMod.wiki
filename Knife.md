@@ -5,6 +5,6 @@
 ![RecipeKnives](https://github.com/user-attachments/assets/53a5cf70-9766-437a-aa3f-0b5ab5d552c8)
 
 # Properties
-Knives are mid-range single-use throwing weapons that deal 4 damage and inflict [bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) on impact. 4 knives can be crafted together to create a bundle that can be thrown quickly but with less precision. 
+Knives are mid-range single-use throwing weapons that deal 4 damage and inflict [bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) for 20 seconds on impact. 4 knives can be crafted together to create a bundle that can be thrown quickly but with less precision. 
 
 A maximum of 12 consumable throwing weapons (including Knives and [Matches](https://github.com/Hydraheads/RoundaboutMod/wiki/Match)) can strike an entity in a given moment with any additional thrown items passing though without dealing damage. Like arrows, any knives that fail to deal damage can be picked up and reused.
