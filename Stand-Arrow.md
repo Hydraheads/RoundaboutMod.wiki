@@ -23,10 +23,10 @@ Worthiness determines if a player or mob can obtain a stand by using a Stand Arr
 Functions identically to ordinary Stand Arrows.
 
 ## How to Obtain
-Archaeology - Use a Brush on Suspicious Sand [or Suspicious Gravel?] in [INS LOCATION].
+Archaeology - Use a Brush on Suspicious Sand [or Suspicious Gravel?] in [INSERT LOCATION].
 
 # Worthiness Arrow (Creative Mode Item)
 ![WorthinessArrow](https://github.com/user-attachments/assets/459f7869-7b7c-4fd1-937f-d050b5523315)
 
 ## Properties
-Worthiness arrows are obtained through the Creative Mode inventory. Unworthy mobs shot by a Worthiness Arrow become worthy, and, if shot in Creative Mode, Worthy or Stand-user mobs become unworthy if shot.
+Worthiness arrows are obtained through the Creative Mode inventory. Unworthy mobs shot by a Worthiness Arrow become worthy, and, if fired by a player in Creative Mode, worthy or Stand-user mobs become unworthy if shot.
