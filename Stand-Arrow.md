@@ -6,7 +6,7 @@
 ## Properties
 Stands Arrows are tools crafted from [Ancient Meteorite Ingots](https://github.com/Hydraheads/RoundaboutMod/wiki/Ancient-Meteor#ancient-meteorite-ingot) that are used to grant stands to worthy players or mobs. 
 
-The stand granted by a Stand Arrow can be identified by right-clicking the arrow. Once an arrow has been identified, shift-right-clicking while holding the arrow will reroll the stand using 1 level of experience. Holding right-click with a stand arrow will use it on yourself, consuming 15 levels of experience to obtain the stand listed. Stand Arrows can also be fired using a bow or crossbow or thrown by some stands to grant stands to worthy mobs or players. Arrows home-in on worthy targets when thrown or fired.
+The stand granted by a Stand Arrow can be identified by right-clicking the arrow. Once an arrow has been identified, shift-right-clicking while holding the arrow will reroll the stand using 1 level of experience. Holding right-click with a stand arrow will use it on yourself, consuming 15 levels of experience to obtain the stand listed. Stand Arrows can also be fired using a bow or crossbow or thrown by some stands to grant stands to worthy mobs or players. Stand Arrows home-in on worthy targets when thrown or fired.
 
 Stand arrows have 5 uses before they must be repaired by combining the arrow with an [Ancient Meteorite](https://github.com/Hydraheads/RoundaboutMod/wiki/Ancient-Meteor#ancient-meteorite) in the crafting interface.
 
