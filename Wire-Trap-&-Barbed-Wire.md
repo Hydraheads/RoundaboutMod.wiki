@@ -1,0 +1,14 @@
+# Wire Trap
+![WireTrap](https://github.com/user-attachments/assets/40929d85-a686-4576-a019-2e95b28a19ef)
+
+Wire Traps are placeable damaging blocks that deal damage and inflict 10 seconds of [bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) when moved through, dealing more damage the faster the target moves. Wire Traps deal less damage than Barbed Wire Traps, but are cheaper and harder to detect.
+
+# Barbed Wire Trap
+![BarbedWireTrap](https://github.com/user-attachments/assets/799409ad-774a-4132-b7c8-031910197408)
+
+Barbed Wire Traps are placeable damaging blocks that deal damage and inflict 10 seconds of [bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) when moved through, dealing more damage the faster the target moves. Barbed Wire Traps deal more damage than Wire Traps, but are more expensive and easier to detect.
+
+# Barbed Wire Bunch
+![BarbedWireBundle](https://github.com/user-attachments/assets/6a75eed7-7343-4e49-8c1b-de16e5ef5d6f)
+
+Barbed Wire Bunches are placeable damaging blocks that deal damage and inflict 10 seconds of [bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) when in contact with a target, dealing more damage the faster the target moves. Unlike Barbed Wire Traps, Barbed Wire Bunches will continue to hurt non-moving targets, but damage can still be negated by crouching.
