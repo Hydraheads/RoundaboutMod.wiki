@@ -1,4 +1,3 @@
-# Crafting
 ![GlaiveRecipe](https://github.com/user-attachments/assets/470607b9-e554-42df-aad0-925199fbceaf)
 ![NetheriteGlaiveSmithing](https://github.com/user-attachments/assets/47ba89b3-3bc2-40d1-b23a-cc87bba88665)
 # Properties
