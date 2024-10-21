@@ -1,0 +1,2 @@
+# Properties
+Matches are short-ranged throwing weapons that can be used to light Gasoline, TNT, and TNT Minecarts at a distance. 4 Matches can be crafted together to create a bundle that can be thrown quickly but with less precision. Up to 12 Matches (and Knives) can strike an entity in a given moment, dealing a maximum total of 48 damage.
