@@ -1,0 +1,18 @@
+# Obtaining Stands
+To obtain a stand, a player must use or shot by a [Stand Arrow](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Arrow) while having at least 15 levels of experience. 
+
+The stand contained by a Stand Arrow is randomized upon its creation or use and is initially not listed on the item, but can be identified by right-clicking. The stand contained in a Stand Arrow can be randomized by shift-right-clicking with the arrow at the cost of 1 experience level. Stand Arrows can be used by holding right-click, firing them from a bow/crossbow, or throwing them using a stand.
+## Stand-user Mobs
+There is a 1/200 chance for mobs to spawn as natural stand users and a 1/20 chance for spawned mobs to be worthy of acquiring a stand from a Stand Arrow. Worthy mobs behave normally, but will attract fired Stand Arrows and cause held Stand Arrows to vibrate when nearby. Stand-user mobs have altered behavior, becoming neutral if normally passive and using their stand in varying ways dependent on the kind of mob.
+### Mob Stand-user Behavior Types
+#### Generic Mobs
+Most mobs behave largely as-normal after becoming stand users and will only use generalized attacks or a single special ability. Gravity between stand users causes all stand user mobs to have the slight tendency to occasionally walk towards other stand-users within a range.
+#### Creepers
+Creepers have unique behavior dependent on the stand they possess:
+* Star Platinum - The Creeper will only use the Inhale move, making it harder for targets to escape their explosion.
+* The World - The Creeper will only use Time-stop, making them more unpredictable and harder to evade.
+#### Villagers
+Villagers with stands use the majority of their stands' movesets, will attack Zombies and Pillagers on sight, and have solidarity with other villagers, becoming hostile toward players that attack them. When a Stand-user villager reaches 7 health, it will unsummon its stand and become passive, fleeing from zombies and pillagers as normal. A villager damaged into becoming passive will regain their Stand-user behavior once they reach 13 health or more.
+# Using Stands
+# Changing Stands
+The player's current stand can be removed and stored by using a Stand Disc. Using a Stand Disc containing a stand can be used to reobtain it, ejecting any stand currently possessed as a disc.
