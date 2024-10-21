@@ -9,6 +9,8 @@
 
 `/gamerule roundaboutSpawnStandUserMobs` - If turned off, stand user mobs will no longer spawn naturally.<br/>
 
+`/gamerule roundaboutStandRedstoneInterference` - If turned off, prevents stands from interacting with levers, doors, buttons, fence gates, and trapdoors.<br/>
+
 ## General Commands
 `/summon pig ~ ~ ~ {roundabout.isWorthy:true}` - Use this command to spawn a worthy mob.<br/>
 ***
