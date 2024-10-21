@@ -5,6 +5,6 @@
 ![RecipeMatchBundle](https://github.com/user-attachments/assets/6952f205-9ead-4695-9bee-a03b592fe288)
 
 # Properties
-Matches are short-ranged throwing weapons that deal 2 damage and can be used to light Gasoline, TNT, and Minecart with TNT at a distance. 4 Matches can be crafted together to create a bundle that can be thrown quickly but with less precision.
+Matches are short-ranged throwing weapons that deal 2 fire damage and can be used to light Gasoline, TNT, and Minecart with TNT at a distance. 4 Matches can be crafted together to create a bundle that can be thrown quickly but with less precision. Since Matches deal fire damage, fire protection and fire resistance reduce or negate its damage.
 
 A maximum of 12 consumable throwing weapons (including Matches and [Knives](https://github.com/Hydraheads/RoundaboutMod/wiki/Knife)) can strike an entity in a given moment with any additional thrown items passing though without dealing damage.
