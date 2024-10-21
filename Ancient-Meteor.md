@@ -7,7 +7,7 @@ Ancient Meteor is an ore found in uncommon, naturally-generating Meteor Site str
 # Ancient Meteorite
 ![AncientMeteorite](https://github.com/user-attachments/assets/42acdd12-4d73-41ba-b5be-a0f06cb16905)
 
-Ancient Meteorite is the raw ore form of Ancient Meteorite. It can be smelted into Ancient Meteorite Ingots or combined directly in a Crafting Table to repair [Stand Arrows](https://github.com/Hydraheads/RoundaboutMod/wiki/Getting-and-Using-Stands#stand-arrows-and-meteors). In addition to mining Ancient Meteor blocks, Ancient Meteorite can be dropped upon killing a stand-user mob.
+Ancient Meteorite is the raw ore form of Ancient Meteor and is dropped from slain stand-user mobs. It can be smelted into Ancient Meteorite Ingots or combined directly in a Crafting Table to repair [Stand Arrows](https://github.com/Hydraheads/RoundaboutMod/wiki/Getting-and-Using-Stands#stand-arrows-and-meteors).
 
 # Ancient Meteorite Ingot
 ![MeteoriteIngot](https://github.com/user-attachments/assets/b303036d-6d57-41cc-83d6-1ba96b1b6aaa)
