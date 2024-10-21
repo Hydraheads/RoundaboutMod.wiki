@@ -1,5 +1,5 @@
 # Smithing Recipe
-"Luck Upgrade" Smithing Templates can be obtained from Village Weaponsmith chests.
+"Luck Upgrade" Smithing Templates can be found in village weaponsmith chests.
 
 ![LuckSwordSmithing](https://github.com/user-attachments/assets/4013ba3e-ea94-4209-a868-e187ac37a87b)
 ![LuckTemplateCraft](https://github.com/user-attachments/assets/4d057a83-1a5e-4f11-a576-b2e2cf79efe6)
