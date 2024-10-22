@@ -24,14 +24,14 @@ If you are sneaking, the ability grabs your currently held item from your invent
 If you get super close to a mob, and it has your max health or less, you can pick it up. Right clicking places them, left clicking throws them. Neutral mobs don't like being picked up, and hostile mobs will break out eventually as well. Players need to hold sneak to break free, and taking/dealing damage can free them. Mobs can be picked up and moved in stopped time, down a staircase or otherwise. If you throw a mob that is small enough (such as a chicken, dog, pig, or baby zombie), it will spin around and deal colission damage.
 
 ### Assault
-Press Z, the world will float towards your cursor, on and offset in front of you. When it makes contact with a mob, it will strike them with good damage, and inflict bleed. This move can be used after a 3 hit punch combo to finish off mobs. It is also very effective for chasing down running players, and reaching mobs beyond a gap. Once the world makes contact with a block, stays out for too long, or exceeds its 10 meter range, it retracts. It also picks up speed the longer it uses the move, so you can move your cursor around to make it build momentum like a wrecking ball. Can be canceled on hit.
+Press Z, the world will float towards your cursor, on and offset in front of you. When it makes contact with a mob, it will strike them with good damage, and inflict [Bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) 1. This move can be used after a 3 hit punch combo to finish off mobs. It is also very effective for chasing down running players, and reaching mobs beyond a gap. Once the world makes contact with a block, stays out for too long, or exceeds its 10 meter range, it retracts. It also picks up speed the longer it uses the move, so you can move your cursor around to make it build momentum like a wrecking ball. Can be canceled on hit.
 
 
 
 If you press X while the world is using assault, it switches to block grab mode, and will ignore mobs. When it touches a block in this mode, it will pick it up, making it useful for reaching high up ores in mines.
 
 ### Impale
-Crouching and pressing Z triggers impale, letting you move at full speed when sneaking. After 1.4 seconds of pressing, you launch the attack, which inflicts good damage, knockback, and level 3 bleed. It also breaks shield. Impale is a close ranged attack with a 3 block range, so you have to get in quite close to land it. Check the white indicator in the middle of the screen to see if you are in range. Can be canceled on hit.
+Crouching and pressing Z triggers impale, letting you move at full speed when sneaking. After 1.4 seconds of pressing, you launch the attack, which inflicts good damage, knockback, and [Bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) 2. It also breaks shield. Impale is a close ranged attack with a 3 block range, so you have to get in quite close to land it. Check the white indicator in the middle of the screen to see if you are in range. Can be canceled on hit.
 
 ### Dash
 Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown. Shares a cooldown with stand leap.
