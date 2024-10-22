@@ -1,7 +1,7 @@
 # Bleed
 ![EffectBleed](https://github.com/user-attachments/assets/e7f59907-4ef1-49ad-8c30-6609fd6662c1)
 
-The Bleed effect doubles the saturation cost of healing, causing food to result in less healing overall and reducing the speed at which the player can recover. Bleed is inflicted by [Glaive](https://github.com/Hydraheads/RoundaboutMod/wiki/Glaives) charged-attacks, Knives, Wire Traps, Barbed Wire Traps, Barbed Wire Bunches, and thrown Scissors. It is also inflicted by some stand attacks.
+The Bleed effect reduces the amount of healing that players get from saturation/eating food. At Level 1, you get 50% less healing from food. At Level 2, 75%. And at level 3, 100%. Bleed is inflicted by [Glaive](https://github.com/Hydraheads/RoundaboutMod/wiki/Glaives) charged-attacks, Knives, Wire Traps, Barbed Wire Traps, Barbed Wire Bunches, and thrown Scissors. It is also inflicted by some stand attacks.
 
 # Hex
 ![EffectHex](https://github.com/user-attachments/assets/6d36e097-7987-4672-8736-efa8917c995d)
