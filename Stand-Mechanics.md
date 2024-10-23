@@ -26,4 +26,6 @@ Villagers with stands use the majority of their stands' movesets, will attack Zo
 ![StandDiscCraft](https://github.com/user-attachments/assets/c6d7c954-ef48-4d56-9d78-52c168752993)
 ![StandDiscSP](https://github.com/user-attachments/assets/b3806daf-a759-4fae-a6d0-1e5a324c6cbe)
 ![StandDiscTW](https://github.com/user-attachments/assets/8b1010f8-bbdb-449e-8092-cbd32b255069)  
-The player's current stand can be removed and stored by using a Stand Disc. Using a Stand Disc containing a stand can be used to reobtain it, ejecting any stand currently possessed as a disc. Stand Discs can be thrown into worthy mobs to grant them the contained stand, but this method cannot replace or remove the stand of a stand-user.
+The player's current stand can be removed and stored by using a Stand Disc. Using a Stand Disc containing a stand can be used to reobtain it, ejecting any stand currently possessed as a disc.
+
+Stand Discs can be thrown into worthy mobs to grant them the contained stand, but this method cannot replace or remove the stand of a stand-user.
