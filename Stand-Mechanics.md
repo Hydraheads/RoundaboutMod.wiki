@@ -1,3 +1,5 @@
+Stands are a central power system within the world of _JoJo's Bizarre Adventure_ and _Roundabout: the JoJo Mod_ that represents the fighting spirit of their users and grant them supernatural abilities. Stands can only be seen by stand-users and their attacks bypass armor and defensive enchantments entirely.
+
 # Obtaining Stands
 ![StandArrowCraft](https://github.com/user-attachments/assets/59b28fd6-80b3-49f0-860b-bfecb1666dfb)  
 To obtain a stand, a player must use or shot by a [Stand Arrow](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Arrow) while having at least 15 levels of experience. 
