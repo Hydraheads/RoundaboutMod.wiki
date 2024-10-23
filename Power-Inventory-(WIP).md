@@ -1,0 +1,1 @@
+The Power Inventory is a menu opened with the "Y" key by default. The Power Inventory contains a character panel featuring the current stand summoned by the player.
