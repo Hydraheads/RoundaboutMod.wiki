@@ -1,8 +1,11 @@
 # Obtaining Stands
+![StandArrowCraft](https://github.com/user-attachments/assets/59b28fd6-80b3-49f0-860b-bfecb1666dfb)  
 To obtain a stand, a player must use or shot by a [Stand Arrow](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Arrow) while having at least 15 levels of experience. 
 
 The stand contained by a Stand Arrow is randomized upon its creation or use and is initially not listed on the item, but can be identified by right-clicking. The stand contained in a Stand Arrow can be randomized by shift-right-clicking with the arrow at the cost of 1 experience level. Stand Arrows can be used by holding right-click, firing them from a bow/crossbow, or throwing them using a stand.
 ## Stand-user Mobs
+![ArrowVibrate](https://github.com/user-attachments/assets/96905d70-4b8d-49de-b863-54f22442b448)
+![StandUserMob](https://github.com/user-attachments/assets/59aae1e8-2246-4d0c-8273-0c690ddb851c)  
 There is a 1/200 chance for mobs to spawn as natural stand users and a 1/20 chance for spawned mobs to be worthy of acquiring a stand from a Stand Arrow. Worthy mobs behave normally, but will attract fired Stand Arrows and cause held Stand Arrows to vibrate when nearby. Stand-user mobs have altered behavior, becoming neutral if normally passive and using their stand in varying ways dependent on the kind of mob.
 ### Mob Stand-user Behavior Types
 #### Generic Mobs
