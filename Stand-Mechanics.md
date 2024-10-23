@@ -14,5 +14,7 @@ Creepers have unique behavior dependent on the stand they possess:
 #### Villagers
 Villagers with stands use the majority of their stands' movesets, will attack Zombies and Pillagers on sight, and have solidarity with other villagers, becoming hostile toward players that attack them. When a Stand-user villager reaches 7 health, it will unsummon its stand and become passive, fleeing from zombies and pillagers as normal. A villager damaged into becoming passive will regain their Stand-user behavior once they reach 13 health or more.
 # Using Stands
+![SPAbilities](https://github.com/user-attachments/assets/e0293c3f-36d8-4722-90a9-acc5551882bd)
+
 # Changing Stands
 The player's current stand can be removed and stored by using a Stand Disc. Using a Stand Disc containing a stand can be used to reobtain it, ejecting any stand currently possessed as a disc.
