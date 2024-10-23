@@ -8,7 +8,7 @@ The stand contained by a Stand Arrow is randomized upon its creation or use and 
 ![StandUserMob](https://github.com/user-attachments/assets/59aae1e8-2246-4d0c-8273-0c690ddb851c)  
 There is a 1/20 chance for spawned mobs to be worthy of acquiring a stand from a Stand Arrow and a 1/200 chance for mobs to spawn as natural stand users. Worthy mobs behave normally, but will attract fired Stand Arrows and cause held Stand Arrows to vibrate when nearby. Stand-user mobs have altered behavior, becoming neutral if normally passive and using their stand in varying ways dependent on the kind of mob.
 
-Natural Stand-user mobs
+Natural Stand-user monsters drop at least 1 [Ancient Meteorite](https://github.com/Hydraheads/RoundaboutMod/wiki/Ancient-Meteor#ancient-meteorite).
 ### Mob Stand-user Behavior Types
 #### Generic Mobs
 Most mobs behave largely as-normal after becoming stand users and will only use generalized attacks or a single special ability. Gravity between stand users causes all stand user mobs to have the slight tendency to occasionally walk towards other stand-users within a range.
