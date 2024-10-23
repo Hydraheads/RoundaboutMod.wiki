@@ -1,4 +1,4 @@
-Stands are a central power system within the world of _JoJo's Bizarre Adventure_ and _Roundabout: the JoJo Mod_ that represents the fighting spirit of their users and grant them supernatural abilities. Stands can only be seen by stand-users and their attacks bypass armor and defensive enchantments entirely.
+Stands are a central power system within the world of _JoJo's Bizarre Adventure_ and _Roundabout: the JoJo Mod_ that represents the fighting spirit of their users and grant them supernatural abilities. Stands can only be seen by stand-users and their attacks bypass armor and defensive enchantments entirely. 
 
 # Obtaining Stands
 ![StandArrowCraft](https://github.com/user-attachments/assets/59b28fd6-80b3-49f0-860b-bfecb1666dfb)  
@@ -21,7 +21,8 @@ Creepers have unique behavior dependent on the stand they possess:
 #### Villagers
 Villagers with stands use the majority of their stands' movesets, will attack Zombies and Pillagers on sight, and have solidarity with other villagers, becoming hostile toward players that attack them. When a Stand-user villager reaches 7 health, it will unsummon its stand and become passive, fleeing from zombies and pillagers as normal. A villager damaged into becoming passive will regain their Stand-user behavior once they reach 13 health or more.
 # Using Stands
-![SPAbilities](https://github.com/user-attachments/assets/d3f7a510-2c5d-41b2-b827-b35f3d646737)
+![SPAbilities](https://github.com/user-attachments/assets/d3f7a510-2c5d-41b2-b827-b35f3d646737)  
+Once obtained, a stand can be summoned and desummoned by pressing "R" by default. Upon summoning a stand, its abilities will appear in the upper-left corner of the screen. Specific details of your current stand, its moves, and its appearance can be found in the [Power Inventory](https://github.com/Hydraheads/RoundaboutMod/wiki/Power-Inventory-(WIP)).
 
 # Changing Stands
 ![StandDisc](https://github.com/user-attachments/assets/1edc43b5-ee57-467c-b340-8fe9fdcc1823)
