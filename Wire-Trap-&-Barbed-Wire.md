@@ -1,7 +1,7 @@
 # Wire Trap
 ![WireTrap](https://github.com/user-attachments/assets/40929d85-a686-4576-a019-2e95b28a19ef)
 
-Wire Traps are placeable damaging blocks that deal damage and inflict 10 seconds of [bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) when moved through, dealing more damage the faster the target moves. Wire Traps deal less damage than Barbed Wire Traps, but are cheaper and harder to detect. Wire Traps can be walked through safely by crouching.
+Wire Traps are placeable damaging blocks that deal damage and inflict 10 seconds of [Bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) 1 when moved through, dealing more damage the faster the target moves. Wire Traps deal less damage than Barbed Wire Traps, but are cheaper and harder to detect. Wire Traps can be walked through safely by crouching.
 
 If holding a Wire Trap, Wire Traps' selection hitboxes are enlarged to facilitate easy placement.
 
