@@ -6,7 +6,9 @@ The stand contained by a Stand Arrow is randomized upon its creation or use and 
 ## Stand-user Mobs
 ![ArrowVibrate](https://github.com/user-attachments/assets/96905d70-4b8d-49de-b863-54f22442b448)
 ![StandUserMob](https://github.com/user-attachments/assets/59aae1e8-2246-4d0c-8273-0c690ddb851c)  
-There is a 1/200 chance for mobs to spawn as natural stand users and a 1/20 chance for spawned mobs to be worthy of acquiring a stand from a Stand Arrow. Worthy mobs behave normally, but will attract fired Stand Arrows and cause held Stand Arrows to vibrate when nearby. Stand-user mobs have altered behavior, becoming neutral if normally passive and using their stand in varying ways dependent on the kind of mob.
+There is a 1/20 chance for spawned mobs to be worthy of acquiring a stand from a Stand Arrow and a 1/200 chance for mobs to spawn as natural stand users. Worthy mobs behave normally, but will attract fired Stand Arrows and cause held Stand Arrows to vibrate when nearby. Stand-user mobs have altered behavior, becoming neutral if normally passive and using their stand in varying ways dependent on the kind of mob.
+
+Natural Stand-user mobs
 ### Mob Stand-user Behavior Types
 #### Generic Mobs
 Most mobs behave largely as-normal after becoming stand users and will only use generalized attacks or a single special ability. Gravity between stand users causes all stand user mobs to have the slight tendency to occasionally walk towards other stand-users within a range.
@@ -20,4 +22,8 @@ Villagers with stands use the majority of their stands' movesets, will attack Zo
 ![SPAbilities](https://github.com/user-attachments/assets/e0293c3f-36d8-4722-90a9-acc5551882bd)
 
 # Changing Stands
+![StandDisc](https://github.com/user-attachments/assets/1edc43b5-ee57-467c-b340-8fe9fdcc1823)
+![StandDiscCraft](https://github.com/user-attachments/assets/c6d7c954-ef48-4d56-9d78-52c168752993)
+![StandDiscSP](https://github.com/user-attachments/assets/b3806daf-a759-4fae-a6d0-1e5a324c6cbe)
+![StandDiscTW](https://github.com/user-attachments/assets/8b1010f8-bbdb-449e-8092-cbd32b255069)  
 The player's current stand can be removed and stored by using a Stand Disc. Using a Stand Disc containing a stand can be used to reobtain it, ejecting any stand currently possessed as a disc.
