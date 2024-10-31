@@ -13,7 +13,8 @@
 
 ## General Commands
 `/summon pig ~ ~ ~ {roundabout.isWorthy:true}` - Use this command to spawn a worthy mob.<br/>
-***
+`/roundaboutLevelUpStand @p` - Increases the level of the target's current stand by 1.
+`/roundaboutSetStandLevel @p <level>` - Sets the level of the target's current stand to a desired level.
 
 # Debug Commands
 Currently, some commands exist for debug reasons, and are only in the Fabric version of the mod (due to them being irrelevant to people not making the mod). DR stands for Debug Roundabout.
