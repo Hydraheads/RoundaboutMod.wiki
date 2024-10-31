@@ -1,4 +1,4 @@
-Visages are a class of item used in the [Power Inventory](https://github.com/Hydraheads/RoundaboutMod/wiki/Power-Inventory-(WIP)) to change the appearance of sound effects of the player.
+Visages are a class of item used in the [Power Inventory](https://github.com/Hydraheads/RoundaboutMod/wiki/Power-Inventory) to change the appearance of sound effects of the player.
 # Glass Visage
 ![GlassVisage](https://github.com/user-attachments/assets/5f499e03-22f2-4cb5-8405-a2a707be2d01)
 
