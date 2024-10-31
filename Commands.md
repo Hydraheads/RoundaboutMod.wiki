@@ -11,7 +11,7 @@
 
 `/gamerule roundaboutSpawnStandUserMobs` - If turned off, stand user mobs will no longer spawn naturally.  
 
-`/gamerule roundaboutStandLeveling` - If turned off, existing stands will not gain EXP and newly-obtained stands will begin at max level.
+`/gamerule roundaboutStandLeveling` - If turned off, existing stands will not gain EXP and newly-obtained stands begin at max level.
 
 `/gamerule roundaboutStandRedstoneInterference` - If turned off, prevents stands from interacting with levers, doors, buttons, fence gates, and trapdoors.  
 
