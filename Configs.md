@@ -34,7 +34,7 @@ Time Stop Settings:
 * **barrage_has_area_of_effect:** true by default, allows stand barrage attacks to hit multiple targets within its targeting area.
 * **disable_melee_while_stand_active:** true by default, prevents usage of melee attacks while a direct combat stand is summoned.
 * **disable_bleeding_and_blood_splatters:** false by default, prevents blood splatters from forming and prevents the Bleed effect from triggering.
-* **stand_discs_drop_with_keep_game_rule_off:** false by default, causes stand user players to drop their stand disc upon dying if the vanilla keepinventory gamerule is false
+* **stand_discs_drop_with_keep_game_rule_off:** false by default, causes stand user players to drop their stand disc upon dying if the "roundaboutKeepStandsOnDeath" gamerule is false.
 * **stand_guard_delay_ticks:** 3,
 * **fabric_terrier_spawn_weight_in_taiga_use_datapack_for_forge:** 2,
 * **fabric_terrier_spawn_weight_in_desert_use_datapack_for_forge:** 1,
