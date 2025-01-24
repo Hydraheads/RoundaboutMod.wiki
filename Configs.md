@@ -1,6 +1,7 @@
-Roundabout uses its own config system and does not rely on dependencies to operate. Roundabout config files can be found within the "config" folder of the Curseforge instance and within server files. 3 Config files exist: "roundabout.json" "roundabout-clientOnly.json" and "roundabout-server.json"
+Roundabout uses its own config system and does not rely on dependencies to operate. Roundabout config files can be found within the "config" folder of the Curseforge instance and within server files. The instance of Minecraft must restart before changed configs take effect.
 
 # Client Configs
+(Found in "roundabout-clientOnly.json")
 * **only_stand_users_can_see_stands:** true by default, makes stands invisible to non-stand users.
 * **only_stand_users_can_see_vanilla_ghost_mobs:** false by default, makes ghasts, phantoms, etc. invisible to non-stand users.
 * **render_justice_hands_while_piloting:** true by default, makes Justice's hands visible to the player in pilot mode.
@@ -24,3 +25,5 @@ Time Stop Settings:
 * **simple_time_stop_shader:** true by default, adds a desaturation shader over your vision when time is stopped.
 
 # General/Server Configs
+(Found in "roundabout.json" for singleplayer and "roundabout-server.json" for multiplayer servers)
+* g
