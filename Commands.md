@@ -1,9 +1,9 @@
 # Primary Commands
 
 ## Gamerule Commands
-`/gamerule roundaboutStandGriefing` - If turned off, prevents stands or their abilities (ex: block grab) from affecting blocks.  
+`/gamerule roundaboutKeepStandsOnDeath` - If turned off, stands will be lost on death. Depending on config options, a disc may be dropped.
 
-`/gamerule roundaboutAOEBarrage` - If turned on, stand rushes gain an AOE damage component.  
+`/gamerule roundaboutStandGriefing` - If turned off, prevents stands or their abilities (ex: block grab) from affecting blocks.  
 
 `/gamerule roundaboutMobGrabbing` - If turned off, Star Platinum and The World become unable to grab mobs.  
 
@@ -21,6 +21,8 @@
 `/roundaboutLevelUpStand @p` - Increases the level of the target's current stand by 1.  
 
 `/roundaboutSetStandLevel @p <level>` - Sets the level of the target's current stand to a desired level.  
+
+`/roundaboutSetStandExp @p <number>` - Sets the target's current stand Exp to a desired value.
 
 # Debug Commands
 Currently, some commands exist for debug reasons, and are only in the Fabric version of the mod (due to them being irrelevant to people not making the mod). DR stands for Debug Roundabout.
