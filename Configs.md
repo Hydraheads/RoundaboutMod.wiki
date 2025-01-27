@@ -98,8 +98,8 @@ Cooldowns (in ticks)
 
 Time Stop Settings:
 * **max_time_stop_ticks_star_platinum:** 100 by default, sets the maximum length of a Star Platinum Time Stop.
-* **max_time_stop_ticks_the_world:** 100 by default.
-* **full_charge_time_stop_ticks_the_world:** 80 by default.
+* **max_time_stop_ticks_the_world:** 100 by default, sets the maximum length of a The World Time Stop before bonuses apply.
+* **full_charge_time_stop_ticks_the_world:** 80 by default, sets the bonus duration for a fully-charged max-level The World Time Stop.
 * **prevents_breathing:** false by default, prevents time-stopping players from being able to breathe during stopped time.
 * **enable_hovering:** true by default, allows time-stopping players to hover by holding the space bar.
 * **mobs_teleport_instead_of_stopping_time:** true by default, causes mobs with a time-stopping stand to teleport rather than perform a true timestop.
