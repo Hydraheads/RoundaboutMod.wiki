@@ -55,8 +55,8 @@ Charge Settings:
 * **barrages_are_always_interruptable:** true by default,
 * **time_stop_is_always_interruptable:** true by default,
 
-Damage Multipliers: (100 = "Base Damage")
-* **bonus_stand_dmg_by_max_level:** 0 by default. If modified, allows stands to gain bonus damage upon leveling-up.
+Damage Multipliers: (100 = "Base Damage,” in percentage)
+* **bonus_stand_dmg_by_max_level:** 0 by default. If modified, allows stands to gain bonus damage each time it levels up, capping out at the percentage value set. For example, if the a stands punch does 5 damage and the value is set to 100, the stands punch would do 10 damage by the time it reaches max level.
 * **star_platinum_attacks_on_mobs:** 100 by default.
 * **star_platinum_attacks_on_players:** 100 by default.
 * **the_world_attacks_on_mobs:** 100 by default.
