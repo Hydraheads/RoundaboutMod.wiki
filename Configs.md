@@ -46,7 +46,7 @@ Time Stop Settings:
 * **star_platinum_scope_uses_potion_effect_for_night_vision:** false by default, causes Star Platinum's scope ability to apply Night Vision as a potion effect to aid compatibility with mods that change vision properties.
 * **justice_fog_and_pilot_range:** 100 by default, sets the block radius of Justice's fog.
 
-Charge Settings:
+Charge Settings: (in ticks)
 * **barrage_windup:** 29 by default, sets the amount of time required to charge a barrage before it begins.
 * **kick_barrage_windup:** 20 by default, sets the amount of time required to charge a kick barrage before it begins.
 * **mobs_interrupt_some_stand_attacks:** true by default, allows mob attacks to interrupt some moves, such as barrages and time-stops.
@@ -70,7 +70,7 @@ Damage Multipliers: (100 = "Base Damage,” in percentage)
 * **match_damage:** 100 by default.
 * **stand_user_mobs_take_player_damage_multipliers:** true by default, causes stand-user mobs to take less damage from stand attacks.
 
-Cooldowns (in ticks)
+Cooldowns: (in ticks)
 * **stand_punch:** 27 by default, sets the cooldown following the first 2 punches in a string before the string resets.
 * **final_stand_punch_in_string:** 37 by default, sets the cooldown following the final stand punch in a string before another punch can be performed.
 * **final_punch_and_kick_minimum:** 20 by default, sets the minimum cooldown for the Final Punch/Kick attacks.
