@@ -1,5 +1,7 @@
 Star Platinum is a powerful close-ranged stand which also has the ability to precisely snipe targets from afar.
 
+![StarPlatinum](https://github.com/user-attachments/assets/c0232dec-5526-4f58-ad54-9e31d0819923)
+
 # Moveset
 
 ## Primary Attacks
