@@ -18,15 +18,19 @@ Creates a field of fog spanning 100 blocks in each direction centered on the use
 Pulls any bleeding entities within your fog in the direction the player is looking. Can be used to reposition enemies to create distance, prevent fleeing, or otherwise fling them into traps or swarms of enemies.
 
 ### Illusion Morph
-
+* Player - Dispels any current illusion morph, returning the player to their standard appearance.
+* Villager - Grants a trade discount that stacks with other discounts and makes Iron Golems passive toward you. Will give the player Enya's OVA disguise if using the "OVA" skin and a Herobrine disguise if using the "Stray" skin.
+* Zombie - Zombies become neutral, Villagers will flee from the player, and Iron Golems become hostile.
+* Skeleton - Skeletons become neutral and Iron Golems/Wolves become hostile. Disguises as a Stray with the "Stray" skin and a Wither Skeleton while using the "Wither" skin.
 
 ### Illusion Blocks
+Opens a menu similar to the creative mode inventory that allows the player to obtain infinite Foggy Blocks and Foggy Coatings. Foggy-type blocks are only visible in fog and are intangible. While visible, mobs will pathfind around foggy blocks as if they were standard blocks.
 
 ### Dash
 Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown. Shares a cooldown with stand leap.
 
 ### Justice Control
-
+Allows the player to take control of Justice and fly freely within a large range. Justice has no direct attacks, but can quickly scout and issue tactical commands to control risen corpses.
 
 ### Tactics Menu
 
