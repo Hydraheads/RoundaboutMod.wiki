@@ -1,4 +1,4 @@
-Justice is a mixed close and long-ranged support stand that uses fog to create illusions, puppeteer bodies, and enhance physical attacks.
+Justice is a mixed melee and long-ranged support stand that uses fog to create illusions, puppeteer bodies, and enhance physical attacks.
 
 ![Justice](https://github.com/user-attachments/assets/81711d38-1522-4fb0-834b-4e2d51faa5ac)
 
