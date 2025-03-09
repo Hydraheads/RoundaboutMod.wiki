@@ -2,7 +2,6 @@ Justice is a mixed melee and long-ranged support stand that uses fog to create i
 
 ![Justice](https://github.com/user-attachments/assets/81711d38-1522-4fb0-834b-4e2d51faa5ac)
 
-# Moveset
 ## Passive Abilities
 ### Fog Enhancement
 Increases mining and melee attack speed while Justice is summoned.
