@@ -14,7 +14,7 @@ When a Zombie, Skeleton, Creeper, Spider, or Villager (including Witches and all
 Creates a field of fog spanning 100 blocks in each direction centered on the user. Within the fog, illusion blocks become visible, corpses on the ground will stand to await orders, and visibility will drop considerably for non-Justice users.
 
 ### Fog Chains
-Pulls any bleeding entities within your fog in the direction the player is looking. Can be used to reposition enemies to create distance, prevent fleeing, or otherwise fling them into traps or swarms of enemies.
+Pulls any [bleeding](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) entities within your fog in the direction the player is looking. Can be used to reposition enemies to create distance, prevent fleeing, or otherwise fling them into traps or swarms of enemies.
 
 ### Illusion Morph
 * Player - Dispels any current illusion morph, returning the player to their standard appearance.
