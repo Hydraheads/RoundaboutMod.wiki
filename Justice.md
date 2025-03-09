@@ -33,7 +33,9 @@ Press C to dash, gaining a burst of speed in a single direction. If you time it 
 Allows the player to take control of Justice and fly freely within a large range. Justice has no direct attacks, but can quickly scout and issue tactical commands to control risen corpses.
 
 ### Tactics Menu
-
+* Cackle
+* Cackle
+* Cackle
 
 ### Illusion Clones
 
