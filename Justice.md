@@ -18,7 +18,7 @@ Pulls any bleeding entities within your fog in the direction the player is looki
 
 ### Illusion Morph
 * Player - Dispels any current illusion morph, returning the player to their standard appearance.
-* Villager - Grants a trade discount that stacks with other discounts and makes Iron Golems passive toward you. Will give the player Enya's OVA disguise if using the "OVA" skin and a Herobrine disguise if using the "Stray" skin.
+* Villager - Grants a reputation trade discount that stacks with Hero of the Village and makes Iron Golems passive toward you. Will give the player Enya's OVA disguise if using the "OVA" skin and a Herobrine disguise if using the "Stray" skin.
 * Zombie - Zombies become neutral, Villagers will flee from the player, and Iron Golems become hostile.
 * Skeleton - Skeletons become neutral and Iron Golems/Wolves become hostile. Disguises as a Stray with the "Stray" skin and a Wither Skeleton while using the "Wither" skin.
 
@@ -52,4 +52,4 @@ Allows the player to take control of Justice and fly freely within a large range
 * Stand Down - Causes selected corpse(s) to stop fighting.
 
 ### Illusion Clones
-Creates 2 clones of the user that walk forward 45° to the player's left and right for 5 seconds before disappearing. If a clone is attacked, it will be instantly destroyed. If the player is attacked while a clone exists, they will switch places and the clone will be destroyed in their place, preventing damage.
+Dispels the current illusion morph and creates 2 clones of the user that walk forward 45° to the player's left and right for 5 seconds before disappearing. If a clone is attacked, it will be instantly destroyed. If the player is attacked while a clone exists, they will switch places and the clone will be destroyed in their place, preventing damage.
