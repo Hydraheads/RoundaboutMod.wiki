@@ -33,7 +33,7 @@ Press Z, the world will float towards your cursor, on and offset in front of you
 If you press X while the world is using assault, it switches to block grab mode, and will ignore mobs. When it touches a block in this mode, it will pick it up, making it useful for reaching high up ores in mines.
 
 ### Impale
-Crouching and pressing Z triggers impale, letting you move at full speed when sneaking. After 1.4 seconds of pressing, you launch the attack, which inflicts good damage, knockback, and [Bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) 2. It also breaks shield. Impale is a close ranged attack with a 3 block range, so you have to get in quite close to land it. Check the white indicator in the middle of the screen to see if you are in range. Can be canceled on hit.
+Crouching and pressing Z triggers impale, letting you move at full speed when sneaking. After 1.4 seconds of pressing, you launch the attack, which inflicts good damage, knockback, and [Bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) 3. It also breaks shield. Impale is a close ranged attack with a 3 block range, so you have to get in quite close to land it. Check the white indicator in the middle of the screen to see if you are in range. Can be canceled on hit.
 
 ### Dash
 Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown. Shares a cooldown with stand leap.
