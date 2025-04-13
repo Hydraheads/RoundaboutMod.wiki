@@ -1,4 +1,4 @@
-WORK IN PROGRESS
+Magician's Red is a mid to long-ranged stand that uses powerful flame attacks to deal heavy damage, perform area-denial, whittle-down targets with damage over time, and immobilize its enemies. Its abilities are significantly crippled underwater and in the rain.
 
 ![Justice](https://github.com/user-attachments/assets/81711d38-1522-4fb0-834b-4e2d51faa5ac)
 
@@ -31,34 +31,27 @@ I
 ### Crossfire Hurricane 
 I
 
-### 
+#### Concealed Crossfire Hurricane
+
+#### Crossfire Hurricane Variation
+
+### Crossfire Hurricane Special
 I
 
 ### Dash
 Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown. Shares a cooldown with stand leap.
 
-### Justice Control
-Allows the player to take control of Justice and fly freely within a large range. Justice has no direct attacks, but can quickly scout and issue tactical commands to control risen corpses.
+### Vault
+Pressing C while in the air and facing a ledge lets you grab the ledge with your stand, launching you above it. This is useful for climbing trees or making risky jumps.
 
-### Tactics Menu
-**Management Tactics:**
-* Team Color - Changes the appearance of all raised corpses to discern ownership in group battles. Options include default, red, blue, and green.
-* Cackle - A taunting laugh. No direct combat usage.
-* Select All - Selects all corpses obedient to the player.
-* Deselect All - Deselects all selected corpses.
-* Destroy Corpses - Kills all selected corpses. Can be used to quickly clean up after fights or to free slots to raise new corpses.
+### Flame Extinguish
+Snap your fingers, instantly extinguishing all stand fires created by your stand.
 
-**Movement Tactics:**
-* Follow - Causes selected corpse(s) to follow the user.
-* Stay Put - Causes selected corpse(s) to stand in place.
-* Roam - Causes selected corpse(s) to randomly roam in the area around their current position.
+### Flame Guard
+Fires a plume a flames in front of you that incinerates most projectiles and can be used to detonate [Gasoline Cans](https://github.com/Hydraheads/RoundaboutMod/wiki/Gasoline#gasoline-can) and thrown [Gasoline Splatters](https://github.com/Hydraheads/RoundaboutMod/wiki/Gasoline#bucket-of-gasoline-splatter).
 
-**Battle Tactics:**
-* Defend - Causes selected corpse(s) to attack anything that damages the user.
-* Hunt Monsters - Causes selected corpse(s) to attack monsters on sight.
-* Hunt Target - Causes selected corpse(s) to only attack if ordered to.
-* Hunt Players - Causes selected corpse(s) to attack players on sight.
-* Stand Down - Causes selected corpse(s) to stop fighting.
+### Crossfire Firestorm
+Creates a massive ankh that rains embers over the battlefield, allowing Magician's Red's fire attacks to be used in the rain.
 
-### Illusion Clones
-Dispels the current illusion morph and creates 2 clones of the user that walk forward 45° to the player's left and right for 5 seconds before disappearing. If a clone is attacked, it will be instantly destroyed. If the player is attacked while a clone exists, they will switch places and the clone will be destroyed in their place, preventing damage.
+### Maximum Flame Crash
+I
