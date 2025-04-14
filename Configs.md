@@ -5,15 +5,24 @@ Roundabout uses its own config system and does not rely on dependencies to opera
 * **only_stand_users_can_see_stands:** true by default, makes stands invisible to non-stand users.
 * **only_stand_users_can_see_vanilla_ghost_mobs:** false by default, makes ghasts, phantoms, etc. invisible to non-stand users.
 * **render_justice_hands_while_piloting:** true by default, makes Justice's hands visible to the player in pilot mode.
+* **render_armor_on_fog_clones:** true by default, causes clones produced by Justice's "Illusion Clones" ability to render wearing the user's armor.
 * **render_gas_splatter_overlay:** false by default, causes a screen overlay to appear when doused in gasoline.
 * **show_creative_text_on_worthiness_arrow:** true by default, displays an item lore description on Worthiness Arrows.
+* **pressing_ability_keys_summons_stands:** true by default, allows any button tied to a stand ability (X, V, C, etc.) to summon the stand and activate the ability. When false, stands must be summoned manually before any abilities can be used.
+* **disable_obvious_experimental_warning:** true by default, disables inconvenient warning when loading a world save that describes risks of experimental settings and encourages creating save backups.
+* **justice_fog_brightness:** 100 by default, ???
+* **magicians_red_textures_make_it_emmissive:** true by default, causes Magician's Red "F" skins (those with animated fire) to make the stand glow (akin to Glow Squids).
+* **magicians_red_lashes_make_it_emmissive:** false by default, causes Magician's Red's "Flame Strike" moves to make the stand glow (akin to Glow Squids).
+* **magicians_red_render_on_fire_in_first_person:** true by default, allows players to see a fire overlay on their screen in First Person if set on fire by Stand Fire attacks.
 
 Particle Settings:
 * **render_justice_particles_in_first_person:** true by default, determines if Justice produces fog while in 1st person.
 * **render_justice_particles_while_piloting_in_first_person:** false by default, determines if Justice produces fog while piloting in 1st person.
 * **justice_fog_particles_per_tick:** 5 by default, determines the number of fog particles produced by Justice.
 * **justice_skin_flame_particles_per_tick:** 3 by default, determines the number of flame particles when using the "Flame" and "Blue Flame" Justice skins.
+* **cfh_ticks_per_flame_particle:** 3 by default, determines the rate at which Crossfire Hurricane ankhs produce fire particles. Smaller values increase the particle rate.
 * **body_bag_holding_particles_per_five_ticks:** 1 by default, determines the number of particles emitted from corpses while holding a body bag.
+* **magicians_red_firestorm_embers_rate:** 0.01 by default, determines the rate at which ember particles are produced by an active Crossfire Firestorm. Larger values increase the particle count.
 
 Opacity Settings: (Values range from 0-100)
 * **opacity_of_stand:** 100.0 by default, determines how opaque your own stand is to yourself. Has no effect for other players' visibility.
