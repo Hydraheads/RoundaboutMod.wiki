@@ -10,7 +10,7 @@ Roundabout uses its own config system and does not rely on dependencies to opera
 * **show_creative_text_on_worthiness_arrow:** true by default, displays an item lore description on Worthiness Arrows.
 * **pressing_ability_keys_summons_stands:** true by default, allows any button tied to a stand ability (X, V, C, etc.) to summon the stand and activate the ability. When false, stands must be summoned manually before any abilities can be used.
 * **disable_obvious_experimental_warning:** true by default, disables inconvenient warning when loading a world save that describes risks of experimental settings and encourages creating save backups.
-* **justice_fog_brightness:** 100 by default, ???
+* **justice_fog_brightness:** 100 by default, determines the brightness (whiteness) of Justice's fog. At low levels, fog appears blue.
 * **magicians_red_textures_make_it_emmissive:** true by default, causes Magician's Red "F" skins (those with animated fire) to make the stand glow (akin to Glow Squids).
 * **magicians_red_lashes_make_it_emmissive:** false by default, causes Magician's Red's "Flame Strike" moves to make the stand glow (akin to Glow Squids).
 * **magicians_red_render_on_fire_in_first_person:** true by default, allows players to see a fire overlay on their screen in First Person if set on fire by Stand Fire attacks.
@@ -60,7 +60,7 @@ Time Stop Settings:
 * **max_magicians_red_flames:** 100 by default, determines the number of Stand Flame blocks a Magician's Red user can have at one time.
 * **max_magicians_red_flame_distance:** 100 by default, determines the maximum radial distance from the user beyond which Magician's Red Stand Fires will extinguish.
 * **magicians_red_furnace_ticks:** 1100 by default, determines the length of time, in ticks, that Magician's Red's "Ignite" ability will power a furnace.
-* **base_punch_angle:** 15 by default, ???
+* **base_punch_angle:** 15 by default, determines the angle spread of the effective stand punch hitbox. Larger values result in a more generous attack hitbox.
 * **stand_arrow_poolv1:** [All completed Stand Disc IDs] by default, determines what stands can be obtained by using a Stand Arrow.
 * **natural_stand_user_mob_poolv1:** [All completed Stand Disc IDs] by default, determines what stands mobs are capable of naturally spawning with.
 
@@ -72,8 +72,8 @@ Charge Settings: (in ticks)
 * **mobs_interrupt_some_stand_attacks:** true by default, allows mob attacks to interrupt some moves, such as barrages and time-stops.
 * **stands_interrupt_some_stand_attacks:** true by default, allows stand attacks to interrupt some moves, such as barrages and time-stops.
 * **players_interrupt_some_stand_attacks:** true by default, allows player attacks to interrupt some moves, such as barrages and time-stops.
-* **barrages_are_always_interruptable:** true by default, ???
-* **time_stop_is_always_interruptable:** true by default, ???
+* **barrages_are_always_interruptable:** true by default, allows attacks of any kind to interrupt barrages, regardless of other configs.
+* **time_stop_is_always_interruptable:** true by default, allows attacks of any kind to interrupt Time Stop, regardless of other configs.
 * **d4c_dimension_kidnap_radius:** 5 by default, ??? WIP
 
 Damage Multipliers: (100 = "Base Damage,” in percentage)
@@ -87,7 +87,7 @@ Damage Multipliers: (100 = "Base Damage,” in percentage)
 * **thrown_blocks:** 100 by default.
 * **corpse_damage_on_mobs:** 100 by default (affects Justice Corpses).
 * **corpse_damage_on_players:** 100 by default (affects Justice Corpses).
-* **villager_corpse_projectile_resilience_damage_taken:** 50 by default, ???
+* **villager_corpse_projectile_resilience_damage_taken:** 50 by default, sets the damage Justice's villager corpses take from projectiles as a percentage.
 * **magician_attack_on_mobs:** 100 by default.
 * **magician_attack_on_players:** 100 by default.
 * **stand_guard_multiplier:** 100 by default.
