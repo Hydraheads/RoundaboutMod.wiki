@@ -74,6 +74,7 @@ Charge Settings: (in ticks)
 * **players_interrupt_some_stand_attacks:** true by default, allows player attacks to interrupt some moves, such as barrages and time-stops.
 * **barrages_are_always_interruptable:** true by default, ???
 * **time_stop_is_always_interruptable:** true by default, ???
+* **d4c_dimension_kidnap_radius:** 5 by default, ??? WIP
 
 Damage Multipliers: (100 = "Base Damage,” in percentage)
 * **bonus_stand_dmg_by_max_level:** 0 by default. If modified, allows stands to gain bonus damage each time they levels up, capping out at the percentage value set. For example, if a stand’s punch does 5 damage and the value is set to 100, the stand’s punch would do 10 damage by the time it reaches max level.
