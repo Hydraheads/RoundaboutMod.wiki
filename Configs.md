@@ -54,15 +54,26 @@ Time Stop Settings:
 * **multiply_above_for_villager_breeding:** 2 by default, sets the increase in chance for a worthy/stand user villager's child to be worthy or a stand user.
 * **star_platinum_scope_uses_potion_effect_for_night_vision:** false by default, causes Star Platinum's scope ability to apply Night Vision as a potion effect to aid compatibility with mods that change vision properties.
 * **justice_fog_and_pilot_range:** 100 by default, sets the block radius of Justice's fog.
+* **justice_max_corpses:** 12 by default, determines the maximum number of corpses that a justice-user can have active at once.
+* **justice_stand_user_mob_minion_count:** 5 by default, determines the maximum number of corpse minions a Justice-user mob can have summoned at a time.
+* **justice_corpses_use_owner_team:** true by default, causes the corpses of a Justice-user to be members of the same scoreboard teams as the user.
+* **max_magicians_red_flames:** 100 by default, determines the number of Stand Flame blocks a Magician's Red user can have at one time.
+* **max_magicians_red_flame_distance:** 100 by default, determines the maximum radial distance from the user beyond which Magician's Red Stand Fires will extinguish.
+* **magicians_red_furnace_ticks:** 1100 by default, determines the length of time, in ticks, that Magician's Red's "Ignite" ability will power a furnace.
+* **base_punch_angle:** 15 by default, ???
+* **stand_arrow_poolv1:** [All completed Stand Disc IDs] by default, determines what stands can be obtained by using a Stand Arrow.
+* **natural_stand_user_mob_poolv1:** [All completed Stand Disc IDs] by default, determines what stands mobs are capable of naturally spawning with.
 
 Charge Settings: (in ticks)
 * **barrage_windup:** 29 by default, sets the amount of time required to charge a barrage before it begins.
 * **kick_barrage_windup:** 20 by default, sets the amount of time required to charge a kick barrage before it begins.
+* **magicians_red_fireballs_windup:** 29 by default, sets the time required to charge up a Magician's Red "Barrage of Fireballs" before it begins.
+* **magicians_red_flamethrower_windup:** 24 by default, sets the time required to charge up a Magician's Red "Flamethrower" before it begins.
 * **mobs_interrupt_some_stand_attacks:** true by default, allows mob attacks to interrupt some moves, such as barrages and time-stops.
 * **stands_interrupt_some_stand_attacks:** true by default, allows stand attacks to interrupt some moves, such as barrages and time-stops.
 * **players_interrupt_some_stand_attacks:** true by default, allows player attacks to interrupt some moves, such as barrages and time-stops.
-* **barrages_are_always_interruptable:** true by default,
-* **time_stop_is_always_interruptable:** true by default,
+* **barrages_are_always_interruptable:** true by default, ???
+* **time_stop_is_always_interruptable:** true by default, ???
 
 Damage Multipliers: (100 = "Base Damage,” in percentage)
 * **bonus_stand_dmg_by_max_level:** 0 by default. If modified, allows stands to gain bonus damage each time they levels up, capping out at the percentage value set. For example, if a stand’s punch does 5 damage and the value is set to 100, the stand’s punch would do 10 damage by the time it reaches max level.
@@ -70,7 +81,14 @@ Damage Multipliers: (100 = "Base Damage,” in percentage)
 * **star_platinum_attacks_on_players:** 100 by default.
 * **the_world_attacks_on_mobs:** 100 by default.
 * **the_world_attacks_on_players:** 100 by default.
+* **stand_fire_on_mobs:** 100 by default.
+* **stand_fire_on_players:** 100 by default.
 * **thrown_blocks:** 100 by default.
+* **corpse_damage_on_mobs:** 100 by default (affects Justice Corpses).
+* **corpse_damage_on_players:** 100 by default (affects Justice Corpses).
+* **villager_corpse_projectile_resilience_damage_taken:** 50 by default, ???
+* **magician_attack_on_mobs:** 100 by default.
+* **magician_attack_on_players:** 100 by default.
 * **stand_guard_multiplier:** 100 by default.
 * **gasoline_explosion:** 100 by default.
 * **knife_damage_on_mobs:** 100 by default.
@@ -78,6 +96,12 @@ Damage Multipliers: (100 = "Base Damage,” in percentage)
 * **max_knives_in_one_hit:** 12 by default, sets the limit of knives (and/or matches) that can hit a single target in a given moment.
 * **match_damage:** 100 by default.
 * **stand_user_mobs_take_player_damage_multipliers:** true by default, causes stand-user mobs to take less damage from stand attacks.
+
+Guard Points: (Determines how much stands can block before their guard is disabled)
+* **the_world_defend:** 15 by default.
+* **star_platinum_defend:** 15 by default.
+* **magicians_red_defend:** 10 by default.
+* **d4c_defend:** 12 by default.
 
 Cooldowns: (in ticks)
 * **stand_punch:** 27 by default, sets the cooldown following the first 2 punches in a string before the string resets.
@@ -97,6 +121,27 @@ Cooldowns: (in ticks)
 * **impale_attack:** 40 by default.
 * **object_throw:** 30 by default.
 * **mob_throw:** 30 by default.
+* **mob_throw_attack:** 180 by default, ???
+* **justice_fog_clone:** 800 by default.
+* **fog_chain:** 80 by default.
+* **magician_kick_minimum:** 20 by default.
+* **magician_snap_fire_away:** 20 by default.
+* **magician_ignite_fire:** 20 by default.
+* **magician_lash:** 27 by default.
+* **magician_last_lash_in_string:** 37 by default.
+* **magician_red_bind_fail_or_miss:** 60 by default.
+* **magician_red_bind_manual_release:** 20 by default.
+* **magician_red_bind_daze_attack:** 300 by default.
+* **magician_red_ankh_success:** 120 by default.
+* **magician_red_ankh_concealed:** 80 by default.
+* **magician_red_ankh_hidden:** 100 by default.
+* **magician_red_ankh_fail:** 80 by default.
+* **magician_red_hurricane_special:** 600 by default.
+* **magician_red_projectile_burn:** 100 by default.
+* **magician_red_flame_crash:** 400 by default.
+* **d4c_dimension_hop_to_new_dimension:** 6000 by default.
+* **d4c_dimension_kidnap:** 6000 by default.
+* **d4c_dimension_hop_to_old_dimension:** 400 by default.
 * **switch_stand_disc:** 100 by default, sets the time delay before a stand can be used after using a stand disc.
 * **switch_stand_disc_while_on_cooldowns:** 300 by default, sets the stand disc delay if a disc is used while abilities are on cooldown.
 * **time_stop_minimum:** 200 by default, sets the minimum length cooldown for a successful Time Stop. 
@@ -104,6 +149,9 @@ Cooldowns: (in ticks)
 * **time_stop_action_bonus_ticks:** 300 by default, sets the increase in cooldown duration if an action is performed while time is stopped.
 * **time_stop_time_used_multiplier:** 100 by default, sets the increase in Time Stop cooldown per amount of time that time is stopped. 
 * **creative_mode_refreshes_cooldowns:** true by default, causes Creative-mode players to instantly recharge stand ability cooldowns.
+* **can_recharge_while_drowning:** true by default, allows stand cooldowns to recharge while drowning.
+* **melt_dodge_ticks:** 20 by default.
+* **melt_dodge_cooldown:** 80 by default.
 
 Time Stop Settings:
 * **max_time_stop_ticks_star_platinum:** 100 by default, sets the maximum length of a Star Platinum Time Stop.
