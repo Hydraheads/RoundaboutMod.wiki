@@ -103,6 +103,15 @@ Guard Points: (Determines how much stands can block before their guard is disabl
 * **magicians_red_defend:** 10 by default.
 * **d4c_defend:** 12 by default.
 
+Mining Settings: (Tier 0: hand level, Tier 1: Wood Pickaxe, Tier 2: Stone Pickaxe, Tier 3: Iron Pickaxe, Tier 4: Diamond Pickaxe)
+* **speed_multiplier_star_platinum:** 100 by default.
+* **speed_multiplier_the_world:** 100 by default.
+* **speed_multiplier_magicians_red:** 100 by default.
+* **get_mining_tier_star_platinum:** 0 by default.
+* **get_mining_tier_the_world:** 0 by default.
+* **get_mining_tier_magicians_red:** 0 by default.
+* **crouching_stops_mining_ores:** true by default, prevents ores from being broken while stand-mining if crouching.
+
 Cooldowns: (in ticks)
 * **stand_punch:** 27 by default, sets the cooldown following the first 2 punches in a string before the string resets.
 * **final_stand_punch_in_string:** 37 by default, sets the cooldown following the final stand punch in a string before another punch can be performed.
