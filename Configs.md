@@ -89,7 +89,7 @@ Damage Multipliers: (100 = "Base Damage,” in percentage)
 * **villager_corpse_projectile_resilience_damage_taken:** 50 by default, sets the damage Justice's villager corpses take from projectiles as a percentage.
 * **magician_attack_on_mobs:** 100 by default.
 * **magician_attack_on_players:** 100 by default.
-* **stand_guard_multiplier:** 100 by default.
+* **stand_guard_multiplier:** 100 by default, determines stand guard durability (durability rises at higher values).
 * **gasoline_explosion:** 100 by default.
 * **knife_damage_on_mobs:** 100 by default.
 * **knife_damage_on_players:** 100 by default.
