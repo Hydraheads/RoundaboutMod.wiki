@@ -1,3 +1,3 @@
-This is the official wiki for Roundabout: The Jojo Mod. It will cover all of the information you will need to understand how the mod works.
+This is the official wiki for [Roundabout: The JoJo Mod](https://www.curseforge.com/minecraft/mc-mods/roundabout-the-jojo-mod). It will cover all of the information you will need to understand how the mod works.
 
 ![638636968880936420](https://github.com/user-attachments/assets/93c99b94-a13c-405f-9427-20915a0e7719)
