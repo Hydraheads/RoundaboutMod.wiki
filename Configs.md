@@ -73,7 +73,6 @@ Charge Settings: (in ticks)
 * **stands_interrupt_some_stand_attacks:** true by default, allows stand attacks to interrupt some moves, such as barrages and time-stops.
 * **players_interrupt_some_stand_attacks:** true by default, allows player attacks to interrupt some moves, such as barrages and time-stops.
 * **barrages_are_always_interruptable:** true by default, allows attacks of any kind to interrupt barrages, regardless of other configs.
-* **time_stop_is_always_interruptable:** true by default, allows attacks of any kind to interrupt Time Stop, regardless of other configs.
 * **d4c_dimension_kidnap_radius:** 5 by default, ??? WIP
 
 Damage Multipliers: (100 = "Base Damage,” in percentage)
@@ -145,10 +144,6 @@ Cooldowns: (in ticks)
 * **d4c_dimension_hop_to_old_dimension:** 400 by default.
 * **switch_stand_disc:** 100 by default, sets the time delay before a stand can be used after using a stand disc.
 * **switch_stand_disc_while_on_cooldowns:** 300 by default, sets the stand disc delay if a disc is used while abilities are on cooldown.
-* **time_stop_minimum:** 200 by default, sets the minimum length cooldown for a successful Time Stop. 
-* **time_stop_interrupt:** 60 by default, sets the cooldown for Time Stop after being interrupted while charging.
-* **time_stop_action_bonus_ticks:** 300 by default, sets the increase in cooldown duration if an action is performed while time is stopped.
-* **time_stop_time_used_multiplier:** 100 by default, sets the increase in Time Stop cooldown per amount of time that time is stopped. 
 * **creative_mode_refreshes_cooldowns:** true by default, causes Creative-mode players to instantly recharge stand ability cooldowns.
 * **can_recharge_while_drowning:** true by default, allows stand cooldowns to recharge while drowning.
 * **melt_dodge_ticks:** 20 by default.
@@ -157,13 +152,18 @@ Cooldowns: (in ticks)
 Time Stop Settings:
 * **max_time_stop_ticks_star_platinum:** 100 by default, sets the maximum length of a Star Platinum Time Stop.
 * **max_time_stop_ticks_the_world:** 100 by default, sets the maximum length of a The World Time Stop before bonuses apply.
-* **full_charge_time_stop_ticks_the_world:** 80 by default, sets the bonus duration for a fully-charged max-level The World Time Stop.
+* **additional_time_stop_ticks_for_fully_charged_the_world:** 80 by default, sets the bonus duration for a fully-charged max-level The World Time Stop.
+* **impulse_time_stop_length:** 20 by default, sets the length, in ticks, of an impulse timestop
+* **rate_of_charging_time_stop:** 2 by default.
+* **time_stop_minimum_cooldown:** 200 by default, sets the minimum length cooldown for a successful Time Stop. 
+* **time_stop_additional_cooldown_per_seconds_used_multiplier:** 100 by default, sets the increase in Time Stop cooldown per amount of time that time is stopped. 
+* **time_stop_bonus_actions_cooldown:** 300 by default, sets the increase in cooldown duration if an action is performed while time is stopped.
+* **time_stop_interrupted_cooldown:** 60 by default, sets the cooldown for Time Stop after being interrupted while charging.
+* **time_stop_is_always_interruptable:** true by default, allows attacks of any kind to interrupt Time Stop, regardless of other configs.
 * **prevents_breathing:** false by default, prevents time-stopping players from being able to breathe during stopped time.
 * **enable_hovering:** true by default, allows time-stopping players to hover by holding the space bar.
 * **mobs_teleport_instead_of_stopping_time:** true by default, causes mobs with a time-stopping stand to teleport rather than perform a true timestop.
 * **warden_moves_in_stopped_time:** true by default, causes the Warden to ignore time stopping.
-* **rate_of_charging_time_stop:** 2 by default.
-* **impulse_time_stop_length:** 20 by default, sets the length, in ticks, of an impulse timestop
 * **player_damage_cap_health_percent:** 30 by default, the percentage of max health that a time-stopped player can take in a given instance of time stop.
 * **creative_mode_infinite_time_stop:** true by default, causes the time stop of creative-mode players to last infinitely until deactivated.
 * **block_range_negative_one_is_infinite:** 100 by default, sets the radius (in blocks) around the user for which time will be stopped with -1 equaling infinite range.
