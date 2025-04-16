@@ -7,7 +7,7 @@ Magician's Red is a mid to long-ranged stand that uses powerful flame attacks to
 Adds a button to all furnace-type blocks (Furnace, Blast Furnace, Smoker) that can be pressed to freely power a furnace for 1100 ticks (55 seconds).
 
 ### Stand Fire
-Much like vanilla fires, Stand Fire can exist both as a block and as status condition on entities. Stand Fire behaves like a stand attack, piercing armor and dealing more damage to mobs than to players. Visually, Stand Fire can only be seen by stand users, can burn upside-down, produces no smoke, and can occur in a wide array of colors depending on the stand skin used. Stand Fire and vanilla fire can exist on a mob simultaneously, allowing for substantial damage over time if both are applied.
+Much like vanilla fires, Stand Fire can exist both as a block and as status condition on entities. Stand Fire behaves like a stand attack, piercing armor and dealing more damage to mobs than to players. Visually, Stand Fire can only be seen by stand users, can burn upside-down, produces no smoke, and can occur in a wide array of colors depending on the stand skin used. Stand Fire and vanilla fire can exist on a mob simultaneously, allowing for substantial damage over time if both are applied. Stand Fire is extinguished if touched by the user.
 
 ## Skills
 ### Guard
