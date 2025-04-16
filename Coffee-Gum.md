@@ -1,1 +1,3 @@
-WIP
+![CoffeeGum](https://github.com/user-attachments/assets/cab6cac2-ffe2-4eb3-9a58-9bb0e556498a)
+
+Coffee Gum is a food item that can occasionally be found in large amounts in Desert/Taiga village house chests. When eaten, Coffee Gum restores 2 points of hunger and 1 point of saturation. Coffee Gum can also be fed to [Terriers](https://github.com/Hydraheads/RoundaboutMod/wiki/Terrier) to cause them to breed.
