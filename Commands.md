@@ -3,13 +3,15 @@
 ## Gamerule Commands
 `/gamerule roundaboutKeepStandsOnDeath` - If turned off, stands will be lost on death. Depending on config options, a disc may be dropped.
 
-`/gamerule roundaboutStandGriefing` - If turned off, prevents stands or their abilities (ex: block grab) from affecting blocks.  
+`/gamerule roundaboutMobGrabbing` - If turned off, [Star Platinum](https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum) and [The World](https://github.com/Hydraheads/RoundaboutMod/wiki/The-World) become unable to grab mobs.  
 
-`/gamerule roundaboutMobGrabbing` - If turned off, Star Platinum and The World become unable to grab mobs.  
+`/gamerule roundaboutMonsterStandFireSpreads` - If turned off, Stand Fire produced by Non-player [Magician's Red](https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red) users will not spread.
+
+`/gamerule roundaboutSpawnStandUserMobs` - If turned off, stand user mobs will no longer spawn naturally.  
 
 `/gamerule roundaboutSpawnWorthyMobs` - If turned off, worthy mobs will no longer spawn naturally.  
 
-`/gamerule roundaboutSpawnStandUserMobs` - If turned off, stand user mobs will no longer spawn naturally.  
+`/gamerule roundaboutStandGriefing` - If turned off, prevents stands or their abilities (ex: block grab) from affecting blocks.  
 
 `/gamerule roundaboutStandLeveling` - If turned off, existing stands will not gain EXP and newly-obtained stands begin at max level.
 
@@ -19,6 +21,10 @@
 `/summon pig ~ ~ ~ {roundabout.isWorthy:true}` - Use this command to spawn a worthy mob.  
 
 `/roundaboutLevelUpStand @p` - Increases the level of the target's current stand by 1.  
+
+`/roundaboutReplenish @p` - Instantly heals the target to full health and restores hunger to maximum.
+
+`/roundaboutSetStand @p <stand_name> <level> <skin> <pose> <hidden_skin_unlocked>` - Sets the stand of the target. "level", "skin", and "pose" are integer values and "hidden_skin_unlocked" is true/false
 
 `/roundaboutSetStandLevel @p <level>` - Sets the level of the target's current stand to a desired level.  
 
