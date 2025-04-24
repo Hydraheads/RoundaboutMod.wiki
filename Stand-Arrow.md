@@ -13,7 +13,7 @@ Stand Arrows have 5 uses before they must be repaired by combining the arrow wit
 ![Stand Arrow Menu](https://github.com/user-attachments/assets/3b1b5b64-0cf9-4c4b-b9e6-ea3d80169139)
 
 Roundabout stands are categorized into 2 types:
-* **Main Stands:** More combat-focused, have a leveling system and a larger number of moves or abilities, require 15 XP levels to obtain (Star Platinum and Magician's Red)
+* **Main Stands:** More combat-focused, have a leveling system and a larger number of moves or abilities, and require 15 XP levels to obtain (Star Platinum and Magician's Red)
 * **Secondary Stands:** Have no leveling system, a smaller ability set, more noncombatant abilities, and require 0 XP to obtain (Cinderella, Hey-Ya, and Mr. President)
 
 ## Worthiness
