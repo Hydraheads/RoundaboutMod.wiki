@@ -1,0 +1,3 @@
+![Terrier](https://github.com/user-attachments/assets/15ec22a8-fd83-4616-a633-ced07a8b9f60)
+
+Boston Terriers are wolf-type mobs that spawn in Tiagas and Deserts. Boston Terriers are functionally-identical to wolves but have a smaller hitbox, fart periodically if untamed, and can be bred if fed [Coffee Gum](https://github.com/Hydraheads/RoundaboutMod/wiki/Coffee-Gum). Two Boston Terriers bred together produces a Terrier, but Terriers can also be bred with wolves to produce wolves.
