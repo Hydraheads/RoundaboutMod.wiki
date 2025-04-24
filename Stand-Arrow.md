@@ -5,11 +5,18 @@
 
 Stands Arrows are tools used to grant stands to worthy players or mobs. Stand Arrows can be crafted from [Ancient Meteorite Ingots](https://github.com/Hydraheads/RoundaboutMod/wiki/Ancient-Meteor#ancient-meteorite-ingot) or found in Suspicious Sand or Suspicious Gravel through archaeology.
 
-The stand granted by a Stand Arrow can be identified by right-clicking the arrow. Shift-right-clicking while holding the arrow will open a menu where the stand can be rerolled using 1 level of experience. Holding right-click with a stand arrow will use it on yourself, consuming 15 levels of experience to obtain the stand listed. Stand Arrows can also be fired using a bow or crossbow or thrown by some stands to grant stands to worthy mobs or players. Stand Arrows home-in on worthy targets when thrown or fired.
+Right-clicking while holding a Stand Arrow will assign a random Main Stand that it will provide on use. Shift-right-clicking while holding an arrow will open a menu where the arrow's stand can be selected from the 2 stand types or rerolled using 1 level of experience. Holding right-click with an assigned Stand Arrow will use it on yourself, consuming either 15 or 0 levels of experience for Main or Secondary stands, respectively, to obtain the stand listed. Stand Arrows can also be fired using a bow or crossbow or thrown by some stands to grant stands to worthy mobs or players. Stand Arrows home-in on worthy targets when thrown or fired.
 
-Stand arrows have 5 uses before they must be repaired by combining the arrow with an [Ancient Meteorite](https://github.com/Hydraheads/RoundaboutMod/wiki/Ancient-Meteor#ancient-meteorite) in the crafting interface.
+Stand Arrows have 5 uses before they must be repaired by combining the arrow with an [Ancient Meteorite](https://github.com/Hydraheads/RoundaboutMod/wiki/Ancient-Meteor#ancient-meteorite) in the crafting interface.
 
-### Worthiness
+## Stand Types
+![Stand Arrow Menu](https://github.com/user-attachments/assets/3b1b5b64-0cf9-4c4b-b9e6-ea3d80169139)
+
+Roundabout stands are categorized into 2 types:
+* **Main Stands:** More combat-focused, have a leveling system and a larger number of moves or abilities, require 15 XP levels to obtain (Star Platinum and Magician's Red)
+* **Secondary Stands:** Have no leveling system, a smaller ability set, more noncombatant abilities, and require 0 XP to obtain (Cinderella, Hey-Ya, and Mr. President)
+
+## Worthiness
 Worthiness determines if a player or mob can obtain a stand by using a Stand Arrow. If an unworthy mob is struck by a Stand Arrow, they will contract the [Stand Virus](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#stand-virus) effect. Player worthiness and Mob worthiness behave differently:
 * Players - A player is worthy of acquiring a stand if they have at least 15 levels of experience.
 * Mobs - Mobs have a 1/20 chance of spawning worthy of acquiring a stand. Holding a Stand Arrow near a worthy mob will cause the arrow to vibrate.
