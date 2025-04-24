@@ -46,7 +46,7 @@ While holding a block in your hand and having an ankh held, pressing "Z" will co
 Creates a 2-block radius ring of fire around the user and prepares 4 flame ankhs that will orbit the player for several seconds. Pressing "X" while an ankh is orbiting you will fire it in the direction faced.
 
 ### Dash
-Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown. Shares a cooldown with stand leap.
+Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown.
 
 ### Vault
 Pressing C while in the air and facing a ledge lets you grab the ledge with your stand, launching you above it. This is useful for climbing trees or making risky jumps.
