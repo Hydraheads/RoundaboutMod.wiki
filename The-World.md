@@ -1,4 +1,4 @@
-The World is a powerful close-ranged stand that is similar to Star Platinum but trades precision for increased timestop length and close range power.
+The World is a powerful close-ranged Main Stand that is similar to Star Platinum but trades precision for increased timestop length and close range power.
 
 ![TheWorld](https://github.com/user-attachments/assets/777e94f6-5c08-43ec-a98a-d079a5f2a656)
 
