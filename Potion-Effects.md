@@ -3,6 +3,16 @@
 
 The Bleed effect reduces the amount of healing that players get from saturation/eating food. At Level 1, you get 50% less healing from food. At Level 2, 75%. And at level 3, 100%. Bleed is inflicted by [Glaive](https://github.com/Hydraheads/RoundaboutMod/wiki/Glaives) charged-attacks, Knives, Wire Traps, Barbed Wire Traps, Barbed Wire Bunches, and thrown Scissors. It is also inflicted by some stand attacks.
 
+# Capturing Love
+![EffectCapturingLove](https://github.com/user-attachments/assets/c345441e-e5cb-4714-b60f-3d7c6d44a130)
+
+The Capturing Love effect causes the affected entity to emit particles and have emissive textures, similar to glow squids. In addition, players with the effect receive a Villager trade discount. Capturing Love is applied for 3 minutes when using Lucky Lipstick produced by [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella). The effect can be extended by using Lucky Lipstick or safely removed by drinking milk or lying on a bed, but if the effect runs out of time naturally the Faceless effect is applied for 3 minutes.
+
+# Faceless
+![EffectFaceless](https://github.com/user-attachments/assets/f2431f78-a96c-43db-b6cf-234bfad6d69a)
+
+The Faceless effect darkens the texture of the effected entity and applies an texture overlay to the face of affected players and zombies. In addition, entities with the effect take more damage from attacks scaling with the effect's potency. The effect is inflicted on players that fail to properly extend or clear the Capturing Love effect or any entities attacked by Cinderella's "Face Removal Attack."
+
 # Hex
 ![EffectHex](https://github.com/user-attachments/assets/6d36e097-7987-4672-8736-efa8917c995d)
 ![BrewPotionHex](https://github.com/user-attachments/assets/496005f3-cb19-4784-ad9d-c5877879cb86)
