@@ -6,12 +6,12 @@ The Bleed effect reduces the amount of healing that players get from saturation/
 # Capturing Love
 ![EffectCapturingLove](https://github.com/user-attachments/assets/c345441e-e5cb-4714-b60f-3d7c6d44a130)
 
-The Capturing Love effect causes the affected entity to emit particles and have emissive textures, similar to glow squids. In addition, players with the effect receive a Villager trade discount. Capturing Love is applied for 3 minutes when using Lucky Lipstick produced by [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella). The effect can be extended by using Lucky Lipstick or safely removed by drinking milk or lying on a bed, but if the effect runs out of time naturally the Faceless effect is applied for 3 minutes.
+The Capturing Love effect causes the affected entity to emit particles and have emissive textures, similar to glow squids. In addition, players with the effect receive a Villager trade discount. Capturing Love is applied for 3 minutes when using Lucky Lipstick produced by [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella). The effect can be extended by using Lucky Lipstick or safely removed by drinking milk or lying on a bed, but if the effect runs out of time naturally the [Faceless](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#faceless) effect is applied for 3 minutes.
 
 # Faceless
 ![EffectFaceless](https://github.com/user-attachments/assets/f2431f78-a96c-43db-b6cf-234bfad6d69a)
 
-The Faceless effect darkens the texture of the effected entity and applies an texture overlay to the face of affected players and zombies. In addition, entities with the effect take more damage from attacks scaling with the effect's potency. The effect is inflicted on players that fail to properly extend or clear the Capturing Love effect or any entities attacked by Cinderella's "Face Removal Attack."
+The Faceless effect darkens the texture of the effected entity and applies an texture overlay to the face of affected players and zombies. In addition, entities with the effect take more damage from attacks scaling with the effect's potency. The effect is inflicted on players that fail to properly extend or clear the [Capturing Love](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#capturing-love) effect or any entities attacked by [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella)'s "Face Removal Attack."
 
 # Hex
 ![EffectHex](https://github.com/user-attachments/assets/6d36e097-7987-4672-8736-efa8917c995d)
