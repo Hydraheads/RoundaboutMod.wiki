@@ -1,4 +1,6 @@
-This is the official wiki for [Roundabout: The JoJo Mod](https://www.curseforge.com/minecraft/mc-mods/roundabout-the-jojo-mod), a Minecraft Java 1.20.1 mod project headed by Hydraheads. This wiki seeks to provide in-depth documentation of all mod features to help players better understand how the mod operates.
+This is the official wiki for **[Roundabout: The JoJo Mod](https://www.curseforge.com/minecraft/mc-mods/roundabout-the-jojo-mod)** — a JoJo's Bizarre Adventure mod project headed by Hydraheads for Minecraft Java version 1.20.1. 
+
+This wiki seeks to provide in-depth documentation of all mod features to help players better understand how the mod operates. The mod is continuously updating over time, so joining the [official Discord server](https://discord.com/invite/XKvrRanQ3n) is a good way to keep updated on upcoming features and engage with the community.
 
 <table style="width:100%">
 	<tr>
