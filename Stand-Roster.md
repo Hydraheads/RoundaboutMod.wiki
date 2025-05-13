@@ -1,13 +1,5 @@
 This page is an updated list of all stands in "Roundabout: The JoJo Mod", their stand type, implementation status, and appearance. For information on how to obtain and use stands, see [Stand Mechanics](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Mechanics).
-|Stand Name|Stand Type|Completion Status|Image|
-|-|-|-|-|
-|Cinderella|Secondary|Completed||
-|D4C|Main Stand|In Development||
-|Justice|Main Stand|Completed||
-|Magician's Red|Main Stand|Completed||
-|Soft & Wet|Main Stand|In Development||
-|Star Platinum|Main Stand|Completed||
-|The World|Main Stand|Completed||
+
 
 <table style="width:100%">
 	<tr>
@@ -26,10 +18,10 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
-			Cinderella
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella">Cinderella</a>
 		</td>
 		<td>
-			a
+			Secondary
 		</td>
 		<td>
 			${\color{green}Completed}$
@@ -40,10 +32,10 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
-			D4C
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/D4C-(Dirty-Deeds-Done-Dirt-Cheap)">D4C</a>
 		</td>
 		<td>
-			a
+			Main Stand
 		</td>
 		<td>
 			${\color{red}In \space Development}$
@@ -54,24 +46,10 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
-			Justice
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice">Justice</a>
 		</td>
 		<td>
-			a
-		</td>
-		<td>
-			${\color{green}Completed}$
-		</td>
-		<td>
-			a
-		</td>
-	</tr>
-	<tr>
-		<td>
-			Magician's Red
-		</td>
-		<td>
-			a
+			Main Stand
 		</td>
 		<td>
 			${\color{green}Completed}$
@@ -82,10 +60,24 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
-			Soft & Wet
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">Magician's Red</a>
+		</td>
+		<td>
+			Main Stand
+		</td>
+		<td>
+			${\color{green}Completed}$
 		</td>
 		<td>
 			a
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">Soft & Wet</a>
+		</td>
+		<td>
+			Main Stand
 		</td>
 		<td>
 			${\color{red}In \space Development}$
@@ -96,10 +88,10 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
-			Star Platinum
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum">Star Platinum</a>
 		</td>
 		<td>
-			a
+			Main Stand
 		</td>
 		<td>
 			${\color{green}Completed}$
@@ -110,10 +102,10 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
-			The World
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">The World</a>
 		</td>
 		<td>
-			a
+			Main Stand
 		</td>
 		<td>
 			${\color{green}Completed}$
