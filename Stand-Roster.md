@@ -1,4 +1,4 @@
-This page is an updated list of all stands in "Roundabout: The JoJo Mod", their stand type, implementation status, and appearance.
+This page is an updated list of all stands in "Roundabout: The JoJo Mod", their stand type, implementation status, and appearance. For information on how to obtain and use stands, see [Stand Mechanics](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Mechanics).
 |Stand Name|Stand Type|Completion Status|Image|
 |-|-|-|-|
 |Cinderella|Secondary|Completed||
