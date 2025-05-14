@@ -48,4 +48,4 @@
   </tr>
 </table>
 
-Aestheticians are neutral mobs that appear in Beauty Salons, a type of structure that can appear in villages. All Aestheticians are natural stand users with the stand [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella). If interacted with like a Villager, the Aesthetician will open the Cinderella "Beauty" shop interface, allowing the player to exchange Emeralds for [Visages](https://github.com/Hydraheads/RoundaboutMod/wiki/Visages) and Lucky Lipstick.
+Aestheticians are neutral mobs that appear in Beauty Salons, a type of structure that can appear in villages. All Aestheticians are natural stand users with the stand [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella). If interacted with like a Villager, the Aesthetician will open the Cinderella "Beauty" shop interface, allowing the player to exchange Emeralds for [Visages](https://github.com/Hydraheads/RoundaboutMod/wiki/Visages) and [Lucky Lipstick](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella#lucky-lipstick).
