@@ -69,7 +69,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			${\color{green}Completed}$
 		</td>
 		<td>
-			a
+			<img src="https://github.com/user-attachments/assets/eca248f1-d6ac-4843-994b-186b8e96d514" alt="MagiciansRedSkins" width="186"/>
 		</td>
 	</tr>
 	<tr>
