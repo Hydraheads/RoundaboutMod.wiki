@@ -111,7 +111,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			${\color{green}Completed}$
 		</td>
 		<td>
-			a
+			<img src="https://github.com/user-attachments/assets/8187f7ac-8425-41f2-bbdd-6888ccc9bf26" alt="TheWorldSkins" width="186"/>
 		</td>
 	</tr>
 </table>
