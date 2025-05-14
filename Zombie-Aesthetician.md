@@ -36,7 +36,7 @@
       <b>Behavior:</b>
     </td>
 	<td>
-      Neutral
+      Hostile
     </td>
   </tr>
   </tr>
