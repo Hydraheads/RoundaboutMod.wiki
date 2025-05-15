@@ -1,7 +1,7 @@
 <table style="width:100%">
   <tr>
   <b>
-    <th rowspan="5">
+    <th rowspan="6">
       <img src="https://github.com/user-attachments/assets/d61b7eee-4478-4d85-8dd7-c02280cd5809" alt="ZombieAesthetician" height="256"/>
     </th>
     <th>
@@ -16,7 +16,7 @@
   </b>
   </tr>
   <tr>
-    <td rowspan="4" align="center">
+    <td rowspan="5" align="center">
 	10% to replace
 	<br>
 	<img src="https://github.com/user-attachments/assets/12757375-8b62-468c-b241-3fc889475258" alt="ZombieVillagerFace" height="64"/>
@@ -29,7 +29,7 @@
 	<td>
 	  20 (<img src="https://github.com/user-attachments/assets/686bc0ad-22c1-4b39-a73f-8c3cb24d1b2f" height="11"/> × 10)
     </td>
-	<td rowspan="4">
+	<td rowspan="5">
       None
     </td>
   </tr>
@@ -48,6 +48,14 @@
     </td>
 	<td>
       Hostile
+    </td>
+  </tr>
+<tr>
+    <td>
+      <b>Mob Type:</b>
+    </td>
+	<td>
+      Undead, Monster
     </td>
   </tr>
   <tr>
