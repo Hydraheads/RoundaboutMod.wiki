@@ -88,7 +88,7 @@ If right-clicked like a Villager, Aestheticians will trade [Visages](https://git
         5 Emeralds
     </td>
     <td align="left">
-        Makes the user glow (Like a Glow Squid) and provides a discount on all trades.<br>Penalties occur if used improperly.
+        Makes the user glow (Like a Glow Squid) and provides trade discounts.<br>Penalties occur if used improperly...
     </td>
   </tr>
   <tr>
