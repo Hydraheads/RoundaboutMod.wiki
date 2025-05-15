@@ -1,6 +1,6 @@
 Magician's Red is a mid to long-ranged Main Stand that uses powerful flame attacks to deal heavy damage, perform area-denial, whittle-down targets with damage over time, and immobilize its enemies. Its fire abilities cannot be used while underwater or in the rain.
 
-![Magician's Red](https://github.com/user-attachments/assets/85661922-7b0f-4a03-8ab0-5b61498954b8)
+<img src="https://github.com/user-attachments/assets/63741630-2460-4757-a7ad-d83c9013a209" height="320"/>
 
 ## Passive Abilities
 ### Ignition
