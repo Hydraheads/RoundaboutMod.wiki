@@ -17,13 +17,15 @@
   </tr>
   <tr>
     <td rowspan="3" align="center">
-	<img src="" alt="BeautySalon" width="64"/>
+	Beauty Salon
+	<br>
+	<img src="https://github.com/user-attachments/assets/9c3dc48e-42b5-4a35-a4e9-62fc5e7acf00" alt="BeautySalon" width="64"/>
     </td>
     <td>
       <b>Health:</b>
     </td>
 	<td>
-	  20 (<img src="https://github.com/user-attachments/assets/686bc0ad-22c1-4b39-a73f-8c3cb24d1b2f" height="11"/> × 10)
+	  30 (<img src="https://github.com/user-attachments/assets/686bc0ad-22c1-4b39-a73f-8c3cb24d1b2f" height="11"/> × 15)
     </td>
 	<td rowspan="3">
       None
@@ -48,4 +50,4 @@
   </tr>
 </table>
 
-Aestheticians are neutral mobs that appear in Beauty Salons, a type of structure that can appear in Plains biomes. All Aestheticians are natural stand users with the stand [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella). If interacted with like a Villager, the Aesthetician will open the Cinderella "Beauty" shop interface, allowing the player to exchange Emeralds for [Visages](https://github.com/Hydraheads/RoundaboutMod/wiki/Visages) and [Lucky Lipstick](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella#lucky-lipstick).
+Aestheticians are neutral mobs that appear in [Beauty Salons](https://github.com/Hydraheads/RoundaboutMod/wiki/Beauty-Salon), a type of structure that can appear in Plains biomes. All Aestheticians are natural stand users with the stand [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella). If interacted with like a Villager, the Aesthetician will open the Cinderella "Beauty" shop interface, allowing the player to exchange Emeralds for [Visages](https://github.com/Hydraheads/RoundaboutMod/wiki/Visages) and [Lucky Lipstick](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella#lucky-lipstick).
