@@ -1,7 +1,7 @@
 <table style="width:100%">
   <tr>
   <b>
-    <th rowspan="4">
+    <th rowspan="5">
       <img src="https://github.com/user-attachments/assets/051cadb5-f640-46e6-a12d-13c782cacd4c" alt="BostonTerrier" width="256"/>
     </th>
     <th>
@@ -16,7 +16,7 @@
   </b>
   </tr>
   <tr>
-    <td rowspan="3" align="center">
+    <td rowspan="4" align="center">
 		Taiga
 		<br>
 		<img src="https://github.com/user-attachments/assets/f49d1c33-eaf5-4a50-a207-5d63d8459cc5" alt="Taiga" width="64"/>
@@ -34,7 +34,7 @@
 	  <br>
 	  Tamed: 20 (<img src="https://github.com/user-attachments/assets/686bc0ad-22c1-4b39-a73f-8c3cb24d1b2f" height="11"/> × 10)
     </td>
-	<td rowspan="3">
+	<td rowspan="4">
       None
     </td>
   </tr>
@@ -48,6 +48,14 @@
   </tr>
   </tr>
   <tr>
+    <td>
+      <b>Mob Type:</b>
+    </td>
+	<td>
+      Animal
+    </td>
+  </tr>
+<tr>
     <td>
       <b>Stand:</b>
     </td>
