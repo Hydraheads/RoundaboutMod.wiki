@@ -1,6 +1,6 @@
 Justice is a mixed melee and long-ranged support Main Stand that uses fog to create illusions, puppeteer bodies, and enhance physical attacks.
 
-![Justice](https://github.com/user-attachments/assets/81711d38-1522-4fb0-834b-4e2d51faa5ac)
+<img src="https://github.com/user-attachments/assets/cb26e11b-4388-4854-85e3-59032a72f38e" height="320"/>
 
 ## Passive Abilities
 ### Fog Enhancement
