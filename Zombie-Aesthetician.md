@@ -19,7 +19,9 @@
     <td rowspan="3" align="center">
 	10% to replace
 	<br>
-	<img src="" alt="ZombieVillagerFace" height="128"/>
+	<img src="https://github.com/user-attachments/assets/12757375-8b62-468c-b241-3fc889475258" alt="ZombieVillagerFace" height="64"/>
+	<br>
+	Zombie Villagers
     </td>
     <td>
       <b>Health:</b>
@@ -49,3 +51,5 @@
     </td>
   </tr>
 </table>
+
+Zombie Aestheticians are Zombie Villager-like mobs that have a 10% chance to spawn in place of Zombie Villagers. Like Zombie Villagers, Zombie Aestheticians can be cured if right-clicked with a Golden Apple while under the Weakness effect: becoming an [Aesthetician](https://github.com/Hydraheads/RoundaboutMod/wiki/Aesthetician) after 3-5 minutes. Zombie Aestheticians are always [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella) users.
