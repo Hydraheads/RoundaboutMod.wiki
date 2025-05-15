@@ -50,4 +50,6 @@
   </tr>
 </table>
 
-Aestheticians are neutral mobs that appear in [Beauty Salons](https://github.com/Hydraheads/RoundaboutMod/wiki/Beauty-Salon), a type of structure that can appear in Plains biomes. All Aestheticians are natural stand users with the stand [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella). If interacted with like a Villager, the Aesthetician will open the Cinderella "Beauty" shop interface, allowing the player to exchange Emeralds for [Visages](https://github.com/Hydraheads/RoundaboutMod/wiki/Visages) and [Lucky Lipstick](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella#lucky-lipstick).
+Aestheticians are neutral mobs that appear in [Beauty Salons](https://github.com/Hydraheads/RoundaboutMod/wiki/Beauty-Salon), a type of structure that can appear in Plains biomes. Aestheticians are always [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella) users. If right-clicked like a Villager, Aestheticians will trade [Visages](https://github.com/Hydraheads/RoundaboutMod/wiki/Visages) and [Lucky Lipstick](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella#lucky-lipstick) to the player in exchange for Emeralds. 
+
+Like Villagers, Aestheticians roam and gossip among Villagers and other Aestheticians during the day, sleep in a Bed at night, and take shelter indoors if a Bell is rung nearby. Aestheticians are aggressive towards any mobs that are aggroed toward them, a Villager, or another Aesthetician.
