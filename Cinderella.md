@@ -11,7 +11,9 @@ Lucky Lipstick is an item that can be produced using the Face Creation skill. On
 
 ## Skills
 ### Face Creation
-Opens an interface that allows the user to create Lucky Lipstick and [Visages](https://github.com/Hydraheads/RoundaboutMod/wiki/Visages) using XP levels. 
+Opens an interface that allows the user to create Lucky Lipstick and [Visages](https://github.com/Hydraheads/RoundaboutMod/wiki/Visages) using XP levels.
+
+[Aestheticians](https://github.com/Hydraheads/RoundaboutMod/wiki/Aesthetician), a type of Cinderella-user NPC, will trade Lucky Lipstick and [Visages](https://github.com/Hydraheads/RoundaboutMod/wiki/Visages) in exchange for Emeralds. 
 
 <table style="width:100%">
   <tr><b>
