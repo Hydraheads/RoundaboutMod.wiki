@@ -19,12 +19,12 @@
     <td rowspan="3" align="center">
 	Beauty Salon
 	<br>
-	<img src="https://github.com/user-attachments/assets/9c3dc48e-42b5-4a35-a4e9-62fc5e7acf00" alt="BeautySalon" width="64"/>
+	<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Beauty-Salon"><img src="https://github.com/user-attachments/assets/9c3dc48e-42b5-4a35-a4e9-62fc5e7acf00" alt="BeautySalon" width="64"/></a>
 <br>
 <br>
 Cure
 <br>
-<img src="https://github.com/user-attachments/assets/afaa7ed3-055b-46d2-ab39-5cc5c90c8bd4" alt="ZombieAesthetician" width="64"/>
+<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Zombie-Aesthetician"><img src="https://github.com/user-attachments/assets/afaa7ed3-055b-46d2-ab39-5cc5c90c8bd4" alt="ZombieAesthetician" width="64"/>
     </td>
     <td>
       <b>Health:</b>
