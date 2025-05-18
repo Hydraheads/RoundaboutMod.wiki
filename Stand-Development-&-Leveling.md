@@ -15,7 +15,142 @@ Increasing the Development level of a stand can increase the power of its moves,
 </details>
 <details>
   <summary>Magician's Red (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">🔗</a>)</summary>
-  InsertTextAndSuch
+<table style="width:50%">
+	<tr>
+		<b>
+		<th>
+		  Ability Name:
+		</th>
+		<th>
+		  Icon:
+		</th>
+		<th>
+		  Experience Value:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<td>
+			Stand Mining
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			1 (38% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Fire Strike
+		</td>
+		<td>
+			<a href=""><img alt="FireLash" src="https://github.com/user-attachments/assets/04b38595-8f72-41ea-9254-103804ddf186" height="50"></a>
+		</td>
+		<td>
+			1 (Normal Hit), 2 (Final combo hit) 
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Flame Kick (Fully Charged)
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#flame-kick--flame-punch"><img alt="FlameKick" src="https://github.com/user-attachments/assets/8649dccb-59ac-41d9-ab9e-b892a46b2f2e" height="50"></a>
+		</td>
+		<td>
+			5
+		</td>
+	</tr>
+	<tr>
+		<td>
+		Barrage of Fireballs
+		</td>
+		<td>
+		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#barrage-of-fireballs"><img alt="FireBarrage" src="https://github.com/user-attachments/assets/9f9d1d81-a3e4-4f80-b046-e9064dc82de5" height="50"></a>
+		</td>
+		<td>
+		  2 (on activation), 3 (per mob hit)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Red Bind
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#red-bind"><img alt="RedBind" src="https://github.com/user-attachments/assets/b3b1c23f-38f1-4dc3-9459-f4cfe8e0ea0f" height="50"></a>
+		</td>
+		<td>
+			6
+		</td>
+	</tr>
+		<tr>
+		<td>
+			Flame Creation
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#flame-creation"><img alt="FlameCreate" src="https://github.com/user-attachments/assets/84cd6488-55bd-4964-81fe-f00e3a113023" height="50"></a>
+		</td>
+		<td>
+			1
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Crossfire Hurricane
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#crossfire-hurricane"><img alt="CrossfireHurricane" src="https://github.com/user-attachments/assets/fa296749-4d80-4ebe-8275-c7e3ff4edaeb" height="50"></a>
+		</td>
+		<td>
+			2 (on explosion), 2 (per mob hit)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Concealed Crossfire Hurricane
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#concealed-crossfire-hurricane"><img alt="ConcealedHurricane" src="https://github.com/user-attachments/assets/a19856fc-eb62-41e0-a9ad-75f846bcb6ab" height="50"></a>
+		</td>
+		<td>
+			4
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Crossfire Hurricane Variation
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#crossfire-hurricane-variation"><img alt="Flooricane" src="https://github.com/user-attachments/assets/2dc572ca-1684-4d95-b784-f5d583aefc5d" height="50"></a>
+		</td>
+		<td>
+			7
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Crossfire Hurricane Special
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#crossfire-hurricane-special"><img alt="HurricaneSp" src="https://github.com/user-attachments/assets/bba14c65-4c35-4c78-8ed5-85232521018c" height="50"></a>
+		</td>
+		<td>
+			4 (on activation), 2 (per explosion), 2 (per mob hit)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Maximum Flame Crash
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#maximum-flame-crash"><img alt="FlameCrash" src="https://github.com/user-attachments/assets/33958c48-c62d-4029-80f2-1d19f430e347" height="50"></a>
+		</td>
+		<td>
+			2 (on explosion), 2 (per mob hit)
+		</td>
+	</tr>
+</table>
 </details>
 <details>
   <summary>Soft & Wet (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">🔗</a>)</summary>
@@ -288,4 +423,3 @@ Increasing the Development level of a stand can increase the power of its moves,
   <summary>The World (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)</summary>
   InsertTextAndSuch
 </details>
-
