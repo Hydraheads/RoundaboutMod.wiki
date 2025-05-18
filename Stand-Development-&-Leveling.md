@@ -50,7 +50,7 @@ Increasing the Development level of a stand can increase the power of its moves,
 	</tr>
 	<tr>
 		<td>
-			Punch*
+			Punch
 		</td>
 		<td>
 			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum#punch"><img alt="Punch" src="https://github.com/user-attachments/assets/35311f25-7325-4b48-a5e5-9e29d70c730e" height="50"></a>
@@ -61,7 +61,7 @@ Increasing the Development level of a stand can increase the power of its moves,
 	</tr>
 	<tr>
 		<td>
-			Final Punch (Fully Charged)*
+			Final Punch (Fully Charged)
 		</td>
 		<td>
 			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum#final-punch"><img alt="Final Punch" src="https://github.com/user-attachments/assets/69d18789-f4ee-422b-8f4e-b52198b4be7a" height="50"></a>
@@ -167,7 +167,7 @@ Increasing the Development level of a stand can increase the power of its moves,
 	</tr>
 	<tr>
 		<td>
-			Punch*
+			Punch
 		</td>
 		<td>
 			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#punch"><img alt="Punch" src="https://github.com/user-attachments/assets/44748802-7cc8-4ba5-bd43-0aab71681a01" height="50"></a>
@@ -178,7 +178,7 @@ Increasing the Development level of a stand can increase the power of its moves,
 	</tr>
 	<tr>
 		<td>
-			Final Kick (Fully Charged)*
+			Final Kick (Fully Charged)
 		</td>
 		<td>
 			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#final-kick"><img alt="Final Punch" src="https://github.com/user-attachments/assets/47a44182-66e5-4ead-bc1c-4ded3cab1f2e" height="50"></a>
