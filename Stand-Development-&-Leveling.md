@@ -6,23 +6,23 @@ Increasing the Development level of a stand can increase the power of its moves,
 
 ## Stand EXP Sources
 <details>
-  <summary>D4C (Dirty Deeds Done Dirt Cheap)</summary>
+  <summary>D4C (Dirty Deeds Done Dirt Cheap) (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/D4C-(Dirty-Deeds-Done-Dirt-Cheap)">🔗</a>)</summary>
   WIP
 </details>
 <details>
-  <summary>Justice</summary>
+  <summary>Justice (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice">🔗</a>)</summary>
   InsertTextAndSuch
 </details>
 <details>
-  <summary>Magician's Red</summary>
+  <summary>Magician's Red (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">🔗</a>)</summary>
   InsertTextAndSuch
 </details>
 <details>
-  <summary>Soft & Wet</summary>
+  <summary>Soft & Wet (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">🔗</a>)</summary>
   WIP
 </details>
 <details>
-  <summary>Star Platinum</summary>
+  <summary>Star Platinum (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum">🔗</a>)</summary>
   <table style="width:50%">
 	<tr>
 		<b>
@@ -139,7 +139,7 @@ Increasing the Development level of a stand can increase the power of its moves,
 </table>
 </details>
 <details>
-  <summary>The World</summary>
+  <summary>The World (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)</summary>
   InsertTextAndSuch
 </details>
 
@@ -152,26 +152,26 @@ Increasing the Development level of a stand can increase the power of its moves,
 ## Development Unlocks
 
 <details>
-  <summary>D4C (Dirty Deeds Done Dirt Cheap)</summary>
+  <summary>D4C (Dirty Deeds Done Dirt Cheap) (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/D4C-(Dirty-Deeds-Done-Dirt-Cheap)">🔗</a>)</summary>
   WIP
 </details>
 <details>
-  <summary>Justice</summary>
+  <summary>Justice (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice">🔗</a>)</summary>
   InsertTextAndSuch
 </details>
 <details>
-  <summary>Magician's Red</summary>
+  <summary>Magician's Red (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">🔗</a>)</summary>
   InsertTextAndSuch
 </details>
 <details>
-  <summary>Soft & Wet</summary>
+  <summary>Soft & Wet (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">🔗</a>)</summary>
   WIP
 </details>
 <details>
-  <summary>Star Platinum</summary>
+  <summary>Star Platinum (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum">🔗</a>)</summary>
   InsertTextAndSuch
 </details>
 <details>
-  <summary>The World</summary>
+  <summary>The World (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)</summary>
   InsertTextAndSuch
 </details>
