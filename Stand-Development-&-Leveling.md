@@ -203,6 +203,17 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's
 	</tr>
 	<tr>
 		<td>
+			Vault
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#vault"><img alt="Vault" src="" height="50"></a>
+		</td>
+		<td>
+			1 (15% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
 			Maximum Flame Crash
 		</td>
 		<td>
@@ -312,6 +323,17 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Plati
 		</td>
 		<td>
 			1
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Vault
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum#vault"><img alt="Vault" src="" height="50"></a>
+		</td>
+		<td>
+			1 (15% chance)
 		</td>
 	</tr>
 	<tr>
@@ -435,6 +457,17 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 	</tr>
 	<tr>
 		<td>
+			Vault
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#vault"><img alt="Vault" src="" height="50"></a>
+		</td>
+		<td>
+			1 (15% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
 			Stand Leap
 		</td>
 		<td>
@@ -496,3 +529,134 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Plati
 Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)  
   ...
 </details>
+
+
+
+
+<table style="width:50%">
+	<tr>
+		<b>
+		<th>
+		  Development:
+		</th>
+		<th>
+		  EXP Required:
+		</th>
+		<th>
+		  EXP Required (Additive):
+		</th>
+		<th>
+		  Unlocks:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<td>
+			1
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+	</tr>
+	<tr>
+		<td>
+			2
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+	</tr>
+	<tr>
+		<td>
+			3
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+	</tr><tr>
+		<td>
+			4
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+	</tr>
+	<tr>
+		<td>
+			5
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+	</tr>
+	<tr>
+		<td>
+			6
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+	</tr><tr>
+		<td>
+			7
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+	</tr><tr>
+		<td>
+			8
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+		<td>
+			a
+		</td>
+	</tr>
+</table>
