@@ -6,11 +6,14 @@ Increasing the Development level of a stand can increase the power of its moves,
 
 ## Stand EXP Sources
 <details>
-  <summary>D4C (Dirty Deeds Done Dirt Cheap) (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/D4C-(Dirty-Deeds-Done-Dirt-Cheap)">🔗</a>)</summary>
-  WIP
+  <summary>D4C (Dirty Deeds Done Dirt Cheap)</summary>
+  Main Page: <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/D4C-(Dirty-Deeds-Done-Dirt-Cheap)">🔗</a>
+
+WIP
 </details>
 <details>
-  <summary>Justice (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice">🔗</a>)</summary>
+  <summary>Justice</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice">🔗</a>)
   <table style="width:50%">
 	<tr>
 		<b>
@@ -72,7 +75,8 @@ Increasing the Development level of a stand can increase the power of its moves,
 </table>
 </details>
 <details>
-  <summary>Magician's Red (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">🔗</a>)</summary>
+  <summary>Magician's Red</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">🔗</a>)
 <table style="width:50%">
 	<tr>
 		<b>
@@ -211,11 +215,14 @@ Increasing the Development level of a stand can increase the power of its moves,
 </table>
 </details>
 <details>
-  <summary>Soft & Wet (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">🔗</a>)</summary>
+  <summary>Soft & Wet</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">🔗</a>)
+
   WIP
 </details>
 <details>
-  <summary>Star Platinum (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum">🔗</a>)</summary>
+  <summary>Star Platinum</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum">🔗</a>)
   <table style="width:50%">
 	<tr>
 		<b>
@@ -332,7 +339,9 @@ Increasing the Development level of a stand can increase the power of its moves,
 </table>
 </details>
 <details>
-  <summary>The World (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)</summary>
+  <summary>The World</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)
+
   <table style="width:50%">
 	<tr>
 		<b>
@@ -458,26 +467,32 @@ Increasing the Development level of a stand can increase the power of its moves,
 ## Development Unlocks
 
 <details>
-  <summary>D4C (Dirty Deeds Done Dirt Cheap) (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/D4C-(Dirty-Deeds-Done-Dirt-Cheap)">🔗</a>)</summary>
-  WIP
+  <summary>D4C (Dirty Deeds Done Dirt Cheap)</summary>
+  Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/D4C-(Dirty-Deeds-Done-Dirt-Cheap)">🔗</a>)
+
 </details>
 <details>
-  <summary>Justice (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice">🔗</a>)</summary>
-  InsertTextAndSuch
+  <summary>Justice</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice">🔗</a>)
+  ...
 </details>
 <details>
-  <summary>Magician's Red (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">🔗</a>)</summary>
-  InsertTextAndSuch
+  <summary>Magician's Red</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">🔗</a>)
+  ...
 </details>
 <details>
-  <summary>Soft & Wet (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">🔗</a>)</summary>
-  WIP
+  <summary>Soft & Wet</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">🔗</a>)
+  ...
 </details>
 <details>
-  <summary>Star Platinum (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum">🔗</a>)</summary>
-  InsertTextAndSuch
+  <summary>Star Platinum</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum">🔗</a>)
+  ...
 </details>
 <details>
-  <summary>The World (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)</summary>
-  InsertTextAndSuch
+  <summary>The World</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)  
+  ...
 </details>
