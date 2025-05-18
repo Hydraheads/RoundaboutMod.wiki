@@ -11,7 +11,65 @@ Increasing the Development level of a stand can increase the power of its moves,
 </details>
 <details>
   <summary>Justice (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice">🔗</a>)</summary>
-  InsertTextAndSuch
+  <table style="width:50%">
+	<tr>
+		<b>
+		<th>
+		  Ability Name:
+		</th>
+		<th>
+		  Icon:
+		</th>
+		<th>
+		  Experience Value:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<td>
+			Dealing Damage (Any Player Attack)
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			1
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Mining (With Stand Summoned)
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice#fog-enhancement"><img alt="FogEnhancement" src="https://github.com/user-attachments/assets/83b76151-f4d6-4e50-8cbe-bab95bf05c08" height="50"></a>
+		</td>
+		<td>
+			1 (38% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Fog Chains
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice#fog-chains"><img alt="FogPull" src="https://github.com/user-attachments/assets/5ca10f46-5772-4f5d-8957-f232e526c3d0" height="50"></a>
+		</td>
+		<td>
+			4
+		</td>
+	</tr>
+	<tr>
+		<td>
+		Dealing Damage (Corpse)
+		</td>
+		<td>
+		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice#corpse-army"><img alt="Corpses" src="https://github.com/user-attachments/assets/6c7fe92c-1127-46be-9660-990940ffeb91" height="50"></a>
+		</td>
+		<td>
+		  1
+		</td>
+	</tr>
+</table>
 </details>
 <details>
   <summary>Magician's Red (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">🔗</a>)</summary>
@@ -423,3 +481,7 @@ Increasing the Development level of a stand can increase the power of its moves,
   <summary>The World (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)</summary>
   InsertTextAndSuch
 </details>
+
+![corpse_army]()
+![fog_sword]()
+![fog_chain]()
