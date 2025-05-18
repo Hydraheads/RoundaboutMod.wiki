@@ -536,32 +536,46 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 <table style="width:50%">
 	<tr>
 		<b>
-		<th>
+		<th rowspan="2">
 		  Development:
 		</th>
-		<th>
+		<th colspan="2">
 		  EXP Required:
 		</th>
-		<th>
-		  EXP Required (Additive):
-		</th>
-		<th>
+		<th colspan="2">
 		  Unlocks:
 		</th>
 		</b>
+	</tr>
+	<tr>
+		<th>
+		  Stage:
+		</th>
+		<th>
+		  Cumulative:
+		</th>
+		<th>
+		  Skins:
+		</th>
+		<th>
+		  Skills:
+		</th>
 	</tr>
 	<tr>
 		<td>
 			1
 		</td>
 		<td>
-			a
+			0
 		</td>
 		<td>
-			a
+			0
 		</td>
 		<td>
-			a
+			N/A
+		</td>
+		<td>
+			N/A
 		</td>
 	</tr>
 	<tr>
@@ -575,7 +589,10 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 			a
 		</td>
 		<td>
-			a
+			Manga, OVA 
+		</td>
+		<td>
+			Illusion Morph: Villager
 		</td>
 	</tr>
 	<tr>
@@ -591,9 +608,16 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 		<td>
 			a
 		</td>
-	</tr><tr>
+		<td>
+			a
+		</td>
+	</tr>
+	<tr>
 		<td>
 			4
+		</td>
+		<td>
+			a
 		</td>
 		<td>
 			a
@@ -618,6 +642,9 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 		<td>
 			a
 		</td>
+		<td>
+			a
+		</td>
 	</tr>
 	<tr>
 		<td>
@@ -632,9 +659,16 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 		<td>
 			a
 		</td>
-	</tr><tr>
+		<td>
+			a
+		</td>
+	</tr>
+	<tr>
 		<td>
 			7
+		</td>
+		<td>
+			a
 		</td>
 		<td>
 			a
@@ -648,6 +682,9 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 	</tr><tr>
 		<td>
 			8
+		</td>
+		<td>
+			a
 		</td>
 		<td>
 			a
