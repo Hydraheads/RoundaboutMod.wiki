@@ -481,7 +481,3 @@ Increasing the Development level of a stand can increase the power of its moves,
   <summary>The World (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)</summary>
   InsertTextAndSuch
 </details>
-
-![corpse_army]()
-![fog_sword]()
-![fog_chain]()
