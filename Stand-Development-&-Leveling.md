@@ -256,7 +256,7 @@ Increasing the Development level of a stand can increase the power of its moves,
 </table>
 </details>
 
-*For damaging attacks, damage must be dealt to receive EXP. Multipliers are applied to the listed EXP Value according to the following rules:
+*For attacks that deal damage or require a mob target, a valid target must be hit to receive EXP. Multipliers are applied to the listed EXP Value according to the following rules:
 
 * If the target has >=100 max HP, EXP gained is halved
 
