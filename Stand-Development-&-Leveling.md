@@ -140,7 +140,120 @@ Increasing the Development level of a stand can increase the power of its moves,
 </details>
 <details>
   <summary>The World (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)</summary>
-  InsertTextAndSuch
+  <table style="width:50%">
+	<tr>
+		<b>
+		<th>
+		  Ability Name:
+		</th>
+		<th>
+		  Icon:
+		</th>
+		<th>
+		  Experience Value:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<td>
+			Stand Mining
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			1 (38% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Punch*
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#punch"><img alt="Punch" src="https://github.com/user-attachments/assets/44748802-7cc8-4ba5-bd43-0aab71681a01" height="50"></a>
+		</td>
+		<td>
+			1 (Normal Hit), 2 (Final combo hit) 
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Final Kick (Fully Charged)*
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#final-kick"><img alt="Final Punch" src="https://github.com/user-attachments/assets/47a44182-66e5-4ead-bc1c-4ded3cab1f2e" height="50"></a>
+		</td>
+		<td>
+			5
+		</td>
+	</tr>
+	<tr>
+		<td>
+		Barrage of Punches
+		</td>
+		<td>
+		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#barrage"><img alt="PunchBarrage" src="https://github.com/user-attachments/assets/c22decb8-081c-4721-b747-1e056bd52bdc" height="50"></a>
+		</td>
+		<td>
+		  8 (Last Hit)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Assault
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#assault"><img alt="Assault" src="https://github.com/user-attachments/assets/0b67d234-ec60-45dd-a561-c8c2f462e780" height="50"></a>
+		</td>
+		<td>
+			3
+		</td>
+	</tr>
+		<tr>
+		<td>
+			Impale
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#impale"><img alt="Impale" src="https://github.com/user-attachments/assets/97dc0870-e3f7-4aa6-b387-c47376da6278" height="50"></a>
+		</td>
+		<td>
+			5
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Power Grab (Throw)
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#power-grab--power-throw"><img alt="PowerGrab" src="https://github.com/user-attachments/assets/1bd2c944-c168-4b00-815c-6dab9974d2be" height="50"></a>
+		</td>
+		<td>
+			1
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Stand Leap
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#stand-leap--rebound-leap"><img alt="StandLeap" src="https://github.com/user-attachments/assets/39921f64-9f39-4a76-8d46-4a20e7df8fed" height="50"></a>
+		</td>
+		<td>
+			1 (50% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Time Stop (not impulse)
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#time-stop"><img alt="TimeStop" src="https://github.com/user-attachments/assets/627ac7f3-adbd-4be7-98e3-92eb70bd1650" height="50"></a>
+		</td>
+		<td>
+			4 or $3+(ChargingTicks/10)$ (Whichever is larger)
+		</td>
+	</tr>
+</table>
 </details>
 
 *For damaging attacks, damage must be dealt to receive EXP. Multipliers are applied to the listed EXP Value according to the following rules:
@@ -175,3 +288,4 @@ Increasing the Development level of a stand can increase the power of its moves,
   <summary>The World (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)</summary>
   InsertTextAndSuch
 </details>
+
