@@ -507,37 +507,12 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 <details>
   <summary>Justice</summary>
 Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice">🔗</a>)
-  ...
-</details>
-<details>
-  <summary>Magician's Red</summary>
-Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">🔗</a>)
-  ...
-</details>
-<details>
-  <summary>Soft & Wet</summary>
-Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">🔗</a>)
-  ...
-</details>
-<details>
-  <summary>Star Platinum</summary>
-Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum">🔗</a>)
-  ...
-</details>
-<details>
-  <summary>The World</summary>
-Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)  
-  ...
-</details>
-
-
-
-
-<table style="width:50%">
+  <table style="width:50%">
 	<tr>
 		<b>
 		<th rowspan="2">
-		  Development:
+		  Development<br>
+		  Level:
 		</th>
 		<th colspan="2">
 		  EXP Required:
@@ -549,7 +524,7 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 	</tr>
 	<tr>
 		<th>
-		  Stage:
+		  Level:
 		</th>
 		<th>
 		  Cumulative:
@@ -583,16 +558,16 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 			2
 		</td>
 		<td>
-			a
+			50
 		</td>
 		<td>
-			a
+			50
 		</td>
 		<td>
 			Manga, OVA 
 		</td>
 		<td>
-			Illusion Morph: Villager
+			Illusion Morph (Villager)
 		</td>
 	</tr>
 	<tr>
@@ -600,16 +575,16 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 			3
 		</td>
 		<td>
-			a
+			150
 		</td>
 		<td>
-			a
+			200
 		</td>
 		<td>
-			a
+			Stray, Bogged
 		</td>
 		<td>
-			a
+			Illusion Morph (Zombie)
 		</td>
 	</tr>
 	<tr>
@@ -617,16 +592,16 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 			4
 		</td>
 		<td>
-			a
+			300
 		</td>
 		<td>
-			a
+			500
 		</td>
 		<td>
-			a
+			Wither, Twilight, JoJonium
 		</td>
 		<td>
-			a
+			Illusion Morph (Skeleton)
 		</td>
 	</tr>
 	<tr>
@@ -634,16 +609,150 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 			5
 		</td>
 		<td>
-			a
+			400
 		</td>
 		<td>
-			a
+			900
 		</td>
 		<td>
-			a
+			Tarot, Pirate, Dark Mirage
 		</td>
 		<td>
-			a
+			Illusion Clones
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Secret
+		</td>
+		<td colspan="2">
+			Conditional*
+		</td>
+		<td>
+			Flame, Blue Flame
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+</table>
+*Travel to a Basalt Delta biome in the Nether and summon Justice.
+</details>
+<details>
+  <summary>Magician's Red</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">🔗</a>)
+  <table style="width:50%">
+	<tr>
+		<b>
+		<th rowspan="2">
+		  Development<br>
+		  Level:
+		</th>
+		<th colspan="2">
+		  EXP Required:
+		</th>
+		<th colspan="2">
+		  Unlocks:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<th>
+		  Level:
+		</th>
+		<th>
+		  Cumulative:
+		</th>
+		<th>
+		  Skins:
+		</th>
+		<th>
+		  Skills:
+		</th>
+	</tr>
+	<tr>
+		<td>
+			1
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			N/A
+		</td>
+	</tr>
+	<tr>
+		<td>
+			2
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			Manga, Lighter, Lighter F
+		</td>
+		<td>
+			Flame Guard
+		</td>
+	</tr>
+	<tr>
+		<td>
+			3
+		</td>
+		<td>
+			150
+		</td>
+		<td>
+			250
+		</td>
+		<td>
+			OVA, Firekick
+		</td>
+		<td>
+			Crossfire Hurricane Variation
+		</td>
+	</tr>
+	<tr>
+		<td>
+			4
+		</td>
+		<td>
+			200
+		</td>
+		<td>
+			450
+		</td>
+		<td>
+			Purple, Purple F
+		</td>
+		<td>
+			Crossfire Hurricane Special
+		</td>
+	</tr>
+	<tr>
+		<td>
+			5
+		</td>
+		<td>
+			250
+		</td>
+		<td>
+			700
+		</td>
+		<td>
+			Green, Green F
+		</td>
+		<td>
+			Life Detector
 		</td>
 	</tr>
 	<tr>
@@ -651,16 +760,16 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 			6
 		</td>
 		<td>
-			a
+			300
 		</td>
 		<td>
-			a
+			1000
 		</td>
 		<td>
-			a
+			Blue, Blue F, Blue Ace
 		</td>
 		<td>
-			a
+			Maximum Flame Crash
 		</td>
 	</tr>
 	<tr>
@@ -668,32 +777,375 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 			7
 		</td>
 		<td>
-			a
+			350
 		</td>
 		<td>
-			a
+			1350
 		</td>
 		<td>
-			a
+			JoJonium, JoJonium F, Magma, Manga Debut, Beta
 		</td>
 		<td>
-			a
+			Crossfire Firestorm
 		</td>
-	</tr><tr>
+	</tr>
+	<tr>
 		<td>
-			8
+			Secret
 		</td>
-		<td>
-			a
-		</td>
-		<td>
-			a
+		<td colspan="2">
+			Conditional*
 		</td>
 		<td>
-			a
+			Dread I, Dread II, Dread II F
 		</td>
 		<td>
-			a
+			None
 		</td>
 	</tr>
 </table>
+*Use an anvil to name a book "Cha'garoth," "Chagaroth," or "Dreadbeast" and summon Magician's Red.
+</details>
+<details>
+  <summary>Soft & Wet</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">🔗</a>)
+  ...
+</details>
+<details>
+  <summary>Star Platinum</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum">🔗</a>)
+  <table style="width:50%">
+	<tr>
+		<b>
+		<th rowspan="2">
+		  Development<br>
+		  Level:
+		</th>
+		<th colspan="2">
+		  EXP Required:
+		</th>
+		<th colspan="2">
+		  Unlocks:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<th>
+		  Level:
+		</th>
+		<th>
+		  Cumulative:
+		</th>
+		<th>
+		  Skins:
+		</th>
+		<th>
+		  Skills:
+		</th>
+	</tr>
+	<tr>
+		<td>
+			1
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			N/A
+		</td>
+	</tr>
+	<tr>
+		<td>
+			2
+		</td>
+		<td>
+			25
+		</td>
+		<td>
+			25
+		</td>
+		<td>
+			Manga
+		</td>
+		<td>
+			Star Finger
+		</td>
+	</tr>
+	<tr>
+		<td>
+			3
+		</td>
+		<td>
+			150
+		</td>
+		<td>
+			175
+		</td>
+		<td>
+			OVA, 4D
+		</td>
+		<td>
+			Leap, Rebound Leap
+		</td>
+	</tr>
+	<tr>
+		<td>
+			4
+		</td>
+		<td>
+			200
+		</td>
+		<td>
+			375
+		</td>
+		<td>
+			Green, Arcade
+		</td>
+		<td>
+			Super Inhale
+		</td>
+	</tr>
+	<tr>
+		<td>
+			5
+		</td>
+		<td>
+			250
+		</td>
+		<td>
+			625
+		</td>
+		<td>
+			Baseball, JoJonium
+		</td>
+		<td>
+			Impale
+		</td>
+	</tr>
+	<tr>
+		<td>
+			6
+		</td>
+		<td>
+			300
+		</td>
+		<td>
+			925
+		</td>
+		<td>
+			Part 4
+		</td>
+		<td>
+			Time Stop, Time Stop (Impulse)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			7
+		</td>
+		<td>
+			350
+		</td>
+		<td>
+			1275
+		</td>
+		<td>
+			Part 6, Manga Purple, Manga Debut, Beta
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Secret
+		</td>
+		<td colspan="2">
+			Conditional*
+		</td>
+		<td>
+			Atomic
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+</table>
+*Use "Super Inhale" on a block of lit TNT.
+</details>
+<details>
+  <summary>The World</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">🔗</a>)  
+  <table style="width:50%">
+	<tr>
+		<b>
+		<th rowspan="2">
+		  Development<br>
+		  Level:
+		</th>
+		<th colspan="2">
+		  EXP Required:
+		</th>
+		<th colspan="2">
+		  Unlocks:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<th>
+		  Level:
+		</th>
+		<th>
+		  Cumulative:
+		</th>
+		<th>
+		  Skins:
+		</th>
+		<th>
+		  Skills:
+		</th>
+	</tr>
+	<tr>
+		<td>
+			1
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			N/A
+		</td>
+	</tr>
+	<tr>
+		<td>
+			2
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			Manga, Stand Stats
+		</td>
+		<td>
+			Time Stop (Impulse)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			3
+		</td>
+		<td>
+			150
+		</td>
+		<td>
+			250
+		</td>
+		<td>
+			OVA, 4D
+		</td>
+		<td>
+			Time Stop (2s)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			4
+		</td>
+		<td>
+			200
+		</td>
+		<td>
+			450
+		</td>
+		<td>
+			Heritage, Arcade, Arcade II
+		</td>
+		<td>
+			Time Stop (3s)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			5
+		</td>
+		<td>
+			250
+		</td>
+		<td>
+			700
+		</td>
+		<td>
+			Dark, A-Go!Go!
+		</td>
+		<td>
+			Impale, Time Stop (4s)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			6
+		</td>
+		<td>
+			300
+		</td>
+		<td>
+			1000
+		</td>
+		<td>
+			THE WORLD, Blue
+		</td>
+		<td>
+			Leap, Rebound Leap, Time Stop (5s)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			7
+		</td>
+		<td>
+			350
+		</td>
+		<td>
+			1350
+		</td>
+		<td>
+			The Earth, Beta, Ultimate, Ultimate K
+		</td>
+		<td>
+			Time Stop (9s)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Secret
+		</td>
+		<td colspan="2">
+			Conditional*
+		</td>
+		<td>
+			Over Heaven
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+</table>
+*Be struck by lightning.
+</details>
+
+
