@@ -1191,7 +1191,3 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 </table>
 *Be struck by lightning.
 </details>
-
-![stand_ledge_grab]()
-![stand_ledge_grab]()
-![stand_ledge_grab]()
