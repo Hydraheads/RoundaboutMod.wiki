@@ -71,6 +71,17 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice">ð
 		<td>
 		  1
 		</td>
+	<tr>
+		<td>
+			Dash
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice#dash"><img alt="Dash" src="https://github.com/user-attachments/assets/ca3327cf-ef85-4efa-80dd-d0d9cc1b362d" height="50"></a>
+		</td>
+		<td>
+			1 (20% chance)
+		</td>
+	</tr>
 	</tr>
 </table>
 </details>
@@ -203,10 +214,21 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's
 	</tr>
 	<tr>
 		<td>
+			Dash
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#dash"><img alt="Dash" src="https://github.com/user-attachments/assets/ca3327cf-ef85-4efa-80dd-d0d9cc1b362d" height="50"></a>
+		</td>
+		<td>
+			1 (20% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
 			Vault
 		</td>
 		<td>
-			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#vault"><img alt="Vault" src="" height="50"></a>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#vault"><img alt="Vault" src="https://github.com/user-attachments/assets/6b77948f-ab58-4fc6-b4c5-20e87852e389" height="50"></a>
 		</td>
 		<td>
 			1 (15% chance)
@@ -327,10 +349,21 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Plati
 	</tr>
 	<tr>
 		<td>
+			Dash
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum#dash"><img alt="Dash" src="https://github.com/user-attachments/assets/ca3327cf-ef85-4efa-80dd-d0d9cc1b362d" height="50"></a>
+		</td>
+		<td>
+			1 (20% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
 			Vault
 		</td>
 		<td>
-			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum#vault"><img alt="Vault" src="" height="50"></a>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum#vault"><img alt="Vault" src="https://github.com/user-attachments/assets/eeab511c-54f4-464a-bc7e-5b7dc8f555a6" height="50"></a>
 		</td>
 		<td>
 			1 (15% chance)
@@ -457,10 +490,21 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 	</tr>
 	<tr>
 		<td>
+			Dash
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#dash"><img alt="Dash" src="https://github.com/user-attachments/assets/ca3327cf-ef85-4efa-80dd-d0d9cc1b362d" height="50"></a>
+		</td>
+		<td>
+			1 (20% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
 			Vault
 		</td>
 		<td>
-			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#vault"><img alt="Vault" src="" height="50"></a>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#vault"><img alt="Vault" src="https://github.com/user-attachments/assets/8f20bfcf-32ed-4ac2-b4ae-5b468588632e" height="50"></a>
 		</td>
 		<td>
 			1 (15% chance)
@@ -1148,4 +1192,6 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 *Be struck by lightning.
 </details>
 
-
+![stand_ledge_grab]()
+![stand_ledge_grab]()
+![stand_ledge_grab]()
