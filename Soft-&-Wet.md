@@ -1,43 +1,42 @@
-??? (WIP)
+Soft & Wet is a mixed melee and medium-ranged Main Stand that creates bubbles to achieve various tasks, including .
 
 ![Soft Wet](https://github.com/user-attachments/assets/fd766b44-89ea-4a6b-903a-f04f72d70b44)
 
-## Passive Abilities
-### ???
-???
-
 ## Skills
+### Punch
+
+
 ### Guard
 Positions the stand in front of you to protect you like a shield. Can be temporarily disabled by guard-breaking attacks or after absorbing enough damage. Guard meter replaces EXP bar while active.
 
-### ???
+### Heavy Kick / Encasement Strike
 ???
 
-### ???
+### Barrage of Punches
 ???
 
-### ???
+### Barrage of Bubbles
 ???
 
-### ???
+### Plunder Selection
 ???
 
-### ???
+### Go Beyond
 ???
 
-### ???
+### Bubble Spread
 ???
 
-### ???
+### Bubble Spread Redirect
 ???
 
-### ???
+### Plunder Bubble
 ???
 
-### ???
+### Bubble Pop
 ???
 
-### ???
+### Bubble Redirect
 ???
 
 ### Dash
