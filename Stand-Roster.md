@@ -38,7 +38,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			Main Stand
 		</td>
 		<td>
-			${\color{red}Development \space Paused}$
+			${\color{orange}Development \space Paused}$
 		</td>
 		<td>
 			<img src="" alt="D4CSkins" width="186"/>
@@ -74,6 +74,20 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/King_Crimson">King Crimson</a>
+		</td>
+		<td>
+			Main Stand
+		</td>
+		<td>
+			${\color{red}In \space Development}$
+		</td>
+		<td>
+			<img src="..." alt="KingCrimsonSkins" width="186"/>
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">Magician's Red</a>
 		</td>
 		<td>
@@ -97,7 +111,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			${\color{green}Completed}$
 		</td>
 		<td>
-			<img src="" alt="Soft&WetSkins" width="186"/>
+			<img src="https://github.com/user-attachments/assets/4c917687-e021-4047-b499-23abee9a51d7" alt="Soft&WetSkins" width="186"/>
 		</td>
 	</tr>
 	<tr>
