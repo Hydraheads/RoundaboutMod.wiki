@@ -250,8 +250,98 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's
 <details>
   <summary>Soft & Wet</summary>
 Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">🔗</a>)
-
-  WIP
+  <table style="width:50%">
+	<tr>
+		<b>
+		<th>
+		  Ability Name:
+		</th>
+		<th>
+		  Icon:
+		</th>
+		<th>
+		  Experience Value:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<td>
+			Stand Mining
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			1 (38% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Punch
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#punch"><img alt="Punch" src="" height="50"></a>
+		</td>
+		<td>
+			1 (Normal Hit), 2 (Final combo hit) 
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Encasement Strike (Fully Charged)
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#heavy-kick--encasement-strike"><img alt="Encasement Strike" src="" height="50"></a>
+		</td>
+		<td>
+			5
+		</td>
+	</tr>
+	<tr>
+		<td>
+		Barrage of Punches
+		</td>
+		<td>
+		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#barrage-of-punches"><img alt="PunchBarrage" src="" height="50"></a>
+		</td>
+		<td>
+		  8 (Last Hit)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Explosive Bubble
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#toggle-shooting-mode"><img alt="ExplosiveBubble" src="" height="50"></a>
+		</td>
+		<td>
+			AMOUNT
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Dash
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#dash"><img alt="Dash" src="" height="50"></a>
+		</td>
+		<td>
+			1 (20% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Vault
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#vault"><img alt="Vault" src="" height="50"></a>
+		</td>
+		<td>
+			1 (15% chance)
+		</td>
+	</tr>
+</table>
 </details>
 <details>
   <summary>Star Platinum</summary>
