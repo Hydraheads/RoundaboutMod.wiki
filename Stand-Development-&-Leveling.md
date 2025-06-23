@@ -853,7 +853,171 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's
 <details>
   <summary>Soft & Wet</summary>
 Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">🔗</a>)
-  ...
+  <table style="width:50%">
+	<tr>
+		<b>
+		<th rowspan="2">
+		  Development<br>
+		  Level:
+		</th>
+		<th colspan="2">
+		  EXP Required:
+		</th>
+		<th colspan="2">
+		  Unlocks:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<th>
+		  Level:
+		</th>
+		<th>
+		  Cumulative:
+		</th>
+		<th>
+		  Skins:
+		</th>
+		<th>
+		  Skills:
+		</th>
+	</tr>
+	<tr>
+		<td>
+			1
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			N/A
+		</td>
+	</tr>
+	<tr>
+		<td>
+			2
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			Manga
+		</td>
+		<td>
+			Bubble Spread, Bubble Spread Redirect
+		</td>
+	</tr>
+	<tr>
+		<td>
+			3
+		</td>
+		<td>
+			155
+		</td>
+		<td>
+			255
+		</td>
+		<td>
+			Debut
+		</td>
+		<td>
+			Bubble Scaffolding
+		</td>
+	</tr>
+	<tr>
+		<td>
+			4
+		</td>
+		<td>
+			210
+		</td>
+		<td>
+			465
+		</td>
+		<td>
+			Striped, Colors
+		</td>
+		<td>
+			Toggle Shooting Mode, Barrage of Bubbles
+		</td>
+	</tr>
+	<tr>
+		<td>
+			5
+		</td>
+		<td>
+			265
+		</td>
+		<td>
+			730
+		</td>
+		<td>
+			Figure
+		</td>
+		<td>
+			Item Launching Bubble
+		</td>
+	</tr>
+	<tr>
+		<td>
+			6
+		</td>
+		<td>
+			320
+		</td>
+		<td>
+			1050
+		</td>
+		<td>
+			Sunken, Sunken G
+		</td>
+		<td>
+			Water Shield
+		</td>
+	</tr>
+	<tr>
+		<td>
+			7
+		</td>
+		<td>
+			375
+		</td>
+		<td>
+			1425
+		</td>
+		<td>
+			The King, Beta
+		</td>
+		<td>
+			Go Beyond
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Secret
+		</td>
+		<td colspan="2">
+			Conditional*
+		</td>
+		<td>
+			Kira
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+</table>
+*Eat a <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Locacaca-&-New-Locacaca#new-locacaca">New Locacaca</a> near a cat.
+</details>
 </details>
 <details>
   <summary>Star Platinum</summary>
@@ -932,7 +1096,7 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Plati
 			175
 		</td>
 		<td>
-			OVA, 4D
+			OVA, 4D, JOJOVELLER, Vol 39
 		</td>
 		<td>
 			Leap, Rebound Leap
@@ -949,7 +1113,7 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Plati
 			375
 		</td>
 		<td>
-			Green, Arcade
+			Green, Green II, Arcade
 		</td>
 		<td>
 			Super Inhale
@@ -966,7 +1130,7 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Plati
 			625
 		</td>
 		<td>
-			Baseball, JoJonium
+			Arcade II, Baseball, Jump 13
 		</td>
 		<td>
 			Impale
@@ -983,7 +1147,7 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Plati
 			925
 		</td>
 		<td>
-			Part 4
+			JoJonium, Part 4, Gold Spirit
 		</td>
 		<td>
 			Time Stop, Time Stop (Impulse)
@@ -1134,7 +1298,7 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 			700
 		</td>
 		<td>
-			Dark, A-Go!Go!
+			Dark, A-Go!Go!, Scarlet
 		</td>
 		<td>
 			Impale, Time Stop (4s)
