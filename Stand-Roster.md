@@ -38,10 +38,24 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			Main Stand
 		</td>
 		<td>
-			${\color{red}In \space Development}$
+			${\color{red}Development \space Paused}$
 		</td>
 		<td>
 			<img src="" alt="D4CSkins" width="186"/>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Hey-Ya!">Hey Ya!</a>
+		</td>
+		<td>
+			Secondary
+		</td>
+		<td>
+			${\color{red}In \space Development}$
+		</td>
+		<td>
+			<img src="..." alt="HeyYaSkins" width="186"/>
 		</td>
 	</tr>
 	<tr>
@@ -80,7 +94,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			Main Stand
 		</td>
 		<td>
-			${\color{red}In \space Development}$
+			${\color{green}Completed}$
 		</td>
 		<td>
 			<img src="" alt="Soft&WetSkins" width="186"/>
