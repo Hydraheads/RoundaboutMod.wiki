@@ -280,7 +280,7 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet
 			Punch
 		</td>
 		<td>
-			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#punch"><img alt="Punch" src="" height="50"></a>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#punch"><img alt="Punch" src="https://github.com/user-attachments/assets/9f0ae1ab-6104-4f40-815b-eb6c377272d4" height="50"></a>
 		</td>
 		<td>
 			1 (Normal Hit), 2 (Final combo hit) 
@@ -288,13 +288,13 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet
 	</tr>
 	<tr>
 		<td>
-			Encasement Strike (Fully Charged)
+			Heavy Kick / Encasement Strike
 		</td>
 		<td>
-			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#heavy-kick--encasement-strike"><img alt="Encasement Strike" src="" height="50"></a>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#heavy-kick--encasement-strike"><img alt="Encasement Strike" src="https://github.com/user-attachments/assets/77f8164b-2898-415f-a2c8-1373fdd99993" height="50"></a>
 		</td>
 		<td>
-			5
+			1 (Heavy Kick), 5 (Encasement Strike)
 		</td>
 	</tr>
 	<tr>
@@ -302,7 +302,7 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet
 		Barrage of Punches
 		</td>
 		<td>
-		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#barrage-of-punches"><img alt="PunchBarrage" src="" height="50"></a>
+		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#barrage-of-punches"><img alt="PunchBarrage" src="https://github.com/user-attachments/assets/8bbc0fba-71bf-418a-a846-a48944663484" height="50"></a>
 		</td>
 		<td>
 		  8 (Last Hit)
@@ -313,10 +313,34 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet
 			Explosive Bubble
 		</td>
 		<td>
-			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#toggle-shooting-mode"><img alt="ExplosiveBubble" src="" height="50"></a>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#toggle-shooting-mode"><img alt="ExplosiveBubble" src="https://github.com/user-attachments/assets/922d39b2-c6a1-4d3f-99dd-8c735c016a70" height="50"></a>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#barrage-of-bubbles"><img alt="BubbleBarrage" src="https://github.com/user-attachments/assets/e21033cc-142a-4d61-830f-c2311dc0ad8f" height="50"></a>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#item-launching-bubble"><img alt="ItemBubble" src="https://github.com/user-attachments/assets/eb3b6ad4-fc85-415e-825b-c938bdef7a89" height="50"></a>
 		</td>
 		<td>
-			AMOUNT
+			1
+		</td>
+	</tr>
+	<tr>
+		<td>
+		Encasement Bubble
+		</td>
+		<td>
+		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#encasement-bubble"><img alt="EncasementBubble" src="https://github.com/user-attachments/assets/f7d82568-8cb2-4aeb-ac82-7cb1d98e7b28" height="50"></a>
+		</td>
+		<td>
+		  1
+		</td>
+	</tr>
+	<tr>
+		<td>
+		Bubble Scaffold
+		</td>
+		<td>
+		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#bubble-scaffolding"><img alt="BubbleScaffold" src="https://github.com/user-attachments/assets/78b85544-02e7-4e62-95ef-5b19fb78a237" height="50"></a>
+		</td>
+		<td>
+		  1
 		</td>
 	</tr>
 	<tr>
@@ -324,7 +348,7 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet
 			Dash
 		</td>
 		<td>
-			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#dash"><img alt="Dash" src="" height="50"></a>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#dash"><img alt="Dash" src="https://github.com/user-attachments/assets/f7e1a21f-d9a2-40ea-bd17-63d4185a8431" height="50"></a>
 		</td>
 		<td>
 			1 (20% chance)
@@ -335,7 +359,7 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet
 			Vault
 		</td>
 		<td>
-			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#vault"><img alt="Vault" src="" height="50"></a>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#vault"><img alt="Vault" src="https://github.com/user-attachments/assets/08ae0388-ee12-45a3-a39b-a6bc0b947a80" height="50"></a>
 		</td>
 		<td>
 			1 (15% chance)
