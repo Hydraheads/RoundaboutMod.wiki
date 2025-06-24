@@ -1,6 +1,6 @@
 The World is a powerful close-ranged Main Stand that is similar to Star Platinum but trades precision for increased timestop length and close range power.
 
-<img src="https://github.com/user-attachments/assets/b16c1fca-4055-4373-88c6-f253db773a77" height="320"/>
+<img src="https://github.com/user-attachments/assets/8d15af0e-c91f-46e8-95e8-ec6b23f41963" height="320"/>
 
 # Moveset
 
