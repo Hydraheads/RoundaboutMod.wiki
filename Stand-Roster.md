@@ -52,7 +52,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			Secondary
 		</td>
 		<td>
-			${\color{red}In \space Development}$
+			${\color{green}Completed}$
 		</td>
 		<td>
 			<img src="..." alt="HeyYaSkins" width="186"/>
@@ -74,20 +74,6 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
-			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/King_Crimson">King Crimson</a>
-		</td>
-		<td>
-			Main Stand
-		</td>
-		<td>
-			${\color{red}In \space Development}$
-		</td>
-		<td>
-			<img src="..." alt="KingCrimsonSkins" width="186"/>
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red">Magician's Red</a>
 		</td>
 		<td>
@@ -98,6 +84,20 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 		</td>
 		<td>
 			<img src="https://github.com/user-attachments/assets/eca248f1-d6ac-4843-994b-186b8e96d514" alt="MagiciansRedSkins" width="186"/>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Mandom">Mandom</a>
+		</td>
+		<td>
+			Secondary
+		</td>
+		<td>
+			${\color{green}Completed}$
+		</td>
+		<td>
+			<img src="https://github.com/user-attachments/assets/470d2c9e-6e6b-42c1-987a-1857fa8f7b6f" alt="MandomSkins" width="186"/>
 		</td>
 	</tr>
 	<tr>
