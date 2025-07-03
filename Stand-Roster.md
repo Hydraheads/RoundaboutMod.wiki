@@ -139,7 +139,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			${\color{red}In \space Development}$
 		</td>
 		<td>
-			<img src="" alt="Survivor" width="186"/>
+			<img src="https://github.com/user-attachments/assets/91955399-37e3-444d-8ba1-9514a3f08473" alt="Survivor" width="186"/>
 		</td>
 	</tr>
 	<tr>
