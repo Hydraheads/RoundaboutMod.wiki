@@ -18,6 +18,20 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Achtung-Baby">Achtung Baby</a>
+		</td>
+		<td>
+			Secondary
+		</td>
+		<td>
+			${\color{orange}In \space Development}$
+		</td>
+		<td>
+			<img src="" alt="AchtungSkins" width="186"/>
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella">Cinderella</a>
 		</td>
 		<td>
@@ -38,7 +52,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			Main Stand
 		</td>
 		<td>
-			${\color{orange}Development \space Paused}$
+			${\color{red}Development \space Dropped}$
 		</td>
 		<td>
 			<img src="" alt="D4CSkins" width="186"/>
@@ -55,7 +69,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			${\color{green}Completed}$
 		</td>
 		<td>
-			<img src="..." alt="HeyYaSkins" width="186"/>
+			<img src="https://github.com/user-attachments/assets/5e4de102-76a8-47c1-b15f-1deb24bcf7f2" alt="HeyYaSkins" width="186"/>
 		</td>
 	</tr>
 	<tr>
@@ -102,6 +116,20 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Ratt">Ratt</a>
+		</td>
+		<td>
+			Main Stand
+		</td>
+		<td>
+			${\color{orange}In \space Development}$
+		</td>
+		<td>
+			<img src="" alt="RattSkins" width="186"/>
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet">Soft & Wet</a>
 		</td>
 		<td>
@@ -136,7 +164,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			Secondary
 		</td>
 		<td>
-			${\color{red}In \space Development}$
+			${\color{green}Completed}$
 		</td>
 		<td>
 			<img src="https://github.com/user-attachments/assets/91955399-37e3-444d-8ba1-9514a3f08473" alt="Survivor" width="186"/>
