@@ -24,7 +24,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			Secondary
 		</td>
 		<td>
-			${\color{orange}In \space Development}$
+			${\color{green}Completed}$
 		</td>
 		<td>
 			<img src="" alt="AchtungSkins" width="186"/>
