@@ -76,7 +76,7 @@ Opens an interface that allows the user to create Lucky Lipstick and [Visages](h
   </tr>
   <tr>
     <td>
-        <img src="https://github.com/user-attachments/assets/9fa9e184-c6c3-4254-920c-a0fdf9fad33b" height="48"/>
+        <img src="https://github.com/user-attachments/assets/3429bd41-48a1-4859-94e1-f32897c1fe13" height="48"/>
     </td>
     <td>
         <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Visages#character-visages">Character Visage</a>
