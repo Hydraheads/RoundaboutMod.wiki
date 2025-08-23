@@ -30,6 +30,8 @@
 
 `/roundaboutSetStandExp @p <number>` - Sets the target's current stand Exp to a desired value.
 
+`/roundaboutGenerateD4CWorld` - Generates and transports the player to a Parallel World. D4C has been dropped by its developer, so this command has little use.
+
 # Debug Commands
 Currently, some commands exist for debug reasons, and are only in the Fabric version of the mod (due to them being irrelevant to people not making the mod). DR stands for Debug Roundabout.
 
@@ -39,7 +41,9 @@ Currently, some commands exist for debug reasons, and are only in the Fabric ver
 
 `/drAttack` - For making mobs with stands attack.
 
-`/drSpecial` - For making mobs with stands barrage.
+`/drBarrage` - For making mobs with stands barrage.
+
+`/drGuard` - For making mobs with stands guard.
 
 `/drCancel` - For making mobs with stands cancel moves they are currently doing.
 
