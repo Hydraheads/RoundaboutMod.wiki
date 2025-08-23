@@ -1,6 +1,6 @@
 Cinderella is a Secondary Stand that allows the user to manipulate the beauty and appearance of themselves and others through the use of techniques and created items.
 
-<img src="https://github.com/user-attachments/assets/6ee132a5-7cce-49f6-af81-f4f84570ac36" height="320"/>
+<img src="https://github.com/user-attachments/assets/c83e7d50-fa73-4913-9832-cb65075aee6a" height="320"/>
 
 ## Passive Abilities
 ### Visages
