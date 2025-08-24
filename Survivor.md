@@ -1,6 +1,6 @@
 Survivor is a Secondary Stand that allows the user to enrage entities, enhancing their physical abilities and causing them to target one-another.
 
-<img src="" height="320"/>
+<img src="https://github.com/user-attachments/assets/9735370d-a414-4737-9e0d-7d2a99673ec6" height="320"/>
 
 ## Skills
 ### Summon Stand
