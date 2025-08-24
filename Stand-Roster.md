@@ -125,7 +125,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			${\color{orange}In \space Development}$
 		</td>
 		<td>
-			<img src="" alt="RattSkins" width="186"/>
+			<img src="https://github.com/user-attachments/assets/0be025ce-0d3b-4cec-b313-985e807cdfee" alt="RattSkins" width="186"/>
 		</td>
 	</tr>
 	<tr>
