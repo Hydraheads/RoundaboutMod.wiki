@@ -1,6 +1,6 @@
 Soft & Wet is a mixed melee and medium-ranged Main Stand that creates bubbles to attack and achieve various tasks.
 
-<img src="https://github.com/user-attachments/assets/52474ea7-1310-4e39-a562-6ea7764732ae" height="320"/>
+<img src="https://github.com/user-attachments/assets/de923037-1acc-4919-a484-7e60a204f646" height="320"/>
 
 ## Skills
 ### Punch
