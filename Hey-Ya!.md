@@ -1,6 +1,6 @@
 Hey Ya! is a Secondary Stand that speaks to its user, giving them guidance and acting as a companion.
 
-<img src="https://github.com/user-attachments/assets/ec1d0d5a-7e3f-4e8e-98af-5b7c35a28580" height="320"/>
+<img src="https://github.com/user-attachments/assets/32190965-41eb-49e6-819c-0d9d441f66f1" height="320"/>
 
 ## Skills
 ### Lookout Mode
