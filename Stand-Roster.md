@@ -172,6 +172,20 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Walking-Heart">Walking Heart</a>
+		</td>
+		<td>
+			Secondary
+		</td>
+		<td>
+			-
+		</td>
+		<td>
+			<img src="" alt="WalkingHeartSkins" width="186"/>
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World">The World</a>
 		</td>
 		<td>
