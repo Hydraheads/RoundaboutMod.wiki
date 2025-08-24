@@ -123,7 +123,7 @@ If right-clicked like a Villager, Aestheticians will trade [Visages](https://git
   </tr>
   <tr>
     <td>
-        <img src="https://github.com/user-attachments/assets/9fa9e184-c6c3-4254-920c-a0fdf9fad33b" height="48"/>
+        <img src="https://github.com/user-attachments/assets/099cfa3d-6564-4d54-afac-9da57486bdc4" height="48"/>
     </td>
     <td>
         <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Visages#character-visages">Character Visage</a>
