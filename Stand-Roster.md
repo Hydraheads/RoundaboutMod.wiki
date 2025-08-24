@@ -178,10 +178,10 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			Secondary
 		</td>
 		<td>
-			-
+			${\color{orange}In \space Development}$
 		</td>
 		<td>
-			<img src="" alt="WalkingHeartSkins" width="186"/>
+			<img src="https://github.com/user-attachments/assets/f548951e-4e14-4518-9b9f-9c003dceddd4" alt="WalkingHeartSkins" width="186"/>
 		</td>
 	</tr>
 	<tr>
