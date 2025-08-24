@@ -1,4 +1,4 @@
-??? (WIP)
+??? (D4C has been dropped by its developer)
 
 ![D4C](https://github.com/user-attachments/assets/f8386856-b30a-41be-a838-6439889d4758)
 
