@@ -19,6 +19,11 @@ The Faceless effect darkens the texture of the effected entity and applies an te
 
 The Hex effect makes the player unable to eat Enchanted Golden Apples. At level 2, it prevents eating regular golden apples as well. Potions of Hex can be brewed from [Locacaca Pits](https://github.com/Hydraheads/RoundaboutMod/wiki/Locacaca-&-New-Locacaca) and Awkward Potions.
 
+# Melting
+<img height="160" alt="melting" src="https://github.com/user-attachments/assets/7044d858-6200-4d8f-a91f-a206baed7748" />
+
+The effect is inflicted by [Ratt](https://github.com/Hydraheads/RoundaboutMod/wiki/Ratt) when hit by one of its darts.
+
 # Stand Virus
 ![EffectStandVirus](https://github.com/user-attachments/assets/62bc8c65-89c2-4b3f-9f20-e4a5c5ee4457)
 
