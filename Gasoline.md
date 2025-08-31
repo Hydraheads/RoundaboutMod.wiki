@@ -6,4 +6,5 @@ The Gasoline Can is a medium-range throwing weapon that bounces 3 times, creatin
 
 # Bucket of Gasoline Splatter
 <img height="128" alt="gasoline_bucket" src="https://github.com/user-attachments/assets/16c875b0-851e-4287-8b07-9caa42254c88" /> 
+
 Buckets can be filled with gasoline if used on either of the 2 larger gasoline splatter variants. Using a Bucket of Gasoline Splatter throws a gasoline projectile, allowing the user to douse a target with flammable gas.
