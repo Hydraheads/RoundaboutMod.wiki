@@ -47,8 +47,14 @@ Flesh Blocks are created when a mob is killed while under the effect of [Ratt](h
     <th rowspan="5">
       <img src="https://github.com/user-attachments/assets/a4b47d5c-afaf-4396-92e7-76da27b25af5" alt="FleshChunk" width="128"/>
     </th>
-    <th colspan="3">
+    <th>
+      <br/>
+    </th>
+    <th colspan="2">
       Attributes:
+    </th>
+    <th>
+      Effects:
     </th>
   </b>
   </tr>
@@ -59,7 +65,10 @@ Flesh Blocks are created when a mob is killed while under the effect of [Ratt](h
       <b>Hunger:</b>
     </td>
 	<td>
-      2 ()
+      2 (<img src="https://github.com/user-attachments/assets/3346c5ea-4802-4e85-93c5-87898e68e613" height="11"/>)
+    <td rowspan="2">
+      N/A
+    </td>
   </tr>
   <tr>
     <td>
@@ -77,6 +86,9 @@ Flesh Blocks are created when a mob is killed while under the effect of [Ratt](h
     </td>
     <td>
       4 ()
+    </td>
+    <td rowspan="2">
+      N/A
     </td>
   </tr>
   <tr>
