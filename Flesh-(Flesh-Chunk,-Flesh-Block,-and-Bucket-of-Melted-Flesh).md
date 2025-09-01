@@ -75,7 +75,7 @@ Flesh Blocks are created when a mob is killed while under the effect of [Ratt](h
       <b>Saturation:</b>
     </td>
 	<td>
-      3 (<img height="11" alt="Sat0 2-0 4" src="https://github.com/user-attachments/assets/f4f6c717-f743-4a86-a7ae-09bd70006110" /><img height="11" alt="Sat0 2-0 4" src="https://github.com/user-attachments/assets/ae8065e8-888c-474a-bfa5-914796786c8d" />)
+      2.4 (<img height="11" alt="Sat0 2-0 4" src="https://github.com/user-attachments/assets/f4f6c717-f743-4a86-a7ae-09bd70006110" /><img height="11" alt="Sat0 2-0 4" src="https://github.com/user-attachments/assets/ae8065e8-888c-474a-bfa5-914796786c8d" />)
     </td>
   </tr>
     <td rowspan="2">
@@ -96,7 +96,7 @@ Flesh Blocks are created when a mob is killed while under the effect of [Ratt](h
       <b>Saturation:</b>
     </td>
     <td>
-      3 (<img height="11" alt="Sat0 2-0 4" src="https://github.com/user-attachments/assets/f4f6c717-f743-4a86-a7ae-09bd70006110" /><img height="11" alt="Sat0 2-0 4" src="https://github.com/user-attachments/assets/ae8065e8-888c-474a-bfa5-914796786c8d" />)
+      2.4 (<img height="11" alt="Sat0 2-0 4" src="https://github.com/user-attachments/assets/f4f6c717-f743-4a86-a7ae-09bd70006110" /><img height="11" alt="Sat0 2-0 4" src="https://github.com/user-attachments/assets/ae8065e8-888c-474a-bfa5-914796786c8d" />)
     </td>
   </tr>
 </table>
