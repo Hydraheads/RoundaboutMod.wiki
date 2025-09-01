@@ -2,7 +2,7 @@
   <tr>
   <b>
     <th rowspan="4">
-      <img src="" alt="Glaives" width="128"/>
+      <img src="https://github.com/user-attachments/assets/4cddff38-2eba-4e06-b8d8-dd187eafae84" alt="Glaives" width="128"/>
     </th>
     <th colspan="7">
       Damage:
@@ -39,7 +39,7 @@
   </tr>
   <tr>
     <td>
-      <b>Uncharged:</b>
+      <b>Basic:</b>
     </td>
     <td>
       5
@@ -86,7 +86,7 @@
       21
     </td>
     <td>
-      Bleed (00:20) (Bleed II if not wood)
+      Bleed (00:20)<br>(Bleed II if not wood)
     </td>
   </tr>
 </table>
