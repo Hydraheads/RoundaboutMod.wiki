@@ -106,7 +106,7 @@ Locacaca can be found growing in Jungle biomes and Locacaca Pits can be found in
   </b>
   </tr>
     <td rowspan="3">
-      <b>Near Living Entity:</b>
+      <b>Near Entity:</b>
     </td>
     <td>
       <b>Hunger:</b>
@@ -114,7 +114,7 @@ Locacaca can be found growing in Jungle biomes and Locacaca Pits can be found in
 	<td>
       4 (<img src="https://github.com/user-attachments/assets/a2d51a34-ec40-49ad-b407-d52f271aa1a9" height="11"/><img src="https://github.com/user-attachments/assets/a2d51a34-ec40-49ad-b407-d52f271aa1a9" height="11"/>)
     <td rowspan="3">
-      Fuse, transferring all damage and petrification to entity. 60s cooldown.
+      Transfer all damage and petrification to entity. 60s cooldown.
     </td>
   </tr>
   <tr>
