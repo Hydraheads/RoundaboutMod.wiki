@@ -68,7 +68,7 @@
 </table>
 
 ## Properties
-Locacaca are a food item that fully heals the player in exchange for transforming a random part of the player's body to stone. Once a player has been turned to stone, any Locacaca eaten will cure the petrified part instead of healing the player and will petrify a new body part. Petrification is cured on death or can be transferred to another nearby player or mob by eating a New Locacaca.
+Locacaca are a food item that fully heals the player in exchange for transforming a random part of the player's body to stone. Once a player has been turned to stone, any Locacaca eaten will cure the petrified part instead of healing the player and will petrify a new body part. Petrification is cured on death or can be transferred to another nearby player or mob by eating a [New Locacaca](https://github.com/Hydraheads/RoundaboutMod/wiki/New-Locacaca).
 
 Petrification Effects:
 * **Head:** Applies a visual overlay, similar to a Pumpkin, decreasing effective field of view.
