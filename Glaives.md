@@ -1,3 +1,96 @@
+<table style="width:100%">
+  <tr>
+  <b>
+    <th rowspan="4">
+      <img src="" alt="Glaives" width="128"/>
+    </th>
+    <th colspan="7">
+      Damage:
+    </th>
+    <th rowspan="2">
+      Effects:
+    </th>
+  </b>
+  </tr>
+  <tr>
+  <b>
+    <th>
+      <br/>
+    </th>
+    <td>
+      Wood
+    </td>
+    <td>
+      Stone
+    </td>
+    <td>
+      Iron
+    </td>
+    <td>
+      Gold
+    </td>
+    <td>
+      Diamond
+    </td>
+    <td>
+      Netherite
+    </td>
+  </b>
+  </tr>
+  <tr>
+    <td>
+      <b>Uncharged:</b>
+    </td>
+    <td>
+      5
+    </td>
+    <td>
+      6
+    </td>
+    <td>
+      7
+    </td>
+    <td>
+      5
+    </td>
+    <td>
+      8
+    </td>
+    <td>
+      9
+    </td>
+    <td>
+      None
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Charged:</b>
+    </td>
+    <td>
+      9
+    </td>
+    <td>
+      12
+    </td>
+    <td>
+      14
+    </td>
+    <td>
+      15
+    </td>
+    <td>
+      17
+    </td>
+    <td>
+      21
+    </td>
+    <td>
+      Bleed (00:20) (Bleed II if not wood)
+    </td>
+  </tr>
+</table>
+
 ![GlaiveRecipe](https://github.com/user-attachments/assets/470607b9-e554-42df-aad0-925199fbceaf)
 ![NetheriteGlaiveSmithing](https://github.com/user-attachments/assets/47ba89b3-3bc2-40d1-b23a-cc87bba88665)
 # Properties
@@ -9,5 +102,3 @@ Causing a mob or player to bleed using a glaive's charged attack or certain stan
 * Red Blood - Players, most mobs - no significant effects
 * Blue hemolymph - Spider variants, Bees - slows entities walking over it comparably to Soul Sand. 
 * Purple Blood - Endermen - causes mobs or players that step on it to teleport a short distance similarly to Chorus Fruit.
-
-
