@@ -16,7 +16,7 @@
       <b>Hunger:</b>
     </td>
 	<td>
-      8 (<img src="https://github.com/user-attachments/assets/a2d51a34-ec40-49ad-b407-d52f271aa1a9" height="11"/><img src="https://github.com/user-attachments/assets/a2d51a34-ec40-49ad-b407-d52f271aa1a9" height="11"/><img src="https://github.com/user-attachments/assets/a2d51a34-ec40-49ad-b407-d52f271aa1a9" height="11"/><img src="https://github.com/user-attachments/assets/a2d51a34-ec40-49ad-b407-d52f271aa1a9" height="11"/>)
+      2 (<img src="https://github.com/user-attachments/assets/a2d51a34-ec40-49ad-b407-d52f271aa1a9" height="11"/>)
     <td rowspan="2">
       No Effect
     </td>
