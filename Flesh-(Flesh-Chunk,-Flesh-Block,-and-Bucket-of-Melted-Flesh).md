@@ -88,7 +88,7 @@ Flesh Blocks are created when a mob is killed while under the effect of [Ratt](h
       4 (<img src="https://github.com/user-attachments/assets/0a50c231-86f9-40d2-9e8f-96abf4d4f0b6" height="11"/><img src="https://github.com/user-attachments/assets/0a50c231-86f9-40d2-9e8f-96abf4d4f0b6" height="11"/>)
     </td>
     <td rowspan="2">
-      Hunger (0:20) (100% chance)
+      Hunger (0:20)
     </td>
   </tr>
   <tr>
