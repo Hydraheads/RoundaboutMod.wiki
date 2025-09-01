@@ -2,7 +2,7 @@
   <tr>
   <b>
     <th rowspan="5">
-      <img src="https://github.com/user-attachments/assets/cab6cac2-ffe2-4eb3-9a58-9bb0e556498a" alt="CoffeeGum" width="128"/>
+      <img src="https://github.com/user-attachments/assets/c11bba4d-9918-4cd3-a2a4-dfbf83e02fc6" alt="CoffeeGum" width="128"/>
     </th>
     <th colspan="2">
       Attributes:
