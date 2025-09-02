@@ -1,6 +1,4 @@
 # Gasoline Can
-
-
 <table style="width:100%">
   <tr>
   <b>
