@@ -32,7 +32,7 @@
       <b>Saturation:</b>
     </td>
 	<td>
-      0.4 (<img height="11" alt="Sat0 6-0 8" src="https://github.com/user-attachments/assets/f601b502-55e6-446b-bbb4-5eeeba8141bf" />)
+      0.8 (<img height="11" alt="Sat0 6-0 8" src="https://github.com/user-attachments/assets/f601b502-55e6-446b-bbb4-5eeeba8141bf" />)
     </td>
   </tr>
     <td>
@@ -61,7 +61,7 @@
       <b>Saturation:</b>
     </td>
     <td>
-      0.4 (<img height="11" alt="Sat0 6-0 8" src="https://github.com/user-attachments/assets/f601b502-55e6-446b-bbb4-5eeeba8141bf" />)
+      0.8 (<img height="11" alt="Sat0 6-0 8" src="https://github.com/user-attachments/assets/f601b502-55e6-446b-bbb4-5eeeba8141bf" />)
     </td>
   </tr>
 </table>
