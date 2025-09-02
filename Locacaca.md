@@ -32,7 +32,7 @@
       <b>Saturation:</b>
     </td>
 	<td>
-      1 (<img height="11" alt="Sat0 6-0 8" src="https://github.com/user-attachments/assets/f601b502-55e6-446b-bbb4-5eeeba8141bf" />)
+      0.4 (<img height="11" alt="Sat0 6-0 8" src="https://github.com/user-attachments/assets/f601b502-55e6-446b-bbb4-5eeeba8141bf" />)
     </td>
   </tr>
     <td>
@@ -53,7 +53,7 @@
       4 (<img src="https://github.com/user-attachments/assets/a2d51a34-ec40-49ad-b407-d52f271aa1a9" height="11"/><img src="https://github.com/user-attachments/assets/a2d51a34-ec40-49ad-b407-d52f271aa1a9" height="11"/>)
     </td>
     <td rowspan="3">
-      Reposition petrification
+      Relocate petrification
     </td>
   </tr>
   <tr>
@@ -61,7 +61,7 @@
       <b>Saturation:</b>
     </td>
     <td>
-      1 (<img height="11" alt="Sat0 6-0 8" src="https://github.com/user-attachments/assets/f601b502-55e6-446b-bbb4-5eeeba8141bf" />)
+      0.4 (<img height="11" alt="Sat0 6-0 8" src="https://github.com/user-attachments/assets/f601b502-55e6-446b-bbb4-5eeeba8141bf" />)
     </td>
   </tr>
 </table>
