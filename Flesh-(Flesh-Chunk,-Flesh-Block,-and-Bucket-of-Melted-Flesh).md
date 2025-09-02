@@ -124,9 +124,9 @@ Flesh Chunks are produced when a Flesh Block is harvested or broken. Flesh Chunk
     <td align="center">
       Flesh Block (Full)
       <br>
-      <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-%28Flesh-Chunk%2C-Flesh-Block%2C-and-Bucket-of-Melted-Flesh%29/_edit#flesh-block"><img src="https://github.com/user-attachments/assets/47c5bf0b-64c2-48ba-85e3-d38d617d217c" alt="FleshBlock" width="64"/>
+      <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-%28Flesh-Chunk%2C-Flesh-Block%2C-and-Bucket-of-Melted-Flesh"><img src="https://github.com/user-attachments/assets/47c5bf0b-64c2-48ba-85e3-d38d617d217c" alt="FleshBlock" width="64"/>
     </td>
   </tr>
 </table>
 
-Buckets of Melted Flesh can be made by using an empty bucket on a complete [Flesh Block](https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-%28Flesh-Chunk%2C-Flesh-Block%2C-and-Bucket-of-Melted-Flesh%29/_edit#flesh-block). Right-clicking while holding a Bucket of Melting Flesh will release a Flesh Chunk projectile that creates 1-4 Flesh Block tiles on the ground equaling to a total value of up to 4 [Flesh Chunks](https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-%28Flesh-Chunk%2C-Flesh-Block%2C-and-Bucket-of-Melted-Flesh%29/_edit#flesh-block) (Confinement can reduce amount). If surroundings make placing Flesh Block tiles impossible, 4 Flesh Chunks will be dropped as items on impact.
+Buckets of Melted Flesh can be made by using an empty bucket on a complete [Flesh Block](https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-%28Flesh-Chunk%2C-Flesh-Block%2C-and-Bucket-of-Melted-Flesh). Right-clicking while holding a Bucket of Melting Flesh will release a Flesh Chunk projectile that creates 1-4 Flesh Block tiles on the ground equaling to a total value of up to 4 [Flesh Chunks](https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-%28Flesh-Chunk%2C-Flesh-Block%2C-and-Bucket-of-Melted-Flesh) (Confinement can reduce amount). If surroundings make placing Flesh Block tiles impossible, 4 Flesh Chunks will be dropped as items on impact.
