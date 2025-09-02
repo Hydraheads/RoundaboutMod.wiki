@@ -101,4 +101,32 @@ Flesh Blocks are created when a mob is killed while under the effect of [Ratt](h
   </tr>
 </table>
 
-Flesh Chunks are dropped when a Flesh Block is broken. Flesh Chunks can be eaten or placed on the ground to create a Flesh Block layer. To most players, flesh chunks restore some hunger and inflict the Hunger effect, but Ratt users restore more hunger and incur no penalties when eating Flesh Chunks.
+Flesh Chunks are produced when a Flesh Block is harvested or broken. Flesh Chunks can be eaten or placed on the ground to create a Flesh Block layer. To most players, flesh chunks restore some hunger and inflict the Hunger effect, but Ratt users restore more hunger and incur no penalties when eating Flesh Chunks.
+
+# Bucket of Melted Flesh
+<table style="width:100%">
+  <tr>
+  <b>
+    <th rowspan="2">
+      <img src="https://github.com/user-attachments/assets/516e6498-8e56-42c2-b88a-902eea51f460" alt="FleshBucket" width="128"/>
+    </th>
+    <th colspan="2">
+      Source:
+    </th>
+  </b>
+  </tr>
+  <tr>
+    <td rowspan="4" align="center">
+		Empty Bucket
+		<br>
+		<img src="https://github.com/user-attachments/assets/0f81ebb3-9d43-43f4-8927-1e3cac4e3d66" alt="Bucket" width="64"/>
+    </td>
+    <td align="center">
+      Flesh Block (Full)
+      <br>
+      <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-%28Flesh-Chunk%2C-Flesh-Block%2C-and-Bucket-of-Melted-Flesh%29/_edit#flesh-block"><img src="https://github.com/user-attachments/assets/47c5bf0b-64c2-48ba-85e3-d38d617d217c" alt="FleshBlock" width="64"/>
+    </td>
+  </tr>
+</table>
+
+Buckets of Melted Flesh can be made by using an empty bucket on a complete [Flesh Block](https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-%28Flesh-Chunk%2C-Flesh-Block%2C-and-Bucket-of-Melted-Flesh%29/_edit#flesh-block). Right-clicking while holding a Bucket of Melting Flesh will release a Flesh Chunk projectile that creates 1-4 Flesh Block tiles on the ground equaling to a total value of up to 4 [Flesh Chunks](https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-%28Flesh-Chunk%2C-Flesh-Block%2C-and-Bucket-of-Melted-Flesh%29/_edit#flesh-block) (Confinement can reduce amount). If surroundings make placing Flesh Block tiles impossible, 4 Flesh Chunks will be dropped as items on impact.
