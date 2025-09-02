@@ -92,8 +92,22 @@ Opens an interface that allows the user to create Lucky Lipstick and [Visages](h
   </tr>
 </table>
 
-### <img src="https://github.com/user-attachments/assets/c8927bac-eae8-4df3-9f02-1a5779caa5d9" height="20"/> Face Removal Attack
+### Face Removal Attack
 Performs a powerful striking attack that inflicts [Bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) and [Faceless](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#faceless) on hit. Subsequent uses of the ability on a target will increase the potency of the effects by one stage per hit, up to level III.
 
 ### Dash
 Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown.
+
+
+<table style="width:100%">
+  <tr>
+  <b>
+    <th>
+      <img height="20" alt="FaceRemoval" src="https://github.com/user-attachments/assets/c8927bac-eae8-4df3-9f02-1a5779caa5d9" />
+    </th>
+    <th>
+      Face Removal Attack
+    </th>
+  <b>
+  </tr>
+</table>
