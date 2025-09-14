@@ -27,7 +27,7 @@ The Hex effect makes the player unable to eat Enchanted Golden Apples. At level 
 # Melting
 <img height="120" alt="Melting" src="https://github.com/user-attachments/assets/fe468776-7f4c-4411-8dac-25333925dfdd" />
 
-The effect is inflicted by [Ratt](https://github.com/Hydraheads/RoundaboutMod/wiki/Ratt) when hit by one of its darts. Each dart landed increases the potency of the effect and resets the duration timer. Each level of Melting reduces maximum health by 1 and, at Melting VII and above, inflicts perpetual Slowness II on the affected entity. Cosmetically, entities with the Melting effect will constantly emit pale droplets.
+The effect is inflicted by [Ratt](https://github.com/Hydraheads/RoundaboutMod/wiki/Ratt) when hit by one of its darts. Each dart landed increases the potency of the effect and resets the duration timer. Each level of Melting reduces maximum health by 1, and, at Melting VII and above, movement speed is reduced by 30%. Cosmetically, entities with the Melting effect will constantly emit pale droplets.
 
 # Stand Virus
 <img height="120" alt="StandVirus" src="https://github.com/user-attachments/assets/bda0bf7f-9d27-4fa4-8466-18243bf424d2" />
