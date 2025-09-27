@@ -175,10 +175,10 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Walking-Heart">Walking Heart</a>
 		</td>
 		<td>
-			Secondary
+			Main Stand
 		</td>
 		<td>
-			${\color{orange}In \space Development}$
+			${\color{green}Completed}$
 		</td>
 		<td>
 			<img src="https://github.com/user-attachments/assets/f548951e-4e14-4518-9b9f-9c003dceddd4" alt="WalkingHeartSkins" width="186"/>
