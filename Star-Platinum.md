@@ -6,11 +6,13 @@ Star Platinum is a powerful close-ranged Main Stand which also has the ability t
 
 ## Primary Attacks
 ### Punch
-Left click to throw a punch, click again or hold down click to continue a three hit punch combo. You can also hold down left click to automatically go through the combo, and release early enough to only do a couple of hits. The last hit has more power and knockback, and disables guard briefly. If you only punch once or twice, the move recharges faster than if you throw the last punch, so weigh your options carefully.
+Throws a stand punch. If held or pressed repeatedly, a combo of up to 3 punches can be performed with the final hit having boosted damage, knockback, and guard-breaking. The punch cooldown is increased if the third punch is thrown.
+
 ### Final Punch
-Sneak/Crouch and hold Left click to start charging the attack. Release whenever you'd like- the longer it is charged, the more damage and knockback it has. At full charge, it disables shields. Has more knockback and longer shield disabling than the world's counterpart.
+Holding and releasing performs a strong punch with high knockback. The longer it is charged, the more damage and knockback it deals. At full charge, it disables shields. Has more knockback and longer shield disabling than [The World](https://github.com/Hydraheads/RoundaboutMod/wiki/The-World)'s counterpart.
+
 ### Barrage
-Hold right click, and then left click once to start charging a barrage. It slows you down, and if you are hit during the process it is canceled. However, once fully charged, the barrage begins. It is an extremely powerful attack that sends mobs flying at the end, and prevents them from attacking you or doing much of anything for its duration. To remain cinematic, only the last hit kills, because when mobs are at low health the other hits do a very miniscule amount of damage. Releasing right click cancels the attack as well. The cooldown depends on how much of the move you use, so cancel early to get it back faster. If you hit someone who is charging or using a barrage, you will begin to barrage clash with them, and have to time filling up the meter like a horse jump bar to win.
+Briefly winds up before performing a flurry of punches that concludes with a strong punch with high knockback and guard-break. While charging and performing a rush, speed is reduced and taking (non-tick) damage will cancel the process. Rushes can also be cancelled early by releasing right click, resulting in a shorter cooldown. Multiple targets can be caught in a rush at once and will be unable to move or make actions. Physical projectiles struck by a stand rush are deflected. Barrages can also be cancelled by releasing block, allowing for a shorter cooldown. Barraging a target that is charging or performing a barrage will cause a clash, initiating a timing challenge (similar to horse-jumping) to determine which user deals damage. For cinematic reasons, only the final hit in a rush can kill. 
 
 If you press Z while Barraging with Star Platinum, it becomes a forward barrage, making Star Platinum slowly float forward detached from you. It has a maximum range of 7 blocks, and deals reduced damage due to being beyond the stand's effective range. Be careful, because you lose the ability to maneuver it without canceling and restarting the attack.
 
