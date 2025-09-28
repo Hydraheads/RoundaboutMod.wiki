@@ -6,14 +6,20 @@
       <img height="128" alt="gasoline_can" src="https://github.com/user-attachments/assets/e97cef9e-43f3-449d-b817-6ce448041dc9" />
     </th>
     <th>
+      Recipe:
+    </th>
+    <th>
       Tiles:
     </th>
-	<th>
+    <th>
       Splash Pattern:
     </th>
   </b>
   </tr>
   <tr>
+    <td>
+      <img height="128" alt="Gasoline_Recipe" src="https://github.com/user-attachments/assets/060ca6aa-688e-4cf7-b871-9e206bb82e96" />
+    </td>
     <td rowspan="4" align="center">
       <img height="128" alt="gasoline_tiles" src="https://github.com/user-attachments/assets/704d52ad-1bd8-4e9d-967e-668da770a41f" />
     <td rowspan="3">
