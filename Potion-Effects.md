@@ -22,7 +22,7 @@ Gravity Flip is effectively a debug effect and can only be applied via commands.
 <img height="120" alt="Hex" src="https://github.com/user-attachments/assets/a2cf4a0a-5820-4b66-914a-90a3c4f8a5ee" />
 <img height="120" alt="HexRecipe" src="https://github.com/user-attachments/assets/5fa3fdb7-a588-4893-a6f9-84885941e73b" />
 
-The Hex effect makes the player unable to eat Enchanted Golden Apples. At level 2, it prevents eating regular golden apples as well. Potions of Hex can be brewed from [Locacaca Pits](https://github.com/Hydraheads/RoundaboutMod/wiki/Locacaca-&-New-Locacaca) and Awkward Potions.
+The Hex effect makes the player unable to eat Enchanted Golden Apples and guarantees that eaten [Locacaca](https://github.com/Hydraheads/RoundaboutMod/wiki/Locacaca) turn your heart to stone. At level 2, it prevents eating regular golden apples as well. Potions of Hex can be brewed from [Locacaca Pits](https://github.com/Hydraheads/RoundaboutMod/wiki/Locacaca-&-New-Locacaca) and Awkward Potions.
 
 # Melting
 <img height="120" alt="Melting" src="https://github.com/user-attachments/assets/fe468776-7f4c-4411-8dac-25333925dfdd" />
