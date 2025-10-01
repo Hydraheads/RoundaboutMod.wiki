@@ -22,23 +22,20 @@ Charging a barrage while crouching triggers a Barrage of Kicks instead. This var
 
 ### Power Grab / Power Throw
 #### Blocks
-
 Activating Power Grab while facing a block will grab it. This works with most blocks. You can then throw the block by left-clicking. If a thrown block hits another block, it will be placed, making this ability great for building. When aimed at mobs, the damage dealt scales based on how hard the block is. Certain blocks have unique properties. For example, Cobwebs slow enemies, Glass inflicts [Bleed I]() for 15 seconds, and Slime Blocks deal greater knockback.
 
 While holding a block, it can be placed with X or pocketed with right-click, adding it to your inventory. This makes Power Grab function as a form of Silk Touch, and it is especially useful for collecting inconvenient blocks like Obsidian. In Adventure Mode, Power Grab does not destroy blocks, and you cannot pocket the ones you pick up, but they can still be thrown to deal damage.
 
 #### Items
-
 If used while sneaking, Star Platinum grabs your currently held item from your inventory. Most items are quite weak when thrown, but weapons retain their power and enchantments, and their damage is amplified to match or exceed that of critical hits. Throwing certain items consumes them (e.g., Name Tags, Music Discs on Jukeboxes, Stand Discs on worthy mobs, and many more).
 
 Specific items deal more damage than others. For example, Iron Nuggets also trigger Bearing Shot sounds. Arrows, snowballs, eggs, splash potions, tridents, Stand Arrows, and other items can be thrown with unique parameters. Thrown Bricks can break Glass and Glass Panes.
 
 #### Entities
-
 If you are very close to an entity, and its current health is equal to or less than your maximum health, you can pick it up. Right-clicking drops them; left-clicking throws them. Neutral and hostile mobs don’t like being picked up and will break free if held for too long. Players must hold sneak to escape, and taking or dealing damage can also free them. Entities can be picked up and moved during stopped time, down staircases or otherwise.
 
 ### Scoping and Sniping
-Pressing Z while your stand is blocking or holding something triggers scope, which zooms your camera in like a spyglass. You also gain a night vision-like effect, making it useful for mining. It has three levels that you can switch between by repeatedly pressing Z. Unlike The World, Star Platinum's Power Throw has the added property of making thrown blocks and items not lose speed or gravity for a few seconds, and you can scope while holding them. This means you can effectively snipe mobs from far away with perfect accuracy.
+Pressing Z while Star Platinum is blocking or holding something triggers Scope, zooming the camera like a Spyglass. While zoomed, you also gain a Night Vision-like effect, making it useful for mining. Scope has three levels of zoom that you can cycle through by repeatedly pressing Z. Unlike The World, objects thrown using Star Platinum's Power Throw retain their speed and ignore gravity for a few seconds, allowing you to snipe mobs from a distance with perfect accuracy when combined with Scope.
 
 ### Star Finger
 Press Z to start. This move slows you down, but after winding up, it releases an attack with 8 blocks of range. It pierces all mobs in a straight line, bypassing shields and inflicting bleed 1. Can be canceled on hit.
