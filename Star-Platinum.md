@@ -29,8 +29,6 @@ While holding a block, it can be placed with X or pocketed with right-click, add
 
 #### Items
 
-If used while sneaking, Star Platinum grabs your currently held item from your inventory instead. Most items are quite weak when thrown, but weapons use their power and enchants and damage is amplified to greater or equal that of critical hits. Throwing certain items uses them (nametags, music discs on jukebox, stand discs on worthy mobs, and many more). Specific items deal more damage than others, like Iron Nuggets which also trigger bearing shot sounds. Arrows, Snowballs, Eggs, splash potions, tridents, Stand Arrows, etc. can be thrown with different parameters than usual. Thrown bricks break Glass blocks and panes.
-
 If used while sneaking, Star Platinum grabs your currently held item from your inventory. Most items are quite weak when thrown, but weapons retain their power and enchantments, and their damage is amplified to match or exceed that of critical hits. Throwing certain items consumes them (e.g., Name Tags, Music Discs on Jukeboxes, Stand Discs on worthy mobs, and many more).
 
 Specific items deal more damage than others. For example, Iron Nuggets also trigger Bearing Shot sounds. Arrows, snowballs, eggs, splash potions, tridents, Stand Arrows, and other items can be thrown with unique parameters. Thrown Bricks can break Glass and Glass Panes.
