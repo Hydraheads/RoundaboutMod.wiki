@@ -5,7 +5,7 @@
       <img src="https://github.com/user-attachments/assets/928b82eb-a44c-4677-b8e0-019ec041af6e" alt="BowlerHat" width="128"/>
     </th>
     <th colspan="5">
-      Damage:
+      Attributes:
     </th>
     <th>
       Effects:
@@ -13,7 +13,7 @@
   </tr>
   <tr>
     <td>
-      <b>Bounces:</b>
+      <b>Bounces:</b><br>(Non-floor)
     </td>
     <td>
       0
@@ -27,8 +27,8 @@
     <td>
       3
     </td>
-    <td rowspan="2">
-      Bleed I (0:20)
+    <td rowspan="3">
+      <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed">Bleed I</a> (0:20)
     </td>
   </tr>
   <tr>
@@ -46,6 +46,14 @@
     </td>
     <td>
       16
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Durability</b>
+    </td>
+    <td colspan="4">
+      250
     </td>
   </tr>
 </table>
