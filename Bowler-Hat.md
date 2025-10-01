@@ -1,47 +1,53 @@
 <table style="width:100%">
   <tr>
   <b>
-    <th rowspan="5">
-      <img src="" alt="BowlerHat" width="128"/>
+    <th rowspan="6">
+      <img src="https://github.com/user-attachments/assets/928b82eb-a44c-4677-b8e0-019ec041af6e" alt="BowlerHat" width="128"/>
     </th>
-    <th colspan="2">
+    <th colspan="5">
       Damage:
     </th>
     <th>
       Effects:
     </th>
-  </b>
   </tr>
   <tr>
     <td>
-      Bounces:
+      <b>Bounces:</b>
     </td>
     <td>
       0
     </td>
     <td>
-      0
+      1
     </td>
     <td>
-      0
+      2
     </td>
-	<td>
-      2 (<img src="https://github.com/user-attachments/assets/a2d51a34-ec40-49ad-b407-d52f271aa1a9" height="11"/>)
     <td>
-      No Effect
+      3
+    </td>
+    <td rowspan="2">
+      Bleed I (0:20)
     </td>
   </tr>
   <tr>
     <td>
-      Damage:
+      <b>Damage:</b>
     </td>
     <td>
-      <b>Saturation:</b>
+      4
     </td>
-	<td>
-      0.4 (<img height="11" alt="Sat0 2-0 4" src="https://github.com/user-attachments/assets/f4f6c717-f743-4a86-a7ae-09bd70006110" />)
+    <td>
+      10
+    </td>
+    <td>
+      12
+    </td>
+    <td>
+      16
     </td>
   </tr>
 </table>
 
-Bowler Hats are mid to long-ranged throwing weapons that deal damage and inflict [Bleed I](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) for 20 seconds on impact. Damage from Bowler Hats ignores the Protection enchantment but can be slightly reduced by Projectile Protection.
+Bowler Hats are mid to long-ranged throwing weapons that deal damage and inflict [Bleed I](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) for 20 seconds on impact. Thrown Bowler Hats can bounce up to three times before hitting an enemy, dealing increased damage for each bounce against non-floor surfaces. Upon hitting a mob or hitting the ground a fourth time, the Bowler Hat will no longer deal damage and will return to its owner. Damage from Bowler Hats ignores Protection enchantments. If a thrown Bowler Hat touches an item or lit TNT, it will be carried by the hat.
