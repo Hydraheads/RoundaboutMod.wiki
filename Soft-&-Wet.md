@@ -80,6 +80,285 @@ Empties a held water bottle to briefly shield against projectiles and extinguish
 
 # Stand Development and Unlocks
 ## Stand EXP Sources
-
+<table style="width:50%">
+	<tr>
+		<b>
+		<th>
+		  Ability Name:
+		</th>
+		<th>
+		  Icon:
+		</th>
+		<th>
+		  Experience Value:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<td>
+			Stand Mining
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			1 (38% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Punch
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#punch"><img alt="Punch" src="https://github.com/user-attachments/assets/9f0ae1ab-6104-4f40-815b-eb6c377272d4" height="50"></a>
+		</td>
+		<td>
+			1 (Normal Hit), 2 (Final combo hit) 
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Heavy Kick / Encasement Strike
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#heavy-kick--encasement-strike"><img alt="Encasement Strike" src="https://github.com/user-attachments/assets/77f8164b-2898-415f-a2c8-1373fdd99993" height="50"></a>
+		</td>
+		<td>
+			1 (Heavy Kick), 5 (Encasement Strike)
+		</td>
+	</tr>
+	<tr>
+		<td>
+		Barrage of Punches
+		</td>
+		<td>
+		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#barrage-of-punches"><img alt="PunchBarrage" src="https://github.com/user-attachments/assets/8bbc0fba-71bf-418a-a846-a48944663484" height="50"></a>
+		</td>
+		<td>
+		  8 (Last Hit)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Explosive Bubble
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#toggle-shooting-mode"><img alt="ExplosiveBubble" src="https://github.com/user-attachments/assets/922d39b2-c6a1-4d3f-99dd-8c735c016a70" height="50"></a>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#barrage-of-bubbles"><img alt="BubbleBarrage" src="https://github.com/user-attachments/assets/e21033cc-142a-4d61-830f-c2311dc0ad8f" height="50"></a>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#item-launching-bubble"><img alt="ItemBubble" src="https://github.com/user-attachments/assets/eb3b6ad4-fc85-415e-825b-c938bdef7a89" height="50"></a>
+		</td>
+		<td>
+			1
+		</td>
+	</tr>
+	<tr>
+		<td>
+		Encasement Bubble
+		</td>
+		<td>
+		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#encasement-bubble"><img alt="EncasementBubble" src="https://github.com/user-attachments/assets/f7d82568-8cb2-4aeb-ac82-7cb1d98e7b28" height="50"></a>
+		</td>
+		<td>
+		  1
+		</td>
+	</tr>
+	<tr>
+		<td>
+		Bubble Scaffold
+		</td>
+		<td>
+		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#bubble-scaffolding"><img alt="BubbleScaffold" src="https://github.com/user-attachments/assets/78b85544-02e7-4e62-95ef-5b19fb78a237" height="50"></a>
+		</td>
+		<td>
+		  1
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Dash
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#dash"><img alt="Dash" src="https://github.com/user-attachments/assets/f7e1a21f-d9a2-40ea-bd17-63d4185a8431" height="50"></a>
+		</td>
+		<td>
+			1 (20% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Vault
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet#vault"><img alt="Vault" src="https://github.com/user-attachments/assets/08ae0388-ee12-45a3-a39b-a6bc0b947a80" height="50"></a>
+		</td>
+		<td>
+			1 (15% chance)
+		</td>
+	</tr>
+</table>
 
 ## Development Unlocks
+<table style="width:50%">
+	<tr>
+		<b>
+		<th rowspan="2">
+		  Development<br>
+		  Level:
+		</th>
+		<th colspan="2">
+		  EXP Required:
+		</th>
+		<th colspan="2">
+		  Unlocks:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<th>
+		  Level:
+		</th>
+		<th>
+		  Cumulative:
+		</th>
+		<th>
+		  Skins:
+		</th>
+		<th>
+		  Skills:
+		</th>
+	</tr>
+	<tr>
+		<td>
+			1
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			N/A
+		</td>
+	</tr>
+	<tr>
+		<td>
+			2
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			Manga
+		</td>
+		<td>
+			Bubble Spread, Bubble Spread Redirect
+		</td>
+	</tr>
+	<tr>
+		<td>
+			3
+		</td>
+		<td>
+			155
+		</td>
+		<td>
+			255
+		</td>
+		<td>
+			Debut
+		</td>
+		<td>
+			Bubble Scaffolding
+		</td>
+	</tr>
+	<tr>
+		<td>
+			4
+		</td>
+		<td>
+			210
+		</td>
+		<td>
+			465
+		</td>
+		<td>
+			Striped, Colors
+		</td>
+		<td>
+			Toggle Shooting Mode, Barrage of Bubbles
+		</td>
+	</tr>
+	<tr>
+		<td>
+			5
+		</td>
+		<td>
+			265
+		</td>
+		<td>
+			730
+		</td>
+		<td>
+			Figure
+		</td>
+		<td>
+			Item Launching Bubble
+		</td>
+	</tr>
+	<tr>
+		<td>
+			6
+		</td>
+		<td>
+			320
+		</td>
+		<td>
+			1050
+		</td>
+		<td>
+			Sunken, Sunken G
+		</td>
+		<td>
+			Water Shield
+		</td>
+	</tr>
+	<tr>
+		<td>
+			7
+		</td>
+		<td>
+			375
+		</td>
+		<td>
+			1425
+		</td>
+		<td>
+			The King, Beta
+		</td>
+		<td>
+			Go Beyond
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Secret
+		</td>
+		<td colspan="2">
+			Conditional*
+		</td>
+		<td>
+			Kira
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+</table>
+*Eat a <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Locacaca-&-New-Locacaca#new-locacaca">New Locacaca</a> near a cat.
