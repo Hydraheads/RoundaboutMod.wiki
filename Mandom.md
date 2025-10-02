@@ -2,6 +2,7 @@ Mandom is a Secondary Stand that allows the user to rewind time by 6 seconds.
 
 ![Mandom](https://github.com/user-attachments/assets/75699075-da9c-46c4-b9c4-112b0d146884)
 
+# Stand Abilities
 ## Passive Abilities
 ### Time Telling
 A clock is visible alongside your ability icons while Mandom is summoned, allowing the user to know the time of day.
