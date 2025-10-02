@@ -19,3 +19,9 @@ Latches onto a wall, allowing it to be walked on. The skill can be activated whi
 
 ### Dash <img height="22" alt="Dash" src="https://github.com/user-attachments/assets/f9020086-c6dd-4627-9ac2-39b448c1ba87"/>
 Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown.
+
+# Stand Development and Unlocks
+## Stand EXP Sources
+
+
+## Development Unlocks
