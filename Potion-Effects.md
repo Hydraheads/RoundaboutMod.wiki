@@ -11,7 +11,7 @@ The Capturing Love effect causes the affected entity to emit particles and have 
 # Faceless
 <img height="120" alt="Faceless" src="https://github.com/user-attachments/assets/dfef8e97-5787-46c2-825e-69e3d994730b" />
 
-The Faceless effect darkens the texture of the effected entity and applies an texture overlay to the face of affected players and zombies. In addition, entities with the effect take more damage from attacks scaling with the effect's potency. The effect is inflicted on players that fail to properly extend or clear the [Capturing Love](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#capturing-love) effect or any entities attacked by [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella)'s "Face Removal Attack."
+The Faceless effect inflicts 15% bonus damage per level and darkens the texture of the effected entity and applies an texture overlay to the face of affected players and zombies. In addition, entities with the effect take more damage from attacks scaling with the effect's potency. The effect is inflicted on players that fail to properly extend or clear the [Capturing Love](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#capturing-love) effect or any entities attacked by [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella)'s "Face Removal Attack."
 
 # Gravity Flip
 <img height="120" alt="GravityFlip" src="https://github.com/user-attachments/assets/5237e7f9-1014-4d25-8b44-d036be643f03" />
