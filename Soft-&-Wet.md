@@ -2,6 +2,7 @@ Soft & Wet is a mixed melee and medium-ranged Main Stand that creates bubbles to
 
 <img src="https://github.com/user-attachments/assets/de923037-1acc-4919-a484-7e60a204f646" height="320"/>
 
+# Stand Abilities
 ## Skills
 ### Punch
 Throws a stand punch. If held or pressed repeatedly, a combo of up to 3 punches can be performed with the final hit having boosted damage, knockback, and guard-breaking. The punch cooldown is increased if the third punch is thrown. 
@@ -76,3 +77,9 @@ While Explosive Spin Mode is active, hovering over a mob will highlight them. Ac
 
 ### Water Shield
 Empties a held water bottle to briefly shield against projectiles and extinguish yourself if on fire. Any projectiles blocked will be held in explosive bubbles, allowing them to be launched back by popping the bubbles. 
+
+# Stand Development and Unlocks
+## Stand EXP Sources
+
+
+## Development Unlocks
