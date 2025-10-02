@@ -46,7 +46,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
-			<a href="">D4C</a>
+			D4C
 		</td>
 		<td>
 			Main Stand
