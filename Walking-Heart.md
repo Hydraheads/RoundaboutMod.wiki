@@ -2,6 +2,7 @@ Walking Heart is a Main Stand that elongates the heels of its user, allowing the
 
 <img src="https://github.com/user-attachments/assets/6649b3d2-fb9b-449d-89c6-9cea5ae472a7" height="320"/>
 
+# Stand Abilities
 ## Passive Abilities
 ### Firm Swing
 Makes all melee attacks critical while heels are planted by the "Heel Plant" skill.
