@@ -389,3 +389,4 @@ Sends Magician's Red flying straight forward surrounded in spiraling flames. On 
 		</td>
 	</tr>
 </table>
+*Use an anvil to name a book "Cha'garoth," "Chagaroth," or "Dreadbeast" and summon Magician's Red.
