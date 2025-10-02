@@ -1,5 +1,6 @@
 Achtung Baby is a Secondary Stand that allows the user make themselves and their surroundings invisible. 
 
+# Stand Abilities
 ## Skills
 ### Invisi-Vision
 Toggles the user's ability to see blocks and entities they made invisible.
