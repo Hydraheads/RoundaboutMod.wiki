@@ -2,6 +2,7 @@ Hey Ya! is a Secondary Stand that speaks to its user, giving them guidance and a
 
 <img src="https://github.com/user-attachments/assets/32190965-41eb-49e6-819c-0d9d441f66f1" height="320"/>
 
+# Stand Abilities
 ## Skills
 ### Lookout Mode
 Toggles on and off when used. When active, Hey Ya! will alert the player when a mob becomes aggroed onto them.
