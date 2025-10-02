@@ -2,6 +2,7 @@ Justice is a mixed melee and long-ranged support Main Stand that uses fog to cre
 
 <img src="https://github.com/user-attachments/assets/cb26e11b-4388-4854-85e3-59032a72f38e" height="320"/>
 
+# Stand Abilities
 ## Passive Abilities
 ### Fog Enhancement
 Increases mining and melee attack speed while Justice is summoned.
@@ -53,3 +54,208 @@ Allows the player to take control of Justice and fly freely within a large range
 
 ### Illusion Clones
 Dispels the current illusion morph and creates 2 clones of the user that walk forward 45° to the player's left and right for 5 seconds before disappearing. If a clone is attacked, it will be instantly destroyed. If the player is attacked while a clone exists, they will switch places and the clone will be destroyed in their place, preventing damage.
+
+# Stand Development and Unlocks
+## Stand EXP Sources
+<table style="width:50%">
+	<tr>
+		<b>
+		<th>
+		  Ability Name:
+		</th>
+		<th>
+		  Icon:
+		</th>
+		<th>
+		  Experience Value:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<td>
+			Dealing Damage (Any Player Attack)
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			1
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Mining (With Stand Summoned)
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice#fog-enhancement"><img alt="FogEnhancement" src="https://github.com/user-attachments/assets/83b76151-f4d6-4e50-8cbe-bab95bf05c08" height="50"></a>
+		</td>
+		<td>
+			1 (38% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Fog Chains
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice#fog-chains"><img alt="FogPull" src="https://github.com/user-attachments/assets/5ca10f46-5772-4f5d-8957-f232e526c3d0" height="50"></a>
+		</td>
+		<td>
+			4
+		</td>
+	</tr>
+	<tr>
+		<td>
+		Dealing Damage (Corpse)
+		</td>
+		<td>
+		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice#corpse-army"><img alt="Corpses" src="https://github.com/user-attachments/assets/6c7fe92c-1127-46be-9660-990940ffeb91" height="50"></a>
+		</td>
+		<td>
+		  1
+		</td>
+	<tr>
+		<td>
+			Dash
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice#dash"><img alt="Dash" src="https://github.com/user-attachments/assets/ca3327cf-ef85-4efa-80dd-d0d9cc1b362d" height="50"></a>
+		</td>
+		<td>
+			1 (20% chance)
+		</td>
+	</tr>
+	</tr>
+</table>
+
+## Development Unlocks
+  <table style="width:50%">
+	<tr>
+		<b>
+		<th rowspan="2">
+		  Development<br>
+		  Level:
+		</th>
+		<th colspan="2">
+		  EXP Required:
+		</th>
+		<th colspan="2">
+		  Unlocks:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<th>
+		  Level:
+		</th>
+		<th>
+		  Cumulative:
+		</th>
+		<th>
+		  Skins:
+		</th>
+		<th>
+		  Skills:
+		</th>
+	</tr>
+	<tr>
+		<td>
+			1
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			N/A
+		</td>
+	</tr>
+	<tr>
+		<td>
+			2
+		</td>
+		<td>
+			50
+		</td>
+		<td>
+			50
+		</td>
+		<td>
+			Manga, OVA 
+		</td>
+		<td>
+			Illusion Morph (Villager)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			3
+		</td>
+		<td>
+			150
+		</td>
+		<td>
+			200
+		</td>
+		<td>
+			Stray, Bogged
+		</td>
+		<td>
+			Illusion Morph (Zombie)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			4
+		</td>
+		<td>
+			300
+		</td>
+		<td>
+			500
+		</td>
+		<td>
+			Wither, Twilight, JoJonium
+		</td>
+		<td>
+			Illusion Morph (Skeleton)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			5
+		</td>
+		<td>
+			400
+		</td>
+		<td>
+			900
+		</td>
+		<td>
+			Tarot, Pirate, Dark Mirage
+		</td>
+		<td>
+			Illusion Clones
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Secret
+		</td>
+		<td colspan="2">
+			Conditional*
+		</td>
+		<td>
+			Flame, Blue Flame
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+</table>
+*Travel to a Basalt Delta biome in the Nether and summon Justice.
