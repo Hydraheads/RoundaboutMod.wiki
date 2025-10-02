@@ -62,6 +62,305 @@ When Time Stop is fully charged for The World, 4 seconds are added, bringing it 
 
 # Stand Development and Unlocks
 ## Stand EXP Sources
-
+  <table style="width:50%">
+	<tr>
+		<b>
+		<th>
+		  Ability Name:
+		</th>
+		<th>
+		  Icon:
+		</th>
+		<th>
+		  Experience Value:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<td>
+			Stand Mining
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			1 (38% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Punch
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#punch"><img alt="Punch" src="https://github.com/user-attachments/assets/44748802-7cc8-4ba5-bd43-0aab71681a01" height="50"></a>
+		</td>
+		<td>
+			1 (Normal Hit), 2 (Final combo hit) 
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Final Kick (Fully Charged)
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#final-kick"><img alt="Final Punch" src="https://github.com/user-attachments/assets/47a44182-66e5-4ead-bc1c-4ded3cab1f2e" height="50"></a>
+		</td>
+		<td>
+			5
+		</td>
+	</tr>
+	<tr>
+		<td>
+		Barrage of Punches
+		</td>
+		<td>
+		  <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#barrage"><img alt="PunchBarrage" src="https://github.com/user-attachments/assets/c22decb8-081c-4721-b747-1e056bd52bdc" height="50"></a>
+		</td>
+		<td>
+		  8 (Last Hit)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Assault
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#assault"><img alt="Assault" src="https://github.com/user-attachments/assets/0b67d234-ec60-45dd-a561-c8c2f462e780" height="50"></a>
+		</td>
+		<td>
+			3
+		</td>
+	</tr>
+		<tr>
+		<td>
+			Impale
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#impale"><img alt="Impale" src="https://github.com/user-attachments/assets/97dc0870-e3f7-4aa6-b387-c47376da6278" height="50"></a>
+		</td>
+		<td>
+			5
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Power Grab (Throw)
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#power-grab--power-throw"><img alt="PowerGrab" src="https://github.com/user-attachments/assets/1bd2c944-c168-4b00-815c-6dab9974d2be" height="50"></a>
+		</td>
+		<td>
+			1
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Dash
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#dash"><img alt="Dash" src="https://github.com/user-attachments/assets/ca3327cf-ef85-4efa-80dd-d0d9cc1b362d" height="50"></a>
+		</td>
+		<td>
+			1 (20% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Vault
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#vault"><img alt="Vault" src="https://github.com/user-attachments/assets/8f20bfcf-32ed-4ac2-b4ae-5b468588632e" height="50"></a>
+		</td>
+		<td>
+			1 (15% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Stand Leap
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#stand-leap--rebound-leap"><img alt="StandLeap" src="https://github.com/user-attachments/assets/39921f64-9f39-4a76-8d46-4a20e7df8fed" height="50"></a>
+		</td>
+		<td>
+			1 (50% chance)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Time Stop (not impulse)
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World#time-stop"><img alt="TimeStop" src="https://github.com/user-attachments/assets/627ac7f3-adbd-4be7-98e3-92eb70bd1650" height="50"></a>
+		</td>
+		<td>
+			4 or $3+(ChargingTicks/10)$ (Whichever is larger)
+		</td>
+	</tr>
+</table>
 
 ## Development Unlocks
+  <table style="width:50%">
+	<tr>
+		<b>
+		<th rowspan="2">
+		  Development<br>
+		  Level:
+		</th>
+		<th colspan="2">
+		  EXP Required:
+		</th>
+		<th colspan="2">
+		  Unlocks:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<th>
+		  Level:
+		</th>
+		<th>
+		  Cumulative:
+		</th>
+		<th>
+		  Skins:
+		</th>
+		<th>
+		  Skills:
+		</th>
+	</tr>
+	<tr>
+		<td>
+			1
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			N/A
+		</td>
+	</tr>
+	<tr>
+		<td>
+			2
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			Manga, Stand Stats
+		</td>
+		<td>
+			Time Stop (Impulse)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			3
+		</td>
+		<td>
+			150
+		</td>
+		<td>
+			250
+		</td>
+		<td>
+			OVA, 4D
+		</td>
+		<td>
+			Time Stop (2s)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			4
+		</td>
+		<td>
+			200
+		</td>
+		<td>
+			450
+		</td>
+		<td>
+			Heritage, Arcade, Arcade II
+		</td>
+		<td>
+			Time Stop (3s)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			5
+		</td>
+		<td>
+			250
+		</td>
+		<td>
+			700
+		</td>
+		<td>
+			Dark, A-Go!Go!, Scarlet
+		</td>
+		<td>
+			Impale, Time Stop (4s)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			6
+		</td>
+		<td>
+			300
+		</td>
+		<td>
+			1000
+		</td>
+		<td>
+			THE WORLD, Blue
+		</td>
+		<td>
+			Leap, Rebound Leap, Time Stop (5s)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			7
+		</td>
+		<td>
+			350
+		</td>
+		<td>
+			1350
+		</td>
+		<td>
+			The Earth, Beta, Ultimate, Ultimate K
+		</td>
+		<td>
+			Time Stop (9s)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Secret
+		</td>
+		<td colspan="2">
+			Conditional*
+		</td>
+		<td>
+			Over Heaven
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+</table>
+*Be struck by lightning.
