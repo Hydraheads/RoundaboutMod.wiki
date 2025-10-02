@@ -2,6 +2,7 @@ Star Platinum is a powerful close-ranged Main Stand which also has the ability t
 
 <img src="https://github.com/user-attachments/assets/533de630-ab77-4a2e-bc8d-f793545601a2" height="320"/>
 
+# Stand Abilities
 ## Skills
 ### Punch
 Throws a stand punch. If held or pressed repeatedly, a combo of up to 3 punches can be performed with the final hit having boosted damage, knockback, and guard-breaking. The punch cooldown is increased if the third punch is thrown.
@@ -69,3 +70,9 @@ If you crouch and stop time, you perform Impulse Time Stop. The only difference 
 The cooldown for Time Stop is calculated by how much time you use, as well as whether or not you attack, eat, or spawn projectiles in stopped time.
 
 When Time Stop is fully charged for Star Platinum, it reaches the damage cap faster than The World does.
+
+# Stand Development and Unlocks
+## Stand EXP Sources
+
+
+## Development Unlocks
