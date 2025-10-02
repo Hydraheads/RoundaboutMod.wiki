@@ -2,6 +2,7 @@ Cinderella is a Secondary Stand that allows the user to manipulate the beauty an
 
 <img src="https://github.com/user-attachments/assets/c83e7d50-fa73-4913-9832-cb65075aee6a" height="320"/>
 
+# Stand Abilities
 ## Passive Abilities
 ### Visages <img height="22" alt="Visages" src="https://github.com/user-attachments/assets/4d7a7cc2-869b-4720-8709-f4882227886c" />
 Main Article: [Visages](https://github.com/Hydraheads/RoundaboutMod/wiki/Visages)
