@@ -22,6 +22,167 @@ Press C to dash, gaining a burst of speed in a single direction. If you time it 
 
 # Stand Development and Unlocks
 ## Stand EXP Sources
-
+<table style="width:50%">
+	<tr>
+		<b>
+		<th>
+		  Ability Name:
+		</th>
+		<th>
+		  Icon:
+		</th>
+		<th>
+		  Experience Value:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<td>
+			Melee attacks (Heel Plant/Wall Walk)
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Walking-Heart#heel-plant"><img alt="AttackMode" src="https://github.com/user-attachments/assets/53d41d2d-679c-4d78-84f6-5ebd92c4d50f" height="50"></a>
+		</td>
+		<td>
+			1
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Heel Spike (Attack Mode)
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Walking-Heart#attack-mode"><img alt="AttackMode" src="https://github.com/user-attachments/assets/c73c40e9-eede-4aef-854d-f85e91788dca" height="50"></a>
+		</td>
+		<td>
+			3 (EXP granted per entity hit)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Dash
+		</td>
+		<td>
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Justice#dash"><img alt="Dash" src="https://github.com/user-attachments/assets/ca3327cf-ef85-4efa-80dd-d0d9cc1b362d" height="50"></a>
+		</td>
+		<td>
+			1 (20% chance)
+		</td>
+	</tr>
+	</tr>
+</table>
 
 ## Development Unlocks
+<table style="width:50%">
+	<tr>
+		<b>
+		<th rowspan="2">
+		  Development<br>
+		  Level:
+		</th>
+		<th colspan="2">
+		  EXP Required:
+		</th>
+		<th colspan="2">
+		  Unlocks:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<th>
+		  Level:
+		</th>
+		<th>
+		  Cumulative:
+		</th>
+		<th>
+		  Skins:
+		</th>
+		<th>
+		  Skills:
+		</th>
+	</tr>
+	<tr>
+		<td>
+			1
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			N/A
+		</td>
+	</tr>
+	<tr>
+		<td>
+			2
+		</td>
+		<td>
+			200
+		</td>
+		<td>
+			200
+		</td>
+		<td>
+			Model, Purple
+		</td>
+		<td>
+			+1 Attack Mode Meter
+		</td>
+	</tr>
+	<tr>
+		<td>
+			3
+		</td>
+		<td>
+			400
+		</td>
+		<td>
+			600
+		</td>
+		<td>
+			Valentine, Verdant
+		</td>
+		<td>
+			+1 Attack Mode Meter
+		</td>
+	</tr>
+	<tr>
+		<td>
+			4
+		</td>
+		<td>
+			800
+		</td>
+		<td>
+			1400
+		</td>
+		<td>
+			Pale, Gothic
+		</td>
+		<td>
+			+1 Attack Mode Meter
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Secret
+		</td>
+		<td colspan="2">
+			Conditional*
+		</td>
+		<td>
+			Webbing
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+</table>
+*Use the hidden "V" skill that appears when holding 64 Cobwebs.
