@@ -2,9 +2,8 @@ The World is a powerful close-ranged Main Stand that is similar to Star Platinum
 
 <img src="https://github.com/user-attachments/assets/9c303563-508e-4b23-bb10-c6e69fd0fa87" height="320"/>
 
-# Moveset
-
-## Primary Attacks
+# Stand Abilities
+## Skills
 ### Punch
 Left click to throw a punch, click again or hold down click to continue a three hit punch combo. You can also hold down left click to automatically go through the combo, and release early enough to only do a couple of hits. The last hit has more power and knockback, and disables guard briefly. If you only punch once or twice, the move recharges faster than if you throw the last punch, so weigh your options carefully.
 ### Final Kick
@@ -17,7 +16,6 @@ If you press Z while Barraging with The World, it becomes a forward barrage, mak
 ### Kick Barrage
 Crouch and start charging barrage to charge the kick barrage. This variation charges faster, but does not daze enemies.
 
-## Key Attacks
 ### Power Grab / Power Throw
 When facing a block, press X to grab it. This works with most blocks. You can then throw the blocks by left clicking. If you aim a block at the ground, the block is placed, so this ability is great for building. If aimed at mobs, the damage of the blocks scales to how hard they are. Certain blocks have different properties, like web blocks slowing down enemies, glass blocks inflicting bleed, and slime blocks causing greater knockback. You can Also place the blocks with X, and right click to pocket them, adding them to your inventory. This makes the move a form of silk touch, and effective at grabbing inconvenient blocks like Obsidian. In Adventure mode, it does not destroy blocks, and you cannot pocket the copies you pick up. But you can still throw copies for damage.
 
@@ -61,3 +59,9 @@ If you crouch and stop time, you perform Impulse Time Stop. The only difference 
 The cooldown for Time Stop is calculated by how much time you use, as well as whether or not you attack, eat, or spawn projectiles in stopped time.
 
 When Time Stop is fully charged for The World, 4 seconds are added, bringing it to a grand total of 9 seconds.
+
+# Stand Development and Unlocks
+## Stand EXP Sources
+
+
+## Development Unlocks
