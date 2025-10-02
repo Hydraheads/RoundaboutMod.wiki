@@ -18,9 +18,3 @@ Activates "Rage Cupid" mode, a state where summoned Survivors no longer automati
 
 ### Dash
 Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown.
-
-# Stand Development and Unlocks
-## Stand EXP Sources
-
-
-## Development Unlocks
