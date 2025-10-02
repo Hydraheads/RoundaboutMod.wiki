@@ -46,7 +46,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
-			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/D4C-(Dirty-Deeds-Done-Dirt-Cheap)">D4C</a>
+			<a href="">D4C</a>
 		</td>
 		<td>
 			Main Stand
