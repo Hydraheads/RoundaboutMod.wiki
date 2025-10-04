@@ -3,7 +3,7 @@
   <tr>
   <b>
     <th rowspan="2">
-      <img src="https://github.com/user-attachments/assets/0dc1f5c9-a0aa-4a18-a91c-5b82aaa0b946" alt="AncientMeteor" height="256"/>
+      <img src="https://github.com/user-attachments/assets/7ecfd657-d9cc-4640-99a7-3ecfdb910d02" alt="AncientMeteor" height="256"/>
     </th>
     <th>
       Source:
@@ -25,7 +25,7 @@
 <br>
 Meteor Site
 <br>
-<img src="https://github.com/user-attachments/assets/125a27d2-0ba7-48b3-b0d9-c6f3ef985ad8" alt="MeteorCrash" height="64"/>
+<img src="https://github.com/user-attachments/assets/ccf88ce8-3f1f-43e6-861b-5e7a713d3a43" alt="MeteorCrash" height="64"/>
     </td>
 	<td align="center">
 	  <img src="https://github.com/user-attachments/assets/6678596c-c6dd-404a-b56f-e6282d2ea098" alt="IronPickaxe" width="96"/>
@@ -41,7 +41,36 @@ Meteor Site
 Ancient Meteor is an ore found in uncommon, naturally-generating Meteor Site structures on the surface of the overworld. Ancient Meteor requires a pickaxe of at least iron quality to mine, dropping 1 Ancient Meteorite when mined. The block is affected by the Fortune enchantment, dropping multiple Ancient Meteorites if it is used.
 
 # Ancient Meteorite
-![AncientMeteorite](https://github.com/user-attachments/assets/42acdd12-4d73-41ba-b5be-a0f06cb16905)  
+<table style="width:100%">
+  <tr>
+  <b>
+    <th rowspan="2">
+      <img src="https://github.com/user-attachments/assets/f161e375-5120-4a26-98e8-70f58ee72751" alt="AncientMeteorite" height="256"/>
+    </th>
+    <th>
+      Source:
+    </th>
+    <th>
+      Tool Requirement:
+    </th>
+  </b>
+  </tr>
+  <tr>
+    <td rowspan="3" align="center">
+	Surface
+	<br>
+	<img src="https://github.com/user-attachments/assets/7f6c71a5-b4e4-4602-bcdc-97e1ae6bc217" alt="Surface" width="64"/>
+<br>
+<br>
+Meteor Site
+<br>
+<img src="https://github.com/user-attachments/assets/ccf88ce8-3f1f-43e6-861b-5e7a713d3a43" alt="MeteorCrash" height="64"/>
+    </td>
+	<td align="center">
+	  <img src="https://github.com/user-attachments/assets/6678596c-c6dd-404a-b56f-e6282d2ea098" alt="IronPickaxe" width="96"/>
+    </td>
+  </tr>
+</table>
 
 Ancient Meteorite is the raw ore dropped when mining Ancient Meteor and can also be dropped by slain natural stand-user mobs. It can be smelted into Ancient Meteorite Ingots or combined directly in a Crafting Table to repair [Stand Arrows](https://github.com/Hydraheads/RoundaboutMod/wiki/Getting-and-Using-Stands#stand-arrows-and-meteors).
 
