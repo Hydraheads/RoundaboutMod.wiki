@@ -13,7 +13,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			Implementation:
 		</th>
 		<th>
-			Image:
+			Skins:
 		</th>
 	</tr>
 	<tr>
