@@ -1,16 +1,16 @@
-Stands are an essential part of the Roundabout mod. As of right now, there are two stands in the mod: Star Platinum and The World. There will be many more in the future. You can get a stand by crafting a stand arrow and using 15 levels of experience. In creative mode, you can simply use a stand disc.
+Stands are an essential part of Roundabout: The JoJo Mod. There are currently [11 stands](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Roster) in the mod, 6 Main Stands and 5 Secondary Stands, with many more planned for the future. You can get a stand by crafting a [Stand Arrow](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Arrow) and using 15 levels of experience (or for free if obtaining a Secondary Stand).
 
 
 ***
 ### Controls
-To **summon** or de-summon your stand, press the R key by default (can be changed in the Minecraft controls menu). While your stand is summoned, on the top left corner of the screen you will see the controls for most of its moves. If you sneak/crouch or block, the icons may change, signifying other mobes.
+To summon or de-summon your stand, press the "R" key by default (can be changed in the Minecraft controls menu). While your stand is summoned, controls for most of its moves will appear in the upper left corner of the screen. If you crouch or block, the icons may change, allowing other moves to be used.
 
-But many stands with humanoid bodies also have **additional moves** such as punches and barrage attacks that replace your left mouse buttons while active. 
-Left clicking / using the attack key will cause your stand to use its normal or punch attack. Right clicking / using the interact key, in most cases, will make your stand block, similar to a shield. 
+Many stands with humanoid bodies also have additional moves such as punches and barrage attacks that replace your left click input while summoned. 
+Left-clicking will cause your stand to use its normal attack, often a punch. Right-clicking, in most cases, will make your stand block, similar to using a shield. 
 
-To use a **barrage attack**, hold right click to block and simply left click once. So long as you continue to hold block, your barrage will charge and then begin once the purple meter reaches the end. If someone hits you with a barrage while you are barraging or charging a barrage, you will enter a **barrage clash**, in which you must hold down spacebar / the jump key to fill the blue bar below your health similar to a horse jump meter in MC. If when you release it and it is more filled than your opponent's meter (the red one on top), then you will win the clash. It is possible to tie, and no damage will be taken, only knockback. During a clash, most of your controls are locked.
+To perform a Barrage attack, tap left-click while blocking with your stand. So long as you continue to hold block, your barrage will charge up, activate, and then conclude as indicated by the purple meter above the crosshair. If someone hits you with a barrage while you are barraging or charging a barrage, you will enter a barrage clash in which you must hold down the jump key to fill the blue bar below your health similar to a horse jump meter in vanilla Minecraft. If when you release it and it is more filled than your opponent's meter (the red one on top), then you will win the clash. It is possible to tie, and no damage will be taken, only knockback. During a clash, most of your controls are locked.
 
-Lastly, there is a Power Inventory key which in the future will go into detail about your stand's moves, so you won't need to check the wiki for a broad overview. But for now, that key does nothing of note.
+Lastly, pressing "Y" by default will open the [Power Inventory](https://github.com/Hydraheads/RoundaboutMod/wiki/Power-Inventory), a menu that describes your stand's moves in detail and allows you to customize aspects of your stand and character.
 
 
 ***
