@@ -39,37 +39,35 @@ If you are very close to an entity, and its current health is equal to or less t
 Pressing Z while Star Platinum is blocking or holding something triggers Scope, zooming the camera like a Spyglass. While zoomed, you also gain a Night Vision-like effect, making it useful for mining. Scope has three levels of zoom that you can cycle through by repeatedly pressing Z. Unlike The World, objects thrown using Star Platinum's Power Throw retain their speed and ignore gravity for a few seconds, allowing you to snipe mobs from a distance with perfect accuracy when combined with Scope.
 
 ### Star Finger
-Press Z to start. This move slows you down, but after winding up, it releases an attack with 8 blocks of range. It pierces all mobs in a straight line, bypassing shields and inflicting bleed 1. Can be canceled on hit.
+Briefly winds up, slowing the player, before extending two fingers to pierce all mobs in a straight line up to 8 blocks away, bypassing shields and inflicting [Bleed II](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) for 10 seconds. Left-clicking during the wind-up instantly performs the attack, dealing damage proportional to the time charged, but with weaker or no Bleed. Being hit during the wind-up will cancel the move.
 
 ### Impale
-Crouching and pressing Z triggers impale, letting you move at full speed when sneaking. After 1.4 seconds of pressing, you launch the attack, which inflicts good damage, knockback, and level 3 bleed. It also breaks shield. Impale is a close ranged attack with a 3 block range, so you have to get in quite close to land it. Check the white indicator in the middle of the screen to see if you are in range. Can be canceled on hit.
+Winds up for 1.4 seconds before performing a savage punch that inflicts moderate damage, knockback, and [Bleed III](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed), and can even disable Shields. Impale has a short range of only 3 blocks but increases crouched movement speed to match walking speed while active to compensate. Left-clicking during the wind-up instantly performs a "Star Blitz" uppercut attack, dealing 5 base damage and disabling shields, but inflicting no Bleed. Being hit during the wind-up will cancel the move.
 
 ### Dash
-Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown. Shares a cooldown with stand leap.
+Grants a brief burst of speed in a single direction. When timed with a jump, the dash travels farther but has a longer cooldown. Shares a cooldown with Stand Leap.
 
 ### Stand Leap / Rebound Leap
-Crouching and pressing C stand leaps, letting you jump onto the block you are looking at if it is close enough. The move has a vertical bias, meaning you can jump much higher than you can jump far. It also negates fall damage if you land within a reasonable time frame.
+Performs a stand-assisted jump onto the block you’re looking at if within range. The move has a vertical bias, allowing it to jump much higher than it can horizontally. It also negates fall damage if you land within a reasonable time frame.
 
-While in a stand leap, if you make contact with a wall and press C, you can do up to three additional stand leap wall jumps towards the direction your cursor is facing. The first of these travels pretty far, but subsequent rebounds are reduced.
+While in a Stand Leap, if you make contact with a wall and press “C,” you can perform up to three additional stand-assisted wall jumps toward the direction your cursor is facing. The first travels a fair distance, but subsequent rebounds are reduced.
 
 ### Fall Bracing
-Pressing C while falling triggers fall bracing, letting you absorb a large amount of fall damage.
+Causes your stand to dampen the impact of a fall, absorbing most fall damage. Most effective when triggered just before hitting the ground.
 
 ### Vaulting
-Pressing C while in the air and facing a ledge lets you grab the ledge with your stand, pushing you above it. This is useful for climbing trees, or making risky jumps.
+If facing a ledge in midair, your stand grabs it and pulls you up. Useful for climbing trees or making risky jumps.
 
 ### Time Stop
-Pressing V starts charging a Time Stop, and pressing V again (or waiting for it to fully charge) lets you stop time. The longer you charge the move, the more time you get, at the risk of being hit while charging and having it canceled. The more time you use in a time stop, the longer the cooldown is. 
+When first activated, begins charging a Time Stop. Retriggering the ability or allowing it to fully charge halts the flow of time. The longer it’s charged, the longer time remains stopped, but charging too long risks being hit and canceling the ability. Retriggering the ability while time is stopped resumes its flow. The cooldown increases with the duration of the Time Stop, as well as the actions taken during it (attacking, eating, and setting up projectiles all increase the cooldown).
 
-In stopped time, water stops flowing, fire stops spreading, textures stop move, old particles freeze, the rain stops moving, furnaces and other tile entities stop in place, and chests only move when interacted with. Mobs are completely immobilized, but can be moved around with the power grab. Projectiles created in a time stop slow down, and immediately stop in front of targets.
+In stopped time, the world loses its saturation, water stops flowing, fire stops spreading, textures stop moving, old particles freeze, rain is suspended in midair, furnaces and other tile entities halt, and chests only move when interacted with. Holding jump in stopped time will allow you to slowly float upward. Mobs are completely immobilized but can be repositioned with Power Grab. Projectiles created during a Time Stop slow in the air and stop completely before hitting their targets.
 
-When mobs are damaged in stopped time, they start to glow white to indicate how much damage you have done to them. The more hits you do and the more damage you inflict, the more white they glow. When time resumes, all of the built up damage is dealt to the mobs at once, with the "time" damage source. While you can do enough damage to kill a normal mob in stopped time, this is not the case with player, who have a damage cap, and 1 second of invulnerability after time damage is dealt. Alternatively, you can set up attacks with projectiles like knives, and when time resumes they will get hit by those. You cannot hit an opponent with knives when time resumes, and deal time damage at the same time, so pick one means of attacking.
+Mobs damaged in stopped time begin to glow white, indicating how much damage they’ve taken, growing brighter as more damage is inflicted. When time resumes, all accumulated damage is applied at once. Damage dealt this way uses the “time” damage source for the purposes of damage capping. While normal mobs can take unlimited damage in stopped time, players have a damage cap and gain 1 second of invulnerability after “time” damage is applied. Alternatively, Time Stop can be used to set up attacks that land when it ends, most notably with projectiles like [Knives](https://github.com/Hydraheads/RoundaboutMod/wiki/Knife). The temporary invulnerability following “time” damage prevents projectile attacks from hitting players already damaged through other means, so it’s optimal to commit fully to a single strategy during any given Time Stop.
 
-If you crouch and stop time, you perform Impulse Time Stop. The only difference being you only have to press the key once, so it comes out instantly, and gives you a single second of time stop. This variation is intended to help you dodge projectiles coming at you fast frame-perfect, so you can evade a skeleton arrow easily for instance.
+### Time Stop (Impulse)
 
-The cooldown for Time Stop is calculated by how much time you use, as well as whether or not you attack, eat, or spawn projectiles in stopped time.
-
-When Time Stop is fully charged for Star Platinum, it reaches the damage cap faster than The World does.
+An instant one-second Time Stop that activates if you trigger a Time Stop while crouching. This variation is intended to help you quickly dodge incoming projectiles, such as [Knives](https://github.com/Hydraheads/RoundaboutMod/wiki/Knife) or Arrows, with relative ease.
 
 # Stand Development and Unlocks
 ## Stand EXP Sources
