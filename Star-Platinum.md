@@ -8,7 +8,7 @@ Star Platinum is a powerful close-ranged Main Stand which also has the ability t
 Throws a stand punch. If held or pressed repeatedly, a combo of up to 3 punches can be performed with the final hit having boosted damage, knockback, and guard-breaking. The punch cooldown is increased if the third punch is thrown.
 
 ### Final Punch
-Holding and releasing performs a strong punch with high knockback. The longer it is charged, the more damage and knockback it deals. At full charge, it disables shields. Has more knockback and longer shield disabling than [The World](https://github.com/Hydraheads/RoundaboutMod/wiki/The-World)'s counterpart.
+Holding and releasing performs a strong punch with high knockback. The longer it’s charged, the more damage and knockback it deals, disabling shields at full charge. Has more knockback and longer shield disabling than [The World](https://github.com/Hydraheads/RoundaboutMod/wiki/The-World)'s counterpart.
 
 ### Barrage of Punches
 Briefly winds up before performing a flurry of punches that concludes with a strong punch with high knockback and guard-break. While charging and performing a rush, speed is reduced and taking (non-tick) damage will cancel the process. Rushes can also be cancelled early by releasing right click, resulting in a shorter cooldown. Multiple targets can be caught in a rush at once and will be unable to move or make actions. Physical projectiles struck by a stand rush are deflected. Barrages can also be cancelled by releasing block, allowing for a shorter cooldown. Barraging a target that is charging or performing a barrage will cause a clash, initiating a timing challenge (similar to horse-jumping) to determine which user deals damage. For cinematic reasons, only the final hit in a rush can kill. 
