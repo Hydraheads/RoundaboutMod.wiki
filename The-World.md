@@ -5,26 +5,41 @@ The World is a powerful close-ranged Main Stand that is similar to Star Platinum
 # Stand Abilities
 ## Skills
 ### Punch
-Left click to throw a punch, click again or hold down click to continue a three hit punch combo. You can also hold down left click to automatically go through the combo, and release early enough to only do a couple of hits. The last hit has more power and knockback, and disables guard briefly. If you only punch once or twice, the move recharges faster than if you throw the last punch, so weigh your options carefully.
+
+Throws a stand punch. If held or pressed repeatedly, a combo of up to 3 punches can be performed with the final hit having boosted damage, knockback, and guard-breaking. The punch cooldown is increased if the third punch is thrown.
+
 ### Final Kick
-Sneak/Crouch and hold Left click to start charging the attack. Release whenever you'd like- the longer it is charged, the more damage and knockback it has. At full charge, it disables shields. Has more damage than Star Platinum's counterpart when fully charged.
+
+Holding and releasing performs a strong kick with high knockback. The longer it’s charged, the more damage and knockback it deals, disabling shields at full charge. Has more damage than Star Platinum's counterpart when fully charged.
+
 ### Barrage
-Hold right click, and then left click once to start charging a barrage. It slows you down, and if you are hit during the process it is canceled. However, once fully charged, the barrage begins. It is an extremely powerful attack that sends mobs flying at the end, and prevents them from attacking you or doing much of anything for its duration. To remain cinematic, only the last hit kills, because when mobs are at low health the other hits do a very miniscule amount of damage. Releasing right click cancels the attack as well. The cooldown depends on how much of the move you use, so cancel early to get it back faster. If you hit someone who is charging or using a barrage, you will begin to barrage clash with them, and have to time filling up the meter like a horse jump bar to win.
 
-If you press Z while Barraging with The World, it becomes a forward barrage, making The World slowly float forward detached from you. It has a maximum range of 10 blocks, and unlike Star Platinum, it deals the full damage. Be careful, because you lose the ability to maneuver it without canceling and restarting the attack.
+Briefly winds up before performing a flurry of punches that concludes with a strong punch with high knockback and guard-break. While charging and performing a rush, speed is reduced and taking (non-tick) damage will cancel the process. Rushes can also be cancelled early by releasing right click, resulting in a shorter cooldown. Multiple targets can be caught in a rush at once and will be unable to move or make actions. Physical projectiles struck by a stand rush are deflected. Barrages can also be cancelled by releasing block, allowing for a shorter cooldown. Barraging a target that is charging or performing a barrage will cause a clash, initiating a timing challenge (similar to horse-jumping) to determine which user deals damage. For cinematic reasons, only the final hit in a rush can kill.
 
-### Kick Barrage
-Crouch and start charging barrage to charge the kick barrage. This variation charges faster, but does not daze enemies.
+### Forward Barrage
+
+Can only be activated while performing a Barrage of Punches. Causes Star Platinum to slowly float forward while barraging, increasing its effective range to a maximum of 10 blocks at the cost of losing the ability to reposition it without ending the attack. Unlike Star Platinum's counterpart, the barrage does full damage.
+
+### Barrage of Kicks
+
+Charging a barrage while crouching triggers a Barrage of Kicks instead. This variation charges faster, but deals slightly less damage and does not daze enemies.
 
 ### Power Grab / Power Throw
-When facing a block, press X to grab it. This works with most blocks. You can then throw the blocks by left clicking. If you aim a block at the ground, the block is placed, so this ability is great for building. If aimed at mobs, the damage of the blocks scales to how hard they are. Certain blocks have different properties, like web blocks slowing down enemies, glass blocks inflicting bleed, and slime blocks causing greater knockback. You can Also place the blocks with X, and right click to pocket them, adding them to your inventory. This makes the move a form of silk touch, and effective at grabbing inconvenient blocks like Obsidian. In Adventure mode, it does not destroy blocks, and you cannot pocket the copies you pick up. But you can still throw copies for damage.
+#### Blocks
+Activating Power Grab while facing a block will grab it. This works with most blocks. You can then throw the block by left-clicking. If a thrown block hits another block, it will be placed, making this ability great for building. When aimed at mobs, the damage dealt scales based on how hard the block is. Certain blocks have unique properties. For example, Cobwebs slow enemies, Glass inflicts [Bleed I](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) for 15 seconds, and Slime Blocks deal greater knockback. Unlike Star Platinum's counterpart, gravity immediately applies to all thrown objects.
 
-If you are sneaking, the ability grabs your currently held item from your inventory instead. Average items are quite weak when thrown, but weapons use their power and enchants, and damage is amplified at or above critical hit level. Throwing certain items uses them (nametags, music discs on jukebox, stand discs on worthy mobs, and many more). Specific items have more damage to them, like iron nuggets which also trigger bearing shot sounds. Arrows, Snowballs, Eggs, splash potions, tridents, stand arrows etc can be thrown with different parameters than usual. Bricks break glass in survival mode.
+While holding a block, it can be placed with X or pocketed with right-click, adding it to your inventory. This makes Power Grab function as a form of Silk Touch, and it is especially useful for collecting inconvenient blocks like Obsidian. In Adventure Mode, Power Grab does not destroy blocks, and you cannot pocket the ones you pick up, but they can still be thrown to deal damage.
 
-If you get super close to a mob, and it has your max health or less, you can pick it up. Right clicking places them, left clicking throws them. Neutral mobs don't like being picked up, and hostile mobs will break out eventually as well. Players need to hold sneak to break free, and taking/dealing damage can free them. Mobs can be picked up and moved in stopped time, down a staircase or otherwise. If you throw a mob that is small enough (such as a chicken, dog, pig, or baby zombie), it will spin around and deal colission damage.
+#### Items
+If used while sneaking, Star Platinum grabs your currently held item from your inventory. Most items are quite weak when thrown, but weapons retain their power and enchantments, and their damage is amplified to match or exceed that of critical hits. Throwing certain items consumes them (e.g., Name Tags, Music Discs on Jukeboxes, Stand Discs on worthy mobs, and many more).
+
+Specific items deal more damage than others. For example, Iron Nuggets also trigger Bearing Shot sounds. Arrows, snowballs, eggs, splash potions, tridents, Stand Arrows, and other items can be thrown with unique parameters. Thrown Bricks can break Glass and Glass Panes.
+
+#### Entities
+If you are very close to an entity and its current health is equal to or less than your maximum health, you can pick it up. While an entity is held, right-clicking drops it, and left-clicking throws it. Mobs below a certain size will spin when thrown, dealing damage to other mobs on impact. Neutral and hostile mobs don’t like being picked up and will break free if held for too long. Players can hold sneak to escape, or break free upon taking damage or dealing damage to their holder. Entities can be picked up and moved during stopped time, down staircases or otherwise.
 
 ### Assault
-Press Z, the world will float towards your cursor, on and offset in front of you. When it makes contact with a mob, it will strike them with good damage, and inflict [Bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) 1. This move can be used after a 3 hit punch combo to finish off mobs. It is also very effective for chasing down running players, and reaching mobs beyond a gap. Once the world makes contact with a block, stays out for too long, or exceeds its 10 meter range, it retracts. It also picks up speed the longer it uses the move, so you can move your cursor around to make it build momentum like a wrecking ball. Can be canceled on hit.
+Causes The World to float toward your cursor, attacking upon making contact with a target, dealing damage and inflicting [Bleed I](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed). This move can be used after a 3 hit punch combo to finish off mobs. It is also very effective for chasing down running players, and reaching mobs beyond a gap. Once the world makes contact with a block, stays out for too long, or exceeds its 10 meter range, it retracts. It also picks up speed the longer it uses the move, so you can move your cursor around to make it build momentum like a wrecking ball. Can be canceled on hit.
 
 
 
