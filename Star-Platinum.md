@@ -15,7 +15,7 @@ Briefly winds up before performing a flurry of punches that concludes with a str
 
 ### Forward Barrage
 
-Can only be activated while performing a Barrage of Punches. Causes Star Platinum to slowly float forward while barraging, increasing its effective range to a maximum of 7 blocks at the cost of reduced damage and losing the ability to reposition it.
+Can only be activated while performing a Barrage of Punches. Causes Star Platinum to slowly float forward while barraging, increasing its effective range to a maximum of 7 blocks at the cost of reduced damage and losing the ability to reposition it without ending the attack.
 
 ### Barrage of Kicks
 
@@ -23,7 +23,7 @@ Charging a barrage while crouching triggers a Barrage of Kicks instead. This var
 
 ### Power Grab / Power Throw
 #### Blocks
-Activating Power Grab while facing a block will grab it. This works with most blocks. You can then throw the block by left-clicking. If a thrown block hits another block, it will be placed, making this ability great for building. When aimed at mobs, the damage dealt scales based on how hard the block is. Certain blocks have unique properties. For example, Cobwebs slow enemies, Glass inflicts [Bleed I]() for 15 seconds, and Slime Blocks deal greater knockback.
+Activating Power Grab while facing a block will grab it. This works with most blocks. You can then throw the block by left-clicking. If a thrown block hits another block, it will be placed, making this ability great for building. When aimed at mobs, the damage dealt scales based on how hard the block is. Certain blocks have unique properties. For example, Cobwebs slow enemies, Glass inflicts [Bleed I](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) for 15 seconds, and Slime Blocks deal greater knockback. Items and blocks thrown by Star Platinum ignore gravity for the first 3 seconds, allowing for greater range and accuracy.
 
 While holding a block, it can be placed with X or pocketed with right-click, adding it to your inventory. This makes Power Grab function as a form of Silk Touch, and it is especially useful for collecting inconvenient blocks like Obsidian. In Adventure Mode, Power Grab does not destroy blocks, and you cannot pocket the ones you pick up, but they can still be thrown to deal damage.
 
@@ -33,7 +33,7 @@ If used while sneaking, Star Platinum grabs your currently held item from your i
 Specific items deal more damage than others. For example, Iron Nuggets also trigger Bearing Shot sounds. Arrows, snowballs, eggs, splash potions, tridents, Stand Arrows, and other items can be thrown with unique parameters. Thrown Bricks can break Glass and Glass Panes.
 
 #### Entities
-If you are very close to an entity, and its current health is equal to or less than your maximum health, you can pick it up. Right-clicking drops them; left-clicking throws them. Neutral and hostile mobs don’t like being picked up and will break free if held for too long. Players must hold sneak to escape, and taking or dealing damage can also free them. Entities can be picked up and moved during stopped time, down staircases or otherwise.
+If you are very close to an entity and its current health is equal to or less than your maximum health, you can pick it up. While an entity is held, right-clicking drops it, and left-clicking throws it. Mobs below a certain size will spin when thrown, dealing damage to other mobs on impact. Neutral and hostile mobs don’t like being picked up and will break free if held for too long. Players can hold sneak to escape, or break free upon taking damage or dealing damage to their holder. Entities can be picked up and moved during stopped time, down staircases or otherwise.
 
 ### Scoping and Sniping
 Pressing Z while Star Platinum is blocking or holding something triggers Scope, zooming the camera like a Spyglass. While zoomed, you also gain a Night Vision-like effect, making it useful for mining. Scope has three levels of zoom that you can cycle through by repeatedly pressing Z. Unlike The World, objects thrown using Star Platinum's Power Throw retain their speed and ignore gravity for a few seconds, allowing you to snipe mobs from a distance with perfect accuracy when combined with Scope.
