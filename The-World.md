@@ -1,27 +1,22 @@
-The World is a powerful close-ranged Main Stand that is similar to Star Platinum but trades precision for increased timestop length and close range power.
+The World is a powerful, close-ranged Main Stand similar to Star Platinum, but it trades precision for increased Time Stop duration and greater close-range power.
 
 <img src="https://github.com/user-attachments/assets/9c303563-508e-4b23-bb10-c6e69fd0fa87" height="320"/>
 
 # Stand Abilities
 ## Skills
 ### Punch
-
 Throws a stand punch. If held or pressed repeatedly, a combo of up to 3 punches can be performed with the final hit having boosted damage, knockback, and guard-breaking. The punch cooldown is increased if the third punch is thrown.
 
 ### Final Kick
-
 Holding and releasing performs a strong kick with high knockback. The longer it’s charged, the more damage and knockback it deals, disabling shields at full charge. Has more damage than Star Platinum's counterpart when fully charged.
 
 ### Barrage
-
 Briefly winds up before performing a flurry of punches that concludes with a strong punch with high knockback and guard-break. While charging and performing a rush, speed is reduced and taking (non-tick) damage will cancel the process. Rushes can also be cancelled early by releasing right click, resulting in a shorter cooldown. Multiple targets can be caught in a rush at once and will be unable to move or make actions. Physical projectiles struck by a stand rush are deflected. Barrages can also be cancelled by releasing block, allowing for a shorter cooldown. Barraging a target that is charging or performing a barrage will cause a clash, initiating a timing challenge (similar to horse-jumping) to determine which user deals damage. For cinematic reasons, only the final hit in a rush can kill.
 
 ### Forward Barrage
-
-Can only be activated while performing a Barrage of Punches. Causes Star Platinum to slowly float forward while barraging, increasing its effective range to a maximum of 10 blocks at the cost of losing the ability to reposition it without ending the attack. Unlike Star Platinum's counterpart, the barrage does full damage.
+Can only be activated while performing a Barrage of Punches. Causes The World to slowly float forward while barraging, increasing its effective range to a maximum of 10 blocks at the cost of losing the ability to reposition it without ending the attack. Unlike Star Platinum's counterpart, the barrage does full damage.
 
 ### Barrage of Kicks
-
 Charging a barrage while crouching triggers a Barrage of Kicks instead. This variation charges faster, but deals slightly less damage and does not daze enemies.
 
 ### Power Grab / Power Throw
@@ -31,7 +26,7 @@ Activating Power Grab while facing a block will grab it. This works with most bl
 While holding a block, it can be placed with X or pocketed with right-click, adding it to your inventory. This makes Power Grab function as a form of Silk Touch, and it is especially useful for collecting inconvenient blocks like Obsidian. In Adventure Mode, Power Grab does not destroy blocks, and you cannot pocket the ones you pick up, but they can still be thrown to deal damage.
 
 #### Items
-If used while sneaking, Star Platinum grabs your currently held item from your inventory. Most items are quite weak when thrown, but weapons retain their power and enchantments, and their damage is amplified to match or exceed that of critical hits. Throwing certain items consumes them (e.g., Name Tags, Music Discs on Jukeboxes, Stand Discs on worthy mobs, and many more).
+If used while sneaking, The World grabs your currently held item from your inventory. Most items are quite weak when thrown, but weapons retain their power and enchantments, and their damage is amplified to match or exceed that of critical hits. Throwing certain items consumes them (e.g., Name Tags, Music Discs on Jukeboxes, Stand Discs on worthy mobs, and many more).
 
 Specific items deal more damage than others. For example, Iron Nuggets also trigger Bearing Shot sounds. Arrows, snowballs, eggs, splash potions, tridents, Stand Arrows, and other items can be thrown with unique parameters. Thrown Bricks can break Glass and Glass Panes.
 
@@ -39,41 +34,37 @@ Specific items deal more damage than others. For example, Iron Nuggets also trig
 If you are very close to an entity and its current health is equal to or less than your maximum health, you can pick it up. While an entity is held, right-clicking drops it, and left-clicking throws it. Mobs below a certain size will spin when thrown, dealing damage to other mobs on impact. Neutral and hostile mobs don’t like being picked up and will break free if held for too long. Players can hold sneak to escape, or break free upon taking damage or dealing damage to their holder. Entities can be picked up and moved during stopped time, down staircases or otherwise.
 
 ### Assault
-Causes The World to float toward your cursor, attacking upon making contact with a target, dealing damage and inflicting [Bleed I](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed). This move can be used after a 3 hit punch combo to finish off mobs. It is also very effective for chasing down running players, and reaching mobs beyond a gap. Once the world makes contact with a block, stays out for too long, or exceeds its 10 meter range, it retracts. It also picks up speed the longer it uses the move, so you can move your cursor around to make it build momentum like a wrecking ball. Can be canceled on hit.
+Causes The World to float toward your cursor, attacking upon contact with a target, dealing damage and inflicting [Bleed I](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed). Assault is best used to follow up a three-hit punch combo, chase down fleeing players, or strike beyond your reach. If The World collides with a wall or ceiling, remains active for too long, or exceeds its 10-meter range, it returns to the user, ending the move. The World's speed, damage, and Bleed duration are reduced at the start of the move. Being hit during the move, including if The World itself is attacked by a stand, will cancel the ability.
 
-
-
-If you press X while the world is using assault, it switches to block grab mode, and will ignore mobs. When it touches a block in this mode, it will pick it up, making it useful for reaching high up ores in mines.
+Activating Power Grab while using Assault causes The World to ignore mobs and grab blocks on impact instead, making it useful for reaching high-up ores in mines.
 
 ### Impale
-Crouching and pressing Z triggers impale, letting you move at full speed when sneaking. After 1.4 seconds of pressing, you launch the attack, which inflicts good damage, knockback, and [Bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) 3. It also breaks shield. Impale is a close ranged attack with a 3 block range, so you have to get in quite close to land it. Check the white indicator in the middle of the screen to see if you are in range. Can be canceled on hit.
+Winds up for 1.4 seconds before performing a savage punch that inflicts moderate damage, knockback, and [Bleed III](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed), and can even disable Shields. Impale has a short range of only 3 blocks but increases crouched movement speed to match walking speed while active to compensate. Being hit during the wind-up will cancel the move.
 
 ### Dash
-Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown. Shares a cooldown with stand leap.
+Grants a brief burst of speed in a single direction. When timed with a jump, the dash travels farther but has a longer cooldown. Shares a cooldown with Stand Leap.
 
 ### Stand Leap / Rebound Leap
-Crouching and pressing C stand leaps, letting you jump onto the block you are looking at if it is close enough. The move has a vertical bias, meaning you can jump much higher than you can jump far. It also negates fall damage if you land within a reasonable time frame.
+Performs a stand-assisted jump onto the block you’re looking at if within range. The move has a vertical bias, allowing it to jump much higher than it can horizontally. It also negates fall damage if you land within a reasonable time frame.
 
-While in a stand leap, if you make contact with a wall and press C, you can do up to three additional stand leap wall jumps towards the direction your cursor is facing. The first of these travels pretty far, but subsequent rebounds are reduced.
+While in a Stand Leap, if you make contact with a wall and press “C,” you can perform up to three additional stand-assisted wall jumps toward the direction your cursor is facing. The first travels a fair distance, but subsequent rebounds are reduced.
 
 ### Fall Bracing
-Pressing C while falling triggers fall bracing, letting you absorb a large amount of fall damage.
+Causes your stand to dampen the impact of a fall, absorbing most fall damage. Most effective when triggered just before hitting the ground.
 
 ### Vaulting
-Pressing C while in the air and facing a ledge lets you grab the ledge with your stand, pushing you above it. This is useful for climbing trees, or making risky jumps.
+If facing a ledge in midair, your stand grabs it and pulls you up. Useful for climbing trees or making risky jumps.
 
 ### Time Stop
-Pressing V starts charging a Time Stop, and pressing V again (or waiting for it to fully charge) lets you stop time. The longer you charge the move, the more time you get, at the risk of being hit while charging and having it canceled. The more time you use in a time stop, the longer the cooldown is. 
+When first activated, begins charging a Time Stop. Retriggering the ability or allowing it to fully charge halts the flow of time. The longer it’s charged, the longer time remains stopped, but charging too long risks being hit and canceling the ability. Retriggering the ability while time is stopped resumes its flow. The cooldown increases with the duration of the Time Stop, as well as the actions taken during it (attacking, eating, and setting up projectiles all increase the cooldown). When The World's Time Stop is fully charged, 4 seconds are added, bringing it to a grand total of 9 seconds.
 
-In stopped time, water stops flowing, fire stops spreading, textures stop move, old particles freeze, the rain stops moving, furnaces and other tile entities stop in place, and chests only move when interacted with. Mobs are completely immobilized, but can be moved around with the power grab. Projectiles created in a time stop slow down, and immediately stop in front of targets.
+In stopped time, the world loses its saturation, water stops flowing, fire stops spreading, textures stop moving, old particles freeze, rain is suspended in midair, furnaces and other tile entities halt, and chests only move when interacted with. Holding jump in stopped time will allow you to slowly float upward. Mobs are completely immobilized but can be repositioned with Power Grab. Projectiles created during a Time Stop slow in the air and stop completely before hitting their targets.
 
-When mobs are damaged in stopped time, they start to glow white to indicate how much damage you have done to them. The more hits you do and the more damage you inflict, the more white they glow. When time resumes, all of the built up damage is dealt to the mobs at once, with the "time" damage source. While you can do enough damage to kill a normal mob in stopped time, this is not the case with player, who have a damage cap, and 1 second of invulnerability after time damage is dealt. Alternatively, you can set up attacks with projectiles like knives, and when time resumes they will get hit by those. You cannot hit an opponent with knives when time resumes, and deal time damage at the same time, so pick one means of attacking.
+Mobs damaged in stopped time begin to glow white, indicating how much damage they’ve taken, growing brighter as more damage is inflicted. When time resumes, all accumulated damage is applied at once. Damage dealt this way uses the “time” damage source for the purposes of damage capping. While normal mobs can take unlimited damage in stopped time, players have a damage cap and gain 1 second of invulnerability after “time” damage is applied. Alternatively, Time Stop can be used to set up attacks that land when it ends, most notably with projectiles like [Knives](https://github.com/Hydraheads/RoundaboutMod/wiki/Knife). The temporary invulnerability following “time” damage prevents projectile attacks from hitting players already damaged through other means, so it’s optimal to commit fully to a single strategy during any given Time Stop.
 
-If you crouch and stop time, you perform Impulse Time Stop. The only difference being you only have to press the key once, so it comes out instantly, and gives you a single second of time stop. This variation is intended to help you dodge projectiles coming at you fast frame-perfect, so you can evade a skeleton arrow easily for instance.
+### Time Stop (Impulse)
 
-The cooldown for Time Stop is calculated by how much time you use, as well as whether or not you attack, eat, or spawn projectiles in stopped time.
-
-When Time Stop is fully charged for The World, 4 seconds are added, bringing it to a grand total of 9 seconds.
+An instant one-second Time Stop that activates if you trigger a Time Stop while crouching. This variation is intended to help you quickly dodge incoming projectiles, such as [Knives](https://github.com/Hydraheads/RoundaboutMod/wiki/Knife) or Arrows, with relative ease.
 
 # Stand Development and Unlocks
 ## Stand EXP Sources
