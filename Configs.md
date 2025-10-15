@@ -1,12 +1,13 @@
 Roundabout uses its own config system and does not rely on dependencies to operate. Roundabout config files can be found within the "config" folder of the Curseforge instance and within server files, but **the majority of config settings can be changed in-game**.
 
+<img alt="RoundaboutIngameConfigs" src="https://github.com/user-attachments/assets/3895bb77-0e98-428a-a011-73c29726ef63" />
+
+
 # Client Configs
 (Found in "roundabout-clientOnly.json")
-<details>
-  <summary>Open</summary>
-
 ## General Settings
-* 
+* Standless = Invisible Stands: true
+* * 
 ## Config Settings
 * 
 ## Particle Settings
@@ -19,7 +20,7 @@ Roundabout uses its own config system and does not rely on dependencies to opera
 * 
 ## Time Stop
 * 
-</details>
+
 
 * **only_stand_users_can_see_stands:** true by default, makes stands invisible to non-stand users.
 * **only_stand_users_can_see_vanilla_ghost_mobs:** false by default, makes ghasts, phantoms, etc. invisible to non-stand users.
