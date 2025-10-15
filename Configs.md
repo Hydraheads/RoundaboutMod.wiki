@@ -3,9 +3,6 @@ Roundabout uses its own config system and does not rely on dependencies to opera
 # Client Configs
 (Found in "roundabout-clientOnly.json")
 ## 
-## 
-## 
-## 
 * **only_stand_users_can_see_stands:** true by default, makes stands invisible to non-stand users.
 * **only_stand_users_can_see_vanilla_ghost_mobs:** false by default, makes ghasts, phantoms, etc. invisible to non-stand users.
 * **render_justice_hands_while_piloting:** true by default, makes Justice's hands visible to the player in pilot mode.
@@ -39,7 +36,19 @@ Time Stop Settings:
 
 # Common/Server Configs
 (Found in "roundabout.json")
-##
+## Stand User Mobs
+## Vanilla Tweaks
+## Worldgen
+## Items
+## Nametags
+## Griefing
+## Miscellaneous
+## Stand Leveling
+## General Stand
+## 
+## 
+## 
+## 
 
 * **levels_to_get_stand:** 15 by default, sets the required EXP levels to acquire a stand from a Stand Arrow.
 * **levels_to_reroll_stand:** 1 by default, sets the cost to reroll the stand contained in a Stand Arrow.
