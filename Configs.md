@@ -1,7 +1,11 @@
-Roundabout uses its own config system and does not rely on dependencies to operate. Roundabout config files can be found within the "config" folder of the Curseforge instance and within server files. The instance of Minecraft must restart before changed configs take effect.
+Roundabout uses its own config system and does not rely on dependencies to operate. Roundabout config files can be found within the "config" folder of the Curseforge instance and within server files, but **the majority of config settings can be changed in-game**.
 
 # Client Configs
 (Found in "roundabout-clientOnly.json")
+## 
+## 
+## 
+## 
 * **only_stand_users_can_see_stands:** true by default, makes stands invisible to non-stand users.
 * **only_stand_users_can_see_vanilla_ghost_mobs:** false by default, makes ghasts, phantoms, etc. invisible to non-stand users.
 * **render_justice_hands_while_piloting:** true by default, makes Justice's hands visible to the player in pilot mode.
@@ -33,8 +37,10 @@ Time Stop Settings:
 * **time_stop_freezes_screen:** false by default, freezes the screen of time-stopped players to match canon perspective.
 * **simple_time_stop_shader:** true by default, adds a desaturation shader over your vision when time is stopped.
 
-# General/Server Configs
-(Found in "roundabout.json" for singleplayer and "roundabout-server.json" for multiplayer servers)
+# Common/Server Configs
+(Found in "roundabout.json")
+##
+
 * **levels_to_get_stand:** 15 by default, sets the required EXP levels to acquire a stand from a Stand Arrow.
 * **levels_to_reroll_stand:** 1 by default, sets the cost to reroll the stand contained in a Stand Arrow.
 * **can_awaken_other_players_with_arrows:** false by default, allows players to shoot other players with a Stand Arrow to grant them a stand.
