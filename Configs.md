@@ -6,7 +6,7 @@ Roundabout config files can be found in the "config" folder of the CurseForge in
 > [!NOTE]
 > The in-game configs can only be edited from the title screen. Config options are available to reposition the "JoJo" button that opens the config menu.
 
-# Common/Server Configs
+# Common Configs
 (Found in "roundabout.json")
 ## Stand User Mobs
 * Worthy Mob Chance
