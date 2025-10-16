@@ -4,7 +4,7 @@ Roundabout config files can be found in the "config" folder of the CurseForge in
 
 <img alt="RoundaboutIngameConfigs" src="https://github.com/user-attachments/assets/3895bb77-0e98-428a-a011-73c29726ef63" /><br>
 > [!NOTE]
-> The in-game configs can only be edited from the title screen. Config options exist to reposition the "JoJo" button to enter the config menu.
+> The in-game configs can only be edited from the title screen. Config options are available to reposition the "JoJo" button that opens the config menu.
 
 # Common/Server Configs
 (Found in "roundabout.json")
