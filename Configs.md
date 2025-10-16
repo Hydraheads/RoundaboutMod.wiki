@@ -1,4 +1,6 @@
-Roundabout uses its own config system and does not rely on dependencies to operate. Roundabout's configs are spread across three files: roundabout.json, roundabout-clientOnly.json, and roundabout-advanced.json. Roundabout config files can be found in the "config" folder of the CurseForge instance and within server files. **The Common (roundabout.json) and Client (roundabout-clientOnly.json) config settings can also be changed through an in-game menu.**
+Roundabout uses its own config system and does not rely on dependencies to operate. Roundabout's configs are spread across three files: roundabout.json, roundabout-clientOnly.json, and roundabout-advanced.json. 
+
+Roundabout config files can be found in the "config" folder of the CurseForge instance and within server files. **The Common (roundabout.json) and Client (roundabout-clientOnly.json) config settings can also be changed through an in-game menu.**
 
 <img alt="RoundaboutIngameConfigs" src="https://github.com/user-attachments/assets/3895bb77-0e98-428a-a011-73c29726ef63" /><br>
 > [!NOTE]
