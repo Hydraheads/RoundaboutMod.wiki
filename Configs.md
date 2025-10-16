@@ -1,66 +1,31 @@
-Roundabout uses its own config system and does not rely on dependencies to operate. Roundabout config files can be found within the "config" folder of the Curseforge instance and within server files, but **the majority of config settings can be changed in-game**.
+Roundabout uses its own config system and does not rely on dependencies to operate. Roundabout's configs are spread across three files: roundabout.json, roundabout-clientOnly.json, and roundabout-advanced.json. Roundabout config files can be found in the "config" folder of the CurseForge instance and within server files. **The Common (roundabout.json) and Client (roundabout-clientOnly.json) config settings can also be changed through an in-game menu.**
 
-<img alt="RoundaboutIngameConfigs" src="https://github.com/user-attachments/assets/3895bb77-0e98-428a-a011-73c29726ef63" />
-
-
-# Client Configs
-(Found in "roundabout-clientOnly.json")
-## General Settings
-* Standless = Invisible Stands: true
-* * 
-## Config Settings
-* 
-## Particle Settings
-* 
-## Opacity Settings
-* 
-## Dynamic Settings
-* 
-## Vanilla Tweaks
-* 
-## Time Stop
-* 
-
-
-* **only_stand_users_can_see_stands:** true by default, makes stands invisible to non-stand users.
-* **only_stand_users_can_see_vanilla_ghost_mobs:** false by default, makes ghasts, phantoms, etc. invisible to non-stand users.
-* **render_justice_hands_while_piloting:** true by default, makes Justice's hands visible to the player in pilot mode.
-* **render_armor_on_fog_clones:** true by default, causes clones produced by Justice's "Illusion Clones" ability to render wearing the user's armor.
-* **render_gas_splatter_overlay:** false by default, causes a screen overlay to appear when doused in gasoline.
-* **show_creative_text_on_worthiness_arrow:** true by default, displays an item lore description on Worthiness Arrows.
-* **pressing_ability_keys_summons_stands:** true by default, allows any button tied to a stand ability (X, V, C, etc.) to summon the stand and activate the ability. When false, stands must be summoned manually before any abilities can be used.
-* **disable_obvious_experimental_warning:** true by default, disables inconvenient warning when loading a world save that describes risks of experimental settings and encourages creating save backups.
-* **justice_fog_brightness:** 100 by default, determines the brightness (whiteness) of Justice's fog. At low levels, fog appears blue.
-* **magicians_red_textures_make_it_emmissive:** true by default, causes Magician's Red "F" skins (those with animated fire) to make the stand glow (akin to Glow Squids).
-* **magicians_red_lashes_make_it_emmissive:** false by default, causes Magician's Red's "Flame Strike" moves to make the stand glow (akin to Glow Squids).
-* **magicians_red_render_on_fire_in_first_person:** true by default, allows players to see a fire overlay on their screen in First Person if set on fire by Stand Fire attacks.
-
-Particle Settings:
-* **render_justice_particles_in_first_person:** true by default, determines if Justice produces fog while in 1st person.
-* **render_justice_particles_while_piloting_in_first_person:** false by default, determines if Justice produces fog while piloting in 1st person.
-* **justice_fog_particles_per_tick:** 5 by default, determines the number of fog particles produced by Justice.
-* **justice_skin_flame_particles_per_tick:** 3 by default, determines the number of flame particles when using the "Flame" and "Blue Flame" Justice skins.
-* **cfh_ticks_per_flame_particle:** 3 by default, determines the rate at which Crossfire Hurricane ankhs produce fire particles. Smaller values increase the particle rate.
-* **body_bag_holding_particles_per_five_ticks:** 1 by default, determines the number of particles emitted from corpses while holding a body bag.
-* **magicians_red_firestorm_embers_rate:** 0.01 by default, determines the rate at which ember particles are produced by an active Crossfire Firestorm. Larger values increase the particle count.
-
-Opacity Settings: (Values range from 0-100)
-* **opacity_of_stand:** 100.0 by default, determines how opaque your own stand is to yourself. Has no effect for other players' visibility.
-* **opacity_while_attacking:** 100.0 by default, determines opacity of stand while performing an attack animation.
-* **opacity_of_others:** 100.0 by default, determines how opaque the stands of other players/mobs appear to you. 
-
-Time Stop Settings:
-* **time_stop_freezes_screen:** false by default, freezes the screen of time-stopped players to match canon perspective.
-* **simple_time_stop_shader:** true by default, adds a desaturation shader over your vision when time is stopped.
+<img alt="RoundaboutIngameConfigs" src="https://github.com/user-attachments/assets/3895bb77-0e98-428a-a011-73c29726ef63" /><br>
+> [!NOTE]
+> The in-game configs can only be edited from the title screen. Config options exist to reposition the "JoJo" button to enter the config menu.
 
 # Common/Server Configs
 (Found in "roundabout.json")
 ## Stand User Mobs
-* 
+* Worthy Mob Chance
+* Stand User Mob Chance
+* Stand User Villager Chance
+* Stand Breeding Bonus
+* Villager Breeding Multiplier
+* Stand User Monster Meteors: true
+* Natural Boss Users: false
+* User Mobs Reduced Damage: true
+* Zombie Aesthetician Rate
 ## Vanilla Tweaks
-* 
+* Creative Mount To Tame: true
 ## Worldgen
-* 
+* Cinderella Salon Spacing
+* Cinderella Salon Separation
+* Cinderella Salon Weight
+* Meteorite Spacing
+* Meteorite Separation
+* Meteorite Weight
+* Modify Structure Weights: true
 ## Items
 * 
 ## Nametags
@@ -98,6 +63,37 @@ Time Stop Settings:
 ## Time Stop
 * 
 
+
+# Client Configs
+(Found in "roundabout-clientOnly.json")
+## General Settings
+* Standless = Invisible Stands: true
+* * 
+## Config Settings
+* 
+## Particle Settings
+* 
+## Opacity Settings
+* 
+## Dynamic Settings
+* 
+## Vanilla Tweaks
+* 
+## Time Stop
+* 
+
+
+# Advanced Config
+(Found in "roundabout-advanced.json")
+* "stand_arrow_poolv3" - Sets stands that can be rolled as a Main Stand using a Stand Arrow
+* "stand_arrow_secondary_poolv5" - Sets stands that can be rolled as a Secondary Stand using a Stand Arrow
+* "natural_stand_user_mob_poolv5" - Sets stands that any natural stand user mob can spawn with.
+* "humanoid_only_stand_user_mob_poolv2" - Sets stands that exclusively humanoid natural stand user mobs can spawn with.
+* "walking_heart_walk_on_block_blacklist" - Sets blocks that Walking Heart cannot use [Wall Walking](https://github.com/Hydraheads/RoundaboutMod/wiki/Walking-Heart#wall-walking) on.
+* "stand_block_grab_blacklist" - Sets blocks that cannot be picked up or thrown using stand abilities.
+* "natural_stand_user_mob_blacklist" - Sets mobs that are unable to spawn as natural stand users.
+
+~~~
 
 * **levels_to_get_stand:** 15 by default, sets the required EXP levels to acquire a stand from a Stand Arrow.
 * **levels_to_reroll_stand:** 1 by default, sets the cost to reroll the stand contained in a Stand Arrow.
@@ -240,3 +236,35 @@ Time Stop Settings:
 * **player_damage_cap_health_percent:** 30 by default, the percentage of max health that a time-stopped player can take in a given instance of time stop.
 * **creative_mode_infinite_time_stop:** true by default, causes the time stop of creative-mode players to last infinitely until deactivated.
 * **block_range_negative_one_is_infinite:** 100 by default, sets the radius (in blocks) around the user for which time will be stopped with -1 equaling infinite range.
+
+
+* **only_stand_users_can_see_stands:** true by default, makes stands invisible to non-stand users.
+* **only_stand_users_can_see_vanilla_ghost_mobs:** false by default, makes ghasts, phantoms, etc. invisible to non-stand users.
+* **render_justice_hands_while_piloting:** true by default, makes Justice's hands visible to the player in pilot mode.
+* **render_armor_on_fog_clones:** true by default, causes clones produced by Justice's "Illusion Clones" ability to render wearing the user's armor.
+* **render_gas_splatter_overlay:** false by default, causes a screen overlay to appear when doused in gasoline.
+* **show_creative_text_on_worthiness_arrow:** true by default, displays an item lore description on Worthiness Arrows.
+* **pressing_ability_keys_summons_stands:** true by default, allows any button tied to a stand ability (X, V, C, etc.) to summon the stand and activate the ability. When false, stands must be summoned manually before any abilities can be used.
+* **disable_obvious_experimental_warning:** true by default, disables inconvenient warning when loading a world save that describes risks of experimental settings and encourages creating save backups.
+* **justice_fog_brightness:** 100 by default, determines the brightness (whiteness) of Justice's fog. At low levels, fog appears blue.
+* **magicians_red_textures_make_it_emmissive:** true by default, causes Magician's Red "F" skins (those with animated fire) to make the stand glow (akin to Glow Squids).
+* **magicians_red_lashes_make_it_emmissive:** false by default, causes Magician's Red's "Flame Strike" moves to make the stand glow (akin to Glow Squids).
+* **magicians_red_render_on_fire_in_first_person:** true by default, allows players to see a fire overlay on their screen in First Person if set on fire by Stand Fire attacks.
+
+Particle Settings:
+* **render_justice_particles_in_first_person:** true by default, determines if Justice produces fog while in 1st person.
+* **render_justice_particles_while_piloting_in_first_person:** false by default, determines if Justice produces fog while piloting in 1st person.
+* **justice_fog_particles_per_tick:** 5 by default, determines the number of fog particles produced by Justice.
+* **justice_skin_flame_particles_per_tick:** 3 by default, determines the number of flame particles when using the "Flame" and "Blue Flame" Justice skins.
+* **cfh_ticks_per_flame_particle:** 3 by default, determines the rate at which Crossfire Hurricane ankhs produce fire particles. Smaller values increase the particle rate.
+* **body_bag_holding_particles_per_five_ticks:** 1 by default, determines the number of particles emitted from corpses while holding a body bag.
+* **magicians_red_firestorm_embers_rate:** 0.01 by default, determines the rate at which ember particles are produced by an active Crossfire Firestorm. Larger values increase the particle count.
+
+Opacity Settings: (Values range from 0-100)
+* **opacity_of_stand:** 100.0 by default, determines how opaque your own stand is to yourself. Has no effect for other players' visibility.
+* **opacity_while_attacking:** 100.0 by default, determines opacity of stand while performing an attack animation.
+* **opacity_of_others:** 100.0 by default, determines how opaque the stands of other players/mobs appear to you. 
+
+Time Stop Settings:
+* **time_stop_freezes_screen:** false by default, freezes the screen of time-stopped players to match canon perspective.
+* **simple_time_stop_shader:** true by default, adds a desaturation shader over your vision when time is stopped.
