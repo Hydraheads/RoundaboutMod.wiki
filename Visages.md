@@ -1,4 +1,4 @@
-Visages are a class of item used in the [Power Inventory](https://github.com/Hydraheads/RoundaboutMod/wiki/Power-Inventory) to change the appearance of sound effects of the player.
+Visages are a class of item used in the [Power Inventory](https://github.com/Hydraheads/RoundaboutMod/wiki/Power-Inventory) to change the appearance of sound effects of the player. Visages are sold by [Aesthetician](https://github.com/Hydraheads/RoundaboutMod/wiki/Aesthetician) mobs in exchange for emeralds or can be created using [Cinderella's "Face Creation" skill](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella#face-creation-) using experience levels.
 # Glass Visage
 <img height="128" alt="GlassVisage" src="https://github.com/user-attachments/assets/cbea4423-bfc9-4d8a-b22d-70a259acc6bc" />
 
