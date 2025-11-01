@@ -122,11 +122,11 @@ Flesh Chunks are produced when a Flesh Block is harvested or broken. Flesh Chunk
 		<img src="https://github.com/user-attachments/assets/0f81ebb3-9d43-43f4-8927-1e3cac4e3d66" alt="Bucket" width="64"/>
     </td>
     <td align="center">
-      Flesh Block (Full)
+      Flesh Blocks (Up to 16)
       <br>
-      <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-(Flesh-Chunk,-Flesh-Block,-and-Bucket-of-Melted-Flesh)#flesh-block"><img src="https://github.com/user-attachments/assets/47c5bf0b-64c2-48ba-85e3-d38d617d217c" alt="FleshBlock" width="64"/>
+      <img src="https://github.com/user-attachments/assets/b3223e21-18fb-4108-af42-11e907cf98fa" alt="FleshBlock" width="64"/>
     </td>
   </tr>
 </table>
 
-Buckets of Melted Flesh can be made by using an empty bucket on a complete [Flesh Block](https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-(Flesh-Chunk,-Flesh-Block,-and-Bucket-of-Melted-Flesh)#flesh-block). Right-clicking while holding a Bucket of Melting Flesh will release a Flesh Chunk projectile that creates 1-4 Flesh Block tiles on the ground equaling to a total value of up to 4 [Flesh Chunks](https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-(Flesh-Chunk,-Flesh-Block,-and-Bucket-of-Melted-Flesh)#flesh-chunk) (Confinement can reduce amount). If surroundings make placing Flesh Block tiles impossible, 4 Flesh Chunks will be dropped as items on impact.
+Buckets of Melted Flesh can be created by using an empty bucket on a [Flesh Block](https://github.com/Hydraheads/RoundaboutMod/wiki/Flesh-(Flesh-Chunk,-Flesh-Block,-and-Bucket-of-Melted-Flesh)#flesh-block). When filling a bucket, Flesh Blocks within a 5×5 square centered on the targeted block will be consumed to provide up to a total value of 16 Flesh Chunks. Right-clicking while holding a Bucket of Melted Flesh will release a Flesh Chunk projectile that creates Flesh Block tiles on the ground equal to the bucket’s total value (terrain can reduce this amount). If crouching, a projectile worth 8 Flesh Chunks will be launched instead. Flesh Chunk projectiles inflict Slowness II for 3 seconds when passing through entities. In situations where placing Flesh Block tiles is impossible, the projectile’s value will instead be dropped as items on impact.
