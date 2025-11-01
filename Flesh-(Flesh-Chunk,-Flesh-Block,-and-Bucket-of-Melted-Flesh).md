@@ -38,7 +38,7 @@
   </tr>
 </table>
 
-Flesh Blocks are created when a mob is killed while under the effect of [Ratt](https://github.com/Hydraheads/RoundaboutMod/wiki/Ratt)'s [Melting](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#melting) effect. Flesh blocks impede the movement of non-Ratt users slowing them and, if higher than 2 layers, making them unable to jump. Flesh Blocks can be broken more quickly if using a sword and will drop a Flesh Chunk when broken. Ratt users can quickly harvest Flesh Blocks by shift right-clicking.
+Flesh Blocks are created when a mob is killed while under the effect of [Ratt](https://github.com/Hydraheads/RoundaboutMod/wiki/Ratt)'s [Melting](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#melting) effect. Flesh blocks impede the movement of non-Ratt users slowing them and, if higher than 2 layers, making them unable to jump. Flesh Blocks can be broken more quickly if using a sword and will drop a Flesh Chunk when broken. Ratt users can quickly harvest Flesh Blocks by right-clicking with an empty hand.
 
 # Flesh Chunk
 <table style="width:100%">
