@@ -60,6 +60,20 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 	</tr>
 	<tr>
 		<td>
+			Green Day
+		</td>
+		<td>
+			Main Stand
+		</td>
+		<td>
+			${\color{orange}In \space Development}$
+		</td>
+		<td>
+			<img src="" alt="GreenDaySkins" width="186"/>
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Hey-Ya!">Hey Ya!</a>
 		</td>
 		<td>
@@ -122,7 +136,7 @@ This page is an updated list of all stands in "Roundabout: The JoJo Mod", their 
 			Main Stand
 		</td>
 		<td>
-			${\color{orange}In \space Development}$
+			${\color{green}Completed}$
 		</td>
 		<td>
 			<img src="https://github.com/user-attachments/assets/0be025ce-0d3b-4cec-b313-985e807cdfee" alt="RattSkins" width="186"/>
