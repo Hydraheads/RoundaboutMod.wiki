@@ -1,0 +1,25 @@
+<table style="width:100%">
+  <tr>
+  <b>
+    <th rowspan="2">
+      <img height="128" alt="Cultivation_Pot" src="https://github.com/user-attachments/assets/67268f8a-f9fd-4e09-9ebe-026d92a936b3" />
+    </th>
+    <th>
+      Model:
+    </th>
+    <th>
+      Recipe:
+    </th>
+  </b>
+  </tr>
+  <tr>
+    <td rowspan="4" align="center">
+      <img height="128" alt="Cultivation_Pot_Model" src="https://github.com/user-attachments/assets/551be0b7-c58c-478c-a170-fe2e127b1590" />
+    </td>
+    <td>
+      <img height="128" alt="Cultivation_Pot_Recipe" src="" />
+    </td>
+  </tr>
+</table>
+
+Cultivation Pots are specialized variants of vanilla Flower Pots that allow Oak Saplings, Cherry Saplings, and Locacaca Branches to grow, producing Apples, [Cherries](Cherry), and [New Locacaca](https://github.com/Hydraheads/RoundaboutMod/wiki/New-Locacaca), respectively. Bone Meal can be used to instantly grow potted plants.
