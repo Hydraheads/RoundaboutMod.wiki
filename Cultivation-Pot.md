@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <td rowspan="4" align="center">
-      <img height="128" alt="Cultivation_Pot_Model" src="https://github.com/user-attachments/assets/551be0b7-c58c-478c-a170-fe2e127b1590" />
+      <img height="128" alt="Cultivation_Pot_Model" src="https://github.com/user-attachments/assets/468033f4-1c58-45be-ac1e-57112d2f27da" />
     </td>
     <td>
       <img height="128" alt="Cultivation_Pot_Recipe" src="" />
