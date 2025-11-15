@@ -35,3 +35,8 @@ The effect is inflicted by [Ratt](https://github.com/Hydraheads/RoundaboutMod/wi
 Unworthy players and mobs are inflicted with the Stand Virus effect if hit by a Stand Arrow. The effect deals 1 damage per second, changes the HUD heart texture, and, upon ending, causes the stand that the arrow is holding to reject the user and let out its cry. Star Platinum and the world hit 3 times for significant damage.
 
 Deaths from the effect's passive damage return the death message "[Name] was turned into tomato sauce."
+
+# Warding
+<img height="120" alt="Warding" src="https://github.com/user-attachments/assets/c486189e-3d41-442d-a01c-0d888303774e" />
+
+The Warding effect is granted by eating (Cherries)[] and provides immunity to catching on fire from all sources except direct contact with lava and Stand Fire, and it also grants immunity to Tipped Arrows.
