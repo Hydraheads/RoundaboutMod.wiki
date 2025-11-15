@@ -123,4 +123,4 @@ Ratt is a Long-ranged Main Stand that fires needles that melt their targets on i
 		</td>
 	</tr>
 </table>
-*Kill a living entity (mob/player) with Ratt while it is on a "[Wooden Manor Chair]()".
+*Kill a living entity (mob/player) with Ratt while it is on a "[Wooden Manor Chair](https://github.com/Hydraheads/RoundaboutMod/wiki/Wooden-Manor-Chair)".
