@@ -68,7 +68,7 @@ Ratt is a Long-ranged Main Stand that fires needles that melt their targets on i
 			###
 		</td>
 		<td>
-			???
+			Melon, Aztec, Cavern
 		</td>
 		<td>
 			???
@@ -85,7 +85,7 @@ Ratt is a Long-ranged Main Stand that fires needles that melt their targets on i
 			###
 		</td>
 		<td>
-			???
+			Guardian, E. Guardian, Redd
 		</td>
 		<td>
 			???
@@ -102,10 +102,24 @@ Ratt is a Long-ranged Main Stand that fires needles that melt their targets on i
 			###
 		</td>
 		<td>
-			???
+			Sand, Snowy, Nether
 		</td>
 		<td>
 			???
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Secret
+		</td>
+		<td colspan="2">
+			Conditional*
+		</td>
+		<td>
+			Rat?, The King, Cyborg Rat
+		</td>
+		<td>
+			None
 		</td>
 	</tr>
 </table>
