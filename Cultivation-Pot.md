@@ -17,7 +17,7 @@
       <img height="128" alt="Cultivation_Pot_Model" src="https://github.com/user-attachments/assets/468033f4-1c58-45be-ac1e-57112d2f27da" />
     </td>
     <td>
-      <img height="128" alt="Cultivation_Pot_Recipe" src="" />
+      <img height="128" alt="Cultivation_Pot_Recipe" src="https://github.com/user-attachments/assets/c0c00571-7682-4815-9c75-19752cca38ce" />
     </td>
   </tr>
 </table>
