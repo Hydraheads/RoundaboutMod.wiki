@@ -31,4 +31,4 @@
   </tr>
 </table>
 
-Cherries are a food item obtained by growing a Cherry Sapling in a [Cultivation Pot](https://github.com/Hydraheads/RoundaboutMod/wiki/Cultivation-Pot). When eaten, cherries grant the Warding effect for 60 seconds, granting immunity to Tipped Arrows and being set on fire by all but lava and stand abilities.
+Cherries are a food item obtained by growing a Cherry Sapling in a [Cultivation Pot](https://github.com/Hydraheads/RoundaboutMod/wiki/Cultivation-Pot). When eaten, cherries grant the Warding effect for 60 seconds, granting immunity to Tipped Arrows and being set on fire by all but lava and stand abilities. Cherries can be eaten while full.
