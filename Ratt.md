@@ -11,4 +11,102 @@ Ratt is a Long-ranged Main Stand that fires needles that melt their targets on i
 ???
 
 ## Development Unlocks
-???
+  <table style="width:50%">
+	<tr>
+		<b>
+		<th rowspan="2">
+		  Development<br>
+		  Level:
+		</th>
+		<th colspan="2">
+		  EXP Required:
+		</th>
+		<th colspan="2">
+		  Unlocks:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<th>
+		  Level:
+		</th>
+		<th>
+		  Cumulative:
+		</th>
+		<th>
+		  Skins:
+		</th>
+		<th>
+		  Skills:
+		</th>
+	</tr>
+	<tr>
+		<td>
+			1
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			N/A
+		</td>
+	</tr>
+	<tr>
+		<td>
+			2
+		</td>
+		<td>
+			###
+		</td>
+		<td>
+			###
+		</td>
+		<td>
+			???
+		</td>
+		<td>
+			???
+		</td>
+	</tr>
+	<tr>
+		<td>
+			3
+		</td>
+		<td>
+			###
+		</td>
+		<td>
+			###
+		</td>
+		<td>
+			???
+		</td>
+		<td>
+			???
+		</td>
+	</tr>
+	<tr>
+		<td>
+			4
+		</td>
+		<td>
+			###
+		</td>
+		<td>
+			###
+		</td>
+		<td>
+			???
+		</td>
+		<td>
+			???
+		</td>
+	</tr>
+</table>
+*Kill a living entity (mob/player) with Ratt while it is on a "[Wooden Manor Chair]()".
