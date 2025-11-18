@@ -39,4 +39,4 @@ Deaths from the effect's passive damage return the death message "[Name] was tur
 # Warding
 <img height="120" alt="Warding" src="https://github.com/user-attachments/assets/c486189e-3d41-442d-a01c-0d888303774e" />
 
-The Warding effect is granted by eating (Cherries)[https://github.com/Hydraheads/RoundaboutMod/wiki/Cherries] and provides immunity to catching on fire from all sources except direct contact with lava and Stand Fire, and it also grants immunity to Tipped Arrows.
+The Warding effect is granted by eating (Cherries) [https://github.com/Hydraheads/RoundaboutMod/wiki/Cherries] and provides immunity to catching on fire from all sources except direct contact with lava and Stand Fire, and it also grants immunity to Tipped Arrows.
