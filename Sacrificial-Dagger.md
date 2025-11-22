@@ -4,6 +4,9 @@
     <th rowspan="6">
       <img src="https://github.com/user-attachments/assets/407f82fc-4b1b-4c37-a501-14165bdb1db2" alt="SacrificialDagger" width="128"/>
     </th>
+    <th>
+      Recipe:
+    </th>
     <th colspan="2">
       Attributes:
     </th>
@@ -13,6 +16,9 @@
   </b>
   </tr>
   <tr>
+    <td rowspan="4">
+      <img src="https://github.com/user-attachments/assets/0b4fd2e1-0cb6-4637-9a0b-73ebf3ebd492" alt="SacrificialDaggerRecipe" height="128"/>
+    </td>
     <td>
       <b>Damage:</b>
     </td>
@@ -51,4 +57,4 @@
   </tr>
 </table>
 
-Sacrificial Daggers are primarily tools to inflict yourself with [Bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed), but can also be used as weapons to quickly inflict Bleed, similar to [Scissors](https://github.com/Hydraheads/RoundaboutMod/wiki/Scissors).
+Sacrificial Daggers are primarily tools to inflict yourself with [Bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) by right-clicking, but can also be used as weapons to quickly inflict Bleed, similar to [Scissors](https://github.com/Hydraheads/RoundaboutMod/wiki/Scissors).
