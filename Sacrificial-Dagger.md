@@ -39,7 +39,7 @@
   </tr>
   <tr>
     <td>
-      <b>Damage (Self-attack)<b/>
+      <b>Damage (Self-attack):<b/>
     <td>
       2
     </td>
