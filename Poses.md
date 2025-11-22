@@ -80,6 +80,17 @@ Poses are in-game emotes that can be performed using the "Strike Pose" key (unbo
 </tr>
 <tr>
     <th>
+        Sitting
+    </th>
+    <th>
+        <img width="130" height="130" alt="SittingIcon" src="https://github.com/user-attachments/assets/574f7f61-0191-478a-81a2-29ba1676c0cc" />
+    </th>
+    <th>
+        <img alt="SittingEmote" src="https://github.com/user-attachments/assets/43ba88e2-db46-4ac5-be5c-5c8687f09867" />
+    </th>
+</tr>
+<tr>
+    <th>
         Stand Proud
     </th>
     <th>
