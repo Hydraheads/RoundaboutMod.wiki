@@ -1,10 +1,39 @@
-Ratt is a Long-ranged Main Stand that fires needles that melt their targets on impact.
+Ratt is a Long-ranged Main Stand that fires needles that [melt](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#melting) their targets on impact, reducing their maximum HP with each hit.
 
 <img src="https://github.com/user-attachments/assets/2b913d94-5770-4bc2-a46d-13d6c80ee888" height="320"/>
 
 # Stand Abilities
+## Passive Abilities
+### Flesh Blocks/Chunks
+???
+
+### Flesh Bucket
+???
+
 ## Skills
+### Scoped Mode
+???
+
 ### ???
+???
+
+### ???
+???
+
+### Ratt Place
+???
+
+### Placed Burst Fire
+???
+
+### Automatic Mode
+???
+
+### Dash
+???
+
+### Ratt Leap
+???
 
 # Stand Development and Unlocks
 ## Stand EXP Sources
