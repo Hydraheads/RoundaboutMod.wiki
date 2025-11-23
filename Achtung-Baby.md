@@ -3,7 +3,7 @@ Achtung Baby is a Secondary Stand that allows the user make themselves and their
 # Stand Abilities
 ## Skills
 ### Invisi-Vision
-Toggles the user's ability to see blocks and entities they made invisible.
+Toggles the user's ability to see blocks and entities they have made invisible.
 
 ### Invisiburst
 Causes a burst of invisibility to radiate from the user, making them, nearby entities, and surrounding blocks invisible for 14 seconds. Invisibility lowers the range in which mobs can detect you but bursting in close proximity or walking too close will still alert them. Taking or dealing damage makes you visible. Ores are unaffected.
