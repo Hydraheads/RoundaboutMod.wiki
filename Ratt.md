@@ -27,10 +27,10 @@ Ratt is a Long-ranged Main Stand that fires needles that [melt](https://github.c
 ???
 
 ### Automatic Mode
-???
+Can be activated when Ratt is placed on the ground and a target is highlighted. When active, Ratt will aim at the specified target and take repeated shots at full speed. Can be cancelled by reactivating the ability, picking up Ratt, or unsummoning the stand entirely.
 
 ### Dash
-???
+Press C to dash, gaining a burst of speed in a single direction. If you time it well with a jump, you gain additional distance at the cost of a longer cooldown.
 
 ### Ratt Leap
 ???
