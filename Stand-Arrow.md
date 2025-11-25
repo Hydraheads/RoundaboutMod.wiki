@@ -3,7 +3,7 @@
 ![StandArrowCraft](https://github.com/user-attachments/assets/59b28fd6-80b3-49f0-860b-bfecb1666dfb)
 ![StandArrowRepair](https://github.com/user-attachments/assets/bfcfd303-99c7-4c89-9f6f-aed011483bd0)
 
-Stands Arrows are tools used to grant stands to worthy players or mobs. Stand Arrows can be crafted from [Ancient Meteorite Ingots](https://github.com/Hydraheads/RoundaboutMod/wiki/Ancient-Meteor#ancient-meteorite-ingot) or found in Suspicious Sand or Suspicious Gravel through archaeology.
+Stands Arrows are tools used to grant [stands](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Roster) to worthy players or mobs. Stand Arrows can be crafted from [Ancient Meteorite Ingots](https://github.com/Hydraheads/RoundaboutMod/wiki/Ancient-Meteor#ancient-meteorite-ingot) or found in Suspicious Sand or Suspicious Gravel through archaeology.
 
 Right-clicking while holding a Stand Arrow will assign a random Main Stand that it will provide on use. Shift-right-clicking while holding an arrow will open a menu where the arrow's stand can be selected or rerolled in the Main or Secondary Stand pools, costing 1 XP level for rerolls. Holding right-click with an assigned Stand Arrow will use it on yourself, consuming either 15 or 0 levels of experience for Main or Secondary stands, respectively, to obtain the stand listed. Stand Arrows can also be fired using a bow or crossbow or thrown by some stands to grant stands to worthy mobs or players. Stand Arrows home-in on worthy targets when thrown or fired.
 
