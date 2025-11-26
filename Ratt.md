@@ -43,7 +43,55 @@ Launches Ratt in the direction faced by the cursor. Lateral launches do not trav
 
 # Stand Development and Unlocks
 ## Stand EXP Sources
-???
+<table style="width:50%">
+	<tr>
+		<b>
+		<th>
+		  Ability Name:
+		</th>
+		<th>
+		  Icon:
+		</th>
+		<th>
+		  Experience Value:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<td>
+			Fire Darts*
+		</td>
+		<td>
+			<a href=""><img alt="ScopedMode" src="https://github.com/user-attachments/assets/bff927cb-8634-4bd6-9ca4-b510b269ac7b" height="50"></a><a href=""><img alt="FireDarts" src="https://github.com/user-attachments/assets/69528ae9-0f8e-4d06-909e-f5a06a8be651" height="50"></a>
+		</td>
+		<td>
+			2 (per mob hit)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Placed Burst Fire*
+		</td>
+		<td>
+			<a href=""><img alt="RattPlace" src="https://github.com/user-attachments/assets/7a5da955-c93e-4457-bdd7-874681944e8d" height="50"></a><a href=""><img alt="PlacedBurstFire" src="https://github.com/user-attachments/assets/1525d143-db32-4923-aebd-5867a67e9718" height="50"></a>
+		</td>
+		<td>
+			2 (per mob hit)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Dash
+		</td>
+		<td align="center">
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#dash"><img alt="Dash" src="https://github.com/user-attachments/assets/ca3327cf-ef85-4efa-80dd-d0d9cc1b362d" height="50"></a>
+		</td>
+		<td>
+			1 (20% chance)
+		</td>
+	</tr>
+</table>
+*EXP is granted per hit, meaning that Burst Fire attacks will grant EXP 3 times.
 
 ## Development Unlocks
   <table style="width:50%">
