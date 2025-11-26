@@ -1,7 +1,7 @@
 [Stands](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Roster) are a central power system within the world of _JoJo's Bizarre Adventure_ and _Roundabout: the JoJo Mod_ that represent the fighting spirit of their users and grant them supernatural abilities. Stands can only be seen by stand-users and their attacks bypass armor and defensive enchantments entirely. 
 
 Within _Roundabout: the JoJo Mod_, stands come in two types: 
-* **Main Stands:** Powerful stands with high combat potential and a [Development-based leveling system](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Mechanics/_edit#development--leveling) (e.g., [Star Platinum](https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum))
+* **Main Stands:** Powerful stands with high combat potential and a [Development-based leveling system](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Development-&-Leveling) (e.g., [Star Platinum](https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum))
 * **Secondary Stands:** Stands with fewer abilities and no leveling mechanics, often providing other benefits (e.g., Hey-Ya)
 
 # Obtaining Stands
