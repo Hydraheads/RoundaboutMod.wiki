@@ -362,6 +362,60 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet
 </table>
 </details>
 <details>
+  <summary>Ratt</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Ratt">🔗</a>)
+<table style="width:50%">
+	<tr>
+		<b>
+		<th>
+		  Ability Name:
+		</th>
+		<th>
+		  Icon:
+		</th>
+		<th>
+		  Experience Value:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<td>
+			Fire Darts*
+		</td>
+		<td>
+			<a href=""><img alt="ScopedMode" src="https://github.com/user-attachments/assets/bff927cb-8634-4bd6-9ca4-b510b269ac7b" height="50"></a><a href=""><img alt="FireDarts" src="https://github.com/user-attachments/assets/69528ae9-0f8e-4d06-909e-f5a06a8be651" height="50"></a>
+		</td>
+		<td>
+			2 (per mob hit)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Placed Burst Fire*
+		</td>
+		<td>
+			<a href=""><img alt="RattPlace" src="https://github.com/user-attachments/assets/7a5da955-c93e-4457-bdd7-874681944e8d" height="50"></a><a href=""><img alt="PlacedBurstFire" src="https://github.com/user-attachments/assets/1525d143-db32-4923-aebd-5867a67e9718" height="50"></a>
+		</td>
+		<td>
+			2 (per mob hit)
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Dash
+		</td>
+		<td align="center">
+			<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red#dash"><img alt="Dash" src="https://github.com/user-attachments/assets/ca3327cf-ef85-4efa-80dd-d0d9cc1b362d" height="50"></a>
+		</td>
+		<td>
+			1 (20% chance)
+		</td>
+	</tr>
+</table>
+*EXP is granted per hit, meaning that Burst Fire attacks will grant EXP 3 times.
+
+</details>
+<details>
   <summary>Star Platinum</summary>
 Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum">🔗</a>)
   <table style="width:50%">
@@ -696,11 +750,10 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/The-World"
 </table>
 </details>
 
-*For attacks that deal damage or require a mob target, a valid target must be hit to receive EXP. Multipliers are applied to the listed EXP Value according to the following rules:
-
-* If the target is both a Stand user and a neutral or monster mob, experience gained is multiplied by 5.
-
-* If the target has ≥100 max HP, EXP gained is halved.
+> [!NOTE]
+>For attacks that deal damage or require a mob target, a valid target must be hit to receive EXP. Multipliers are applied to the listed EXP Value according to the following rules:
+>* If the target is both a Stand user and a neutral or monster mob, experience gained is multiplied by 5.
+>* If the target has ≥100 max HP, EXP gained is halved.
 
 ## Development Unlocks
 
@@ -1174,6 +1227,122 @@ Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Soft-&-Wet
 </table>
 *Eat a <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Locacaca-&-New-Locacaca#new-locacaca">New Locacaca</a> near a cat.
 </details>
+<details>
+  <summary>Ratt</summary>
+Main Page: (<a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Ratt">🔗</a>)
+  <table style="width:50%">
+	<tr>
+		<b>
+		<th rowspan="2">
+		  Development<br>
+		  Level:
+		</th>
+		<th colspan="2">
+		  EXP Required:
+		</th>
+		<th colspan="2">
+		  Unlocks:
+		</th>
+		</b>
+	</tr>
+	<tr>
+		<th>
+		  Level:
+		</th>
+		<th>
+		  Cumulative:
+		</th>
+		<th>
+		  Skins:
+		</th>
+		<th>
+		  Skills:
+		</th>
+	</tr>
+	<tr>
+		<td>
+			1
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			0
+		</td>
+		<td>
+			N/A
+		</td>
+		<td>
+			N/A
+		</td>
+	</tr>
+	<tr>
+		<td>
+			2
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			Melon, Aztec, Cavern
+		</td>
+		<td>
+			Scoped Mode, Burst Fire
+		</td>
+	</tr>
+	<tr>
+		<td>
+			3
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			200
+		</td>
+		<td>
+			Guardian, E. Guardian, Redd
+		</td>
+		<td>
+			Single Fire
+		</td>
+	</tr>
+	<tr>
+		<td>
+			4
+		</td>
+		<td>
+			100
+		</td>
+		<td>
+			300
+		</td>
+		<td>
+			Sand, Snowy, Nether
+		</td>
+		<td>
+			Ratt Leap
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Secret
+		</td>
+		<td colspan="2">
+			Conditional*
+		</td>
+		<td>
+			Rat?, The King, Cyborg Rat
+		</td>
+		<td>
+			None
+		</td>
+	</tr>
+</table>
+*Kill a living entity (mob/player) with Ratt while it is on a <a href="https://github.com/Hydraheads/RoundaboutMod/wiki/Wooden-Manor-Chair">Wooden Manor Chair</a>.
 </details>
 <details>
   <summary>Star Platinum</summary>
