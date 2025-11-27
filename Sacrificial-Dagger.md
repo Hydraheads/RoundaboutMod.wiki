@@ -57,4 +57,4 @@
   </tr>
 </table>
 
-Sacrificial Daggers are primarily tools to inflict yourself with [Bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) by right-clicking, but can also be used as weapons to quickly inflict Bleed, similar to [Scissors](https://github.com/Hydraheads/RoundaboutMod/wiki/Scissors).
+Sacrificial Daggers are primarily tools to inflict yourself with [Bleed](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) by right-clicking, but can also be used as weapons to quickly inflict Bleed, similar to [Scissors](https://github.com/Hydraheads/RoundaboutMod/wiki/Scissors). When used to inflict self-damage, 2-3 Blood Splatters are created on surfaces within a 3x3x3 area centered around the player unless they are a [Vampire](url).
