@@ -3,7 +3,7 @@ The mod creator, Hydraheads, has a YouTube channel that hosts trailers and showc
 <table style="width:100%">
   <tr>
     <th colspan=3>
-      Video Trailers
+      Trailers
     </th>
   </tr>
   <tr>
@@ -58,7 +58,7 @@ The mod creator, Hydraheads, has a YouTube channel that hosts trailers and showc
 
   <tr>
     <th colspan=3>
-      Video Showcases
+      Feature Showcases
     </th>
   </tr>
 
