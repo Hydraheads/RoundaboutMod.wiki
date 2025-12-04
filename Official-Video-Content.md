@@ -1,4 +1,6 @@
-The mod creator, Hydraheads, has a YouTube channel that hosts trailers and showcases for major features within Roundabout. This page catalogues official video content for the mod project.
+[JojoveinMC](https://www.youtube.com/@jojoveinmc2283/featured) is an official YouTube channel for the mod operated by Hydraheads, the lead developer of Roundabout. The channel hosts trailers and showcases for major features within the mod. This page catalogs official video content for the mod project.
+
+
 
 <table style="width:100%">
   <tr>
@@ -53,6 +55,37 @@ The mod creator, Hydraheads, has a YouTube channel that hosts trailers and showc
     </td>
     <td>
       Full release trailer for Roundabout, announcing its exit from beta.
+    </td>
+  </tr>
+
+  <tr>
+    <th colspan=3>
+      Dev-logging / Communication
+    </th>
+  </tr>
+
+  <tr>
+    <td rowspan="3">
+      <a href="https://www.youtube.com/watch?v=8TMUtn92PCI"><img alt="BurningQuestions" src="https://github.com/user-attachments/assets/fe63d990-aaf8-471b-b7bc-8b94f06cbd40" width="300"</a>
+    </td>
+    <td colspan="2">
+      <b><a href="https://www.youtube.com/watch?v=8TMUtn92PCI">Answering Your BURNING Questions | Roundabout: The JoJo Mod</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Date:
+    </td>
+    <td>
+      Oct 16, 2025
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Topic:
+    </td>
+    <td>
+      Q&A video in which Hydraheads addresses common questions/confusions and provides insight into the mod's philosophy and future.
     </td>
   </tr>
 
