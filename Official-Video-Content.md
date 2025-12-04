@@ -11,7 +11,7 @@ The mod creator, Hydraheads, has a YouTube channel that hosts trailers and showc
       <a href="https://www.youtube.com/watch?v=63W67MwG2s4&pp=2AYB"><img alt="PreviewTrailer" src="https://github.com/user-attachments/assets/35a0d745-ebb8-4739-9767-c2efcdc9d529" width="300"</a>
     </td>
     <td colspan="2">
-      <b>Roundabout: The Jojo Mod for Minecraft TRAILER</b>
+      <b><a href="https://www.youtube.com/watch?v=63W67MwG2s4&pp=2AYB">Roundabout: The Jojo Mod for Minecraft TRAILER</a></b>
     </td>
   </tr>
   <tr>
@@ -36,7 +36,7 @@ The mod creator, Hydraheads, has a YouTube channel that hosts trailers and showc
       <a href="https://www.youtube.com/watch?v=EWn6nB2SpLo"><img alt="ReleaseTrailer" src="https://github.com/user-attachments/assets/36f9828f-d9a8-4018-bc34-b5fb78c7f3f2" width="300"</a>
     </td>
     <td colspan="2">
-      <b>Roundabout: The JoJo Mod for Minecraft RELEASE Trailer</b>
+      <b><a href="https://www.youtube.com/watch?v=EWn6nB2SpLo">Roundabout: The JoJo Mod for Minecraft RELEASE Trailer</a></b>
     </td>
   </tr>
   <tr>
@@ -67,7 +67,7 @@ The mod creator, Hydraheads, has a YouTube channel that hosts trailers and showc
       <a href=""><img alt="Showcase" src="???" width="300"</a>
     </td>
     <td colspan="2">
-      <b>???</b>
+      <b><a href="">???</a></b>
     </td>
   </tr>
   <tr>
