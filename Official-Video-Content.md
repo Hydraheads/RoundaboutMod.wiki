@@ -1,5 +1,4 @@
-[JojoveinMC](https://www.youtube.com/@jojoveinmc2283/featured) is an official YouTube channel for the mod operated by Hydraheads, the lead developer of Roundabout. The channel hosts trailers and showcases for major features within the mod. This page catalogs official video content for the mod project.
-
+[JojoveinMC](https://www.youtube.com/@jojoveinmc2283/featured) is the official YouTube channel for the mod operated by Hydraheads, the lead developer of Roundabout. The channel hosts trailers and showcases for major features within the mod. This page catalogs official video content for the mod project.
 
 
 <table style="width:100%">
