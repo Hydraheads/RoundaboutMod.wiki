@@ -97,6 +97,156 @@
 
   <tr>
     <td rowspan="3">
+      <a href="https://www.youtube.com/watch?v=1MrrL95xy9o"><img alt="S&WShowcase" src="https://github.com/user-attachments/assets/4eec1516-dcd6-4ca7-9fd9-e567c302ee9b" width="300"</a>
+    </td>
+    <td colspan="2">
+      <b><a href="https://www.youtube.com/watch?v=1MrrL95xy9o">Soft And Wet Showcase | Roundabout: The JoJo Mod</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Date:
+    </td>
+    <td>
+      Sep 22, 2025
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Topic:
+    </td>
+    <td>
+      Soft & Wet Stand Showcase. Demonstrates Soft & Wet's skins, abilities, and applications.
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="3">
+      <a href="https://www.youtube.com/watch?v=W3XYZDZkRKk"><img alt="JusticeShowcase" src="https://github.com/user-attachments/assets/60d871d7-d902-4d27-bbe1-a469c57d6926" width="300"</a>
+    </td>
+    <td colspan="2">
+      <b><a href="https://www.youtube.com/watch?v=W3XYZDZkRKk">Justice Showcase | Roundabout: The JoJo Mod</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Date:
+    </td>
+    <td>
+      Oct 3, 2025
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Topic:
+    </td>
+    <td>
+      Justice Stand Showcase. Demonstrates Justice's skins, abilities, and applications.
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="3">
+      <a href="https://www.youtube.com/watch?v=EYMu3NDF7Ts"><img alt="TuckItemShowcase" src="https://github.com/user-attachments/assets/eea9df8b-8642-4405-bac1-d1f5dd024a2d" width="300"</a>
+    </td>
+    <td colspan="2">
+      <b><a href="https://www.youtube.com/watch?v=EYMu3NDF7Ts">Tuck Overexplains Roundabout Items</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Date:
+    </td>
+    <td>
+      Oct 24, 2025
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Topic:
+    </td>
+    <td>
+      Item Showcase video featuring Tuck and Chloe. Provides descriptions for Meteorite, Stand Arrows, Stand Discs, Harpoons, Locacaca/New Locacaca, Knives, Glaives, the Executioner Axe, Pluck, Cinderella Salons, Aestheticians, Lucky Lipstick, Visages, Scissors, Body Bags, Street Signs, Wire traps, Gasoline, Matches, Coffee Gum, and Bowler Hats. The video also acts to introduce Chloe as a new member of the dev team.
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="3">
+      <a href="https://www.youtube.com/watch?v=hxJsiPd08_8"><img alt="Hey-Ya!Showcase" src="https://github.com/user-attachments/assets/58d22630-09c4-4e9c-9507-5c62c67d53c2" width="300"</a>
+    </td>
+    <td colspan="2">
+      <b><a href="https://www.youtube.com/watch?v=hxJsiPd08_8">Hey Ya! Showcase | Roundabout: The JoJo Mod</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Date:
+    </td>
+    <td>
+      Nov 6, 2025
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Topic:
+    </td>
+    <td>
+      Hey-Ya! Stand Showcase. Demonstrates Hey-Ya!'s skins, abilities, and applications and explains the concept of Secondary Stands.
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="3">
+      <a href="https://www.youtube.com/watch?v=KkwdlqHLiYs"><img alt="StarPlatinumShowcase" src="https://github.com/user-attachments/assets/22f506a6-3ce0-4db5-86a4-b4ef0a0e8599" width="300"</a>
+    </td>
+    <td colspan="2">
+      <b><a href="https://www.youtube.com/watch?v=KkwdlqHLiYs">Star Platinum Showcase! | Roundabout: The JoJo Mod For Minecraft</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Date:
+    </td>
+    <td>
+      Nov 20, 2025
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Topic:
+    </td>
+    <td>
+      Star Platinum Stand Showcase. Demonstrates Star Platinum's skins, abilities, and applications.
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="3">
+      <a href="https://www.youtube.com/watch?v=xn-UjAv1tQ8"><img alt="TheWorldShowcase" src="https://github.com/user-attachments/assets/d96ee5fa-41ce-4506-b83e-a4f20671d405" width="300"</a>
+    </td>
+    <td colspan="2">
+      <b><a href="https://www.youtube.com/watch?v=xn-UjAv1tQ8">The World Showcase! | Roundabout: The JoJo Mod For Minecraft</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Date:
+    </td>
+    <td>
+      Nov 29, 2025
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Topic:
+    </td>
+    <td>
+      The World Stand Showcase. Demonstrates The World's skins, abilities, and applications. Additional context and details for moves shared with Star Platinum can be found in "<a href="https://www.youtube.com/watch?v=KkwdlqHLiYs">Star Platinum Showcase! | Roundabout: The JoJo Mod For Minecraft</a>"
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="3">
       <a href=""><img alt="Showcase" src="???" width="300"</a>
     </td>
     <td colspan="2">
