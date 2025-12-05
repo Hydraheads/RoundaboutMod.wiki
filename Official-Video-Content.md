@@ -10,7 +10,7 @@
   </tr>
   <tr>
     <td rowspan="3">
-      <a href="https://www.youtube.com/watch?v=63W67MwG2s4&pp=2AYB"><img alt="PreviewTrailer" src="https://github.com/user-attachments/assets/35a0d745-ebb8-4739-9767-c2efcdc9d529" width="300"</a>
+      <a href="https://www.youtube.com/watch?v=63W67MwG2s4&pp=2AYB"><img alt="PreviewTrailer" src="https://github.com/user-attachments/assets/35a0d745-ebb8-4739-9767-c2efcdc9d529" height="200"</a>
     </td>
     <td colspan="2">
       <b><a href="https://www.youtube.com/watch?v=63W67MwG2s4&pp=2AYB">Roundabout: The Jojo Mod for Minecraft TRAILER</a></b>
