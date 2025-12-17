@@ -1,7 +1,7 @@
 <table style="width:100%">
   <tr>
   <b>
-    <th rowspan="4">
+    <th rowspan="5">
       <img src="https://github.com/user-attachments/assets/4cddff38-2eba-4e06-b8d8-dd187eafae84" alt="Glaives" width="128"/>
     </th>
     <th>
@@ -86,6 +86,28 @@
       Bleed (00:20)<br>(Bleed II if not wood)
     </td>
   </tr>
+  <tr>
+    <td>
+      <b>Durability:</b>
+    </td>
+    <td>
+      59
+    </td>
+    <td>
+      131
+    </td>
+    <td>
+      250
+    </td>
+    <td>
+      32
+    </td>
+    <td>
+      1561
+    </td>
+    <td>
+      2031
+    </td>
   </tr>
 </table>
 
