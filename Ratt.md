@@ -1,6 +1,6 @@
 Ratt is a long-ranged Main Stand that fires needles that [melt](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#melting) their targets on impact, reducing their maximum HP with each hit.
 
-<img src="https://github.com/user-attachments/assets/2b913d94-5770-4bc2-a46d-13d6c80ee888" height="320"/>
+<img src="https://github.com/user-attachments/assets/edb8b3ff-9f4f-47c9-bf6a-c797c2267473" height="320"/>
 
 # Stand Abilities
 ## Passive Abilities
