@@ -1,17 +1,17 @@
 # Bleed
 <img height="120" alt="Bleed" src="https://github.com/user-attachments/assets/1abedfe6-7da1-433f-b747-a2fb65315c4d" />
 
-The Bleed effect reduces the amount of healing that players get from saturation/eating food. At Level 1, you get 50% less healing from food. At Level 2, 75%. And at level 3, 100%. Bleed is inflicted by [Glaive](https://github.com/Hydraheads/RoundaboutMod/wiki/Glaives) charged-attacks, Knives, Wire Traps, Barbed Wire Traps, Barbed Wire Bunches, and thrown Scissors. It is also inflicted by some stand attacks.
+The Bleed effect reduces the amount of healing that players get from saturation/eating food. At Level 1, you get 50% less healing from food. At Level 2, 75%. And at level 3, 100%. Bleed is inflicted by [Glaive](https://github.com/Hydraheads/RoundaboutMod/wiki/Glaives) charged-attacks, Knives, Wire Traps, Barbed Wire Traps, Barbed Wire Bunches, thrown Scissors, and some stand attacks. Bleed cannot be cleared by drinking Milk.
 
 # Capturing Love
 <img height="120" alt="CapturingLove" src="https://github.com/user-attachments/assets/357546dd-7e6e-4fb1-9da0-1044112cbf5a" />
 
-The Capturing Love effect causes the affected entity to emit particles and have emissive textures, similar to glow squids. In addition, players with the effect receive a Villager trade discount. Capturing Love is applied for 3 minutes when using Lucky Lipstick produced by [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella). The effect can be extended by using Lucky Lipstick or safely removed by drinking milk or lying on a bed, but if the effect runs out of time naturally the [Faceless](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#faceless) effect is applied for 3 minutes.
+The Capturing Love effect causes the affected entity to emit particles and have emissive textures, similar to glow squids. In addition, players with the effect receive a Villager trade discount. Capturing Love is applied for 3 minutes when using Lucky Lipstick produced by [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella). The effect can be extended by using Lucky Lipstick or safely removed by lying on a bed, but if the effect runs out of time naturally the [Faceless](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#faceless) effect is applied for 3 minutes. Capturing Love cannot be cleared by drinking Milk.
 
 # Faceless
 <img height="120" alt="Faceless" src="https://github.com/user-attachments/assets/dfef8e97-5787-46c2-825e-69e3d994730b" />
 
-The Faceless effect causes affected entities to take 15% bonus damage per level and darkens the texture of the effected entity and applies an texture overlay to the face of affected players and zombies. In addition, entities with the effect take more damage from attacks scaling with the effect's potency. The effect is inflicted on players that fail to properly extend or clear the [Capturing Love](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#capturing-love) effect or any entities attacked by [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella)'s "Face Removal Attack."
+The Faceless effect causes affected entities to take 15% bonus damage per level and darkens the texture of the effected entity and applies an texture overlay to the face of affected players and zombies. In addition, entities with the effect take more damage from attacks scaling with the effect's potency. The effect is inflicted on players that fail to properly extend or clear the [Capturing Love](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#capturing-love) effect or any entities attacked by [Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella)'s "Face Removal Attack." Faceless cannot be cleared by drinking Milk.
 
 # Gravity Flip
 <img height="120" alt="GravityFlip" src="https://github.com/user-attachments/assets/5237e7f9-1014-4d25-8b44-d036be643f03" />
@@ -27,7 +27,7 @@ The Hex effect makes the player unable to eat Enchanted Golden Apples and guaran
 # Melting
 <img height="120" alt="Melting" src="https://github.com/user-attachments/assets/fe468776-7f4c-4411-8dac-25333925dfdd" />
 
-The effect is inflicted by [Ratt](https://github.com/Hydraheads/RoundaboutMod/wiki/Ratt) when hit by one of its darts. Each dart landed increases the potency of the effect and resets the duration timer. Each level of Melting reduces maximum health by 1, and, at Melting VII and above, movement speed is reduced by 30%. Cosmetically, entities with the Melting effect will constantly emit pale droplets.
+The effect is inflicted by [Ratt](https://github.com/Hydraheads/RoundaboutMod/wiki/Ratt) when hit by one of its darts. Each dart landed increases the potency of the effect and resets the duration timer. Each level of Melting reduces maximum health by 1, and, at Melting VII and above, movement speed is reduced by 30%. Cosmetically, entities with the Melting effect will constantly emit pale droplets. Melting cannot be cleared by drinking Milk.
 
 # Stand Virus
 <img height="120" alt="StandVirus" src="https://github.com/user-attachments/assets/bda0bf7f-9d27-4fa4-8466-18243bf424d2" />
