@@ -4,8 +4,27 @@
     <th rowspan="4">
       <img src="https://github.com/user-attachments/assets/4cddff38-2eba-4e06-b8d8-dd187eafae84" alt="Glaives" width="128"/>
     </th>
-    <th colspan="7">
-      Damage:
+    <th>
+      <br/>
+    </th>
+    <th>
+      Wood
+    </th>
+    <th>
+      Stone
+    </th>
+    <th>
+      Iron
+    </th>
+    <th>
+      Gold
+    </th>
+    <th>
+      Diamond
+    </th>
+    <th>
+      Netherite
+    </th>
     </th>
     <th rowspan="2">
       Effects:
@@ -13,33 +32,11 @@
   </b>
   </tr>
   <tr>
-  <b>
-    <th>
-      <br/>
-    </th>
-    <td>
-      Wood
-    </td>
-    <td>
-      Stone
-    </td>
-    <td>
-      Iron
-    </td>
-    <td>
-      Gold
-    </td>
-    <td>
-      Diamond
-    </td>
-    <td>
-      Netherite
-    </td>
-  </b>
+
   </tr>
   <tr>
-    <td>
-      <b>Basic:</b>
+    <td align="center">
+      <b>Damage:</b>
     </td>
     <td>
       5
@@ -64,8 +61,8 @@
     </td>
   </tr>
   <tr>
-    <td>
-      <b>Charged:</b>
+    <td align="center">
+      <b>Damage:</b><br>(Charged)
     </td>
     <td>
       9
@@ -88,6 +85,7 @@
     <td>
       Bleed (00:20)<br>(Bleed II if not wood)
     </td>
+  </tr>
   </tr>
 </table>
 
