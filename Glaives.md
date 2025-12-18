@@ -26,13 +26,10 @@
       Netherite
     </th>
     </th>
-    <th rowspan="2">
+    <th>
       Effects:
     </th>
   </b>
-  </tr>
-  <tr>
-
   </tr>
   <tr>
     <td align="center">
@@ -108,6 +105,9 @@
     <td>
       2031
     </td>
+  <tr>
+    <br>
+  </tr>
   </tr>
 </table>
 
