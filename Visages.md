@@ -174,7 +174,7 @@ When equipped in the Visage slot of the Power Inventory, Character Visages chang
 <br><b>Kakyoin Visage</b><br><sub>《Noriaki Kakyoin》</sub></p>
     </td>
     <td>
-      <img src="" alt="KakyoinModel" height="180"/>
+      <img src="https://github.com/user-attachments/assets/a41d2b74-2d67-4bb9-a9af-45d6647f6da4" alt="KakyoinModel" height="180"/>
     </td>
     <td>
       None
@@ -223,6 +223,18 @@ When equipped in the Visage slot of the Power Inventory, Character Visages chang
     </td>
     <td>
       <img src="https://github.com/user-attachments/assets/fb9f69e2-b7e6-4a6b-9ff7-3c043f06ea21" alt="SpeedwagonModel" height="180"/>
+    </td>
+    <td>
+      None
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <p align="center"><img src="https://github.com/user-attachments/assets/d0e274bb-bd62-480d-b840-d9e10c42ef17" alt="SPWVisage" height="128"/>
+<br><b>Speedwagon<br>Foundation Visage</b><br><sub>《Employee》</sub></p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/de810d4c-59d1-4993-9d7b-56e374eeaf46" alt="SPWModel" height="180"/>
     </td>
     <td>
       None
