@@ -48,7 +48,10 @@ While Scope is active, Star Platinum gains the ability to snatch incoming projec
 Briefly winds up, slowing the player, before extending two fingers to pierce all mobs in a straight line up to 8 blocks away, bypassing shields and inflicting [Bleed II](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) for 10 seconds. Left-clicking during the wind-up instantly performs the attack, dealing damage proportional to the time charged, but with weaker or no Bleed. Being hit during the wind-up will cancel the move.
 
 ### Impale
-Winds up for 1.4 seconds before performing a savage punch that inflicts moderate damage, knockback, and [Bleed III](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed), and can even disable Shields. Impale has a short range of only 3 blocks but increases crouched movement speed to match walking speed while active to compensate. Left-clicking during the wind-up instantly performs a "Star Blitz" uppercut attack, dealing 5 base damage and disabling shields, but inflicting no Bleed. Being hit during the wind-up will cancel the move.
+Winds up for 1.4 seconds before performing a savage punch that inflicts moderate damage, knockback, and [Bleed III](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed), and can even disable Shields. Impale has a short range of only 3 blocks but increases crouched movement speed to match walking speed while active to compensate. Being hit during the wind-up will cancel the move.
+
+#### Star Blitz
+Left-clicking during the wind-up for Impale instantly performs a "Star Blitz" uppercut attack, dealing 5 base damage and disabling shields, but inflicting no Bleed.
 
 ### Dash
 Grants a brief burst of speed in a single direction. When timed with a jump, the dash travels farther but has a longer cooldown. Shares a cooldown with Stand Leap.
