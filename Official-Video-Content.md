@@ -246,12 +246,39 @@
 
   <tr>
     <td rowspan="3">
-      <a href=""><img alt="Showcase" src="???" width="300"</a>
+      <a href="https://www.youtube.com/watch?v=T1BRWiciZRE&lc=UgzDG8-9mTfXbOx9Rd14AaABAg.AQgA5zM3ME4AQj0u-e4M1z"><img alt="Walking Heart Showcase" src="https://github.com/user-attachments/assets/88b14e35-c041-428a-bfe9-417cc854b810" width="300"</a>
+    </td>
+    <td colspan="2">
+      <b><a href="https://www.youtube.com/watch?v=T1BRWiciZRE&lc=UgzDG8-9mTfXbOx9Rd14AaABAg.AQgA5zM3ME4AQj0u-e4M1z">Walking Heart Showcase | Roundabout: The JoJo Mod</a></b>
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+      Date:
+    </td>
+    <td>
+      Dec 11, 2025
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Topic:
+    </td>
+    <td>
+      Walking Heart Stand Showcase. Demonstrates Walking Heart's skins, abilities, and applications.
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="3">
+      <a href=""><img alt="" src="" width="300"</a>
     </td>
     <td colspan="2">
       <b><a href="">???</a></b>
     </td>
   </tr>
+
   <tr>
     <td>
       Date:
