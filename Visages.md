@@ -10,7 +10,9 @@ When applied in the Visage slot of the Power Inventory, the Glass Visage hides t
 ???
 
 # Character Visages
-When equipped in the Visage slot of the Power Inventory, Character Visages change the wearer's playermodel to mimic the character. Visages that are "Compatible with Voice Slot" visage is placed in the Voice Slot, various sounds will be replaced with ones related to the character.
+When equipped in the Visage slot of the Power Inventory, Character Visages change the wearer's playermodel to mimic the character. 
+
+Visages that are "Compatible with Voice Slot" can be equipped , various sounds will be replaced with ones related to the character.
 
 <table style="width:100%">
   <tr>
