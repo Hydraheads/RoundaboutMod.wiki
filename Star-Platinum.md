@@ -39,7 +39,10 @@ Activating Power Grab while facing any non-boss entity will allow you to pick it
 Sends Star Platinum floating forward, tracking the movement of the cursor. In this state, Star Platinum can freely pass through Iron Bars and Glass Panes. If Star Platinum reaches a dropped item, it will pick it up, ignoring pickup delay, making it useful for quickly retrieving thrown weapons. Reaching an interactable object, such as a door or button, will cause Star Platinum to perform a right-click action on it. Upon performing a task or hitting a block, Star Platinum will return to the user.
 
 ### Scoping and Sniping
-Pressing Z while Star Platinum is blocking or holding something triggers Scope, zooming the camera like a Spyglass. While zoomed, you also gain a Night Vision-like effect, making it useful for mining. Scope has three levels of zoom that you can cycle through by repeatedly pressing Z. Unlike The World, objects thrown using Star Platinum's Power Throw retain their speed and ignore gravity for a few seconds, allowing you to snipe mobs from a distance with perfect accuracy when combined with Scope.
+Pressing Z while Star Platinum is blocking or holding something triggers Scope, zooming the camera like a Spyglass. While zoomed, you can also see clearly in the dark, similar to Night Vision, making it useful for mining. Scope has three levels of zoom that you can cycle through by repeatedly pressing Z, giving it great utility for spotting faraway objects and precisely throwing objects.
+
+#### Guardian
+While Scope is active, Star Platinum gains the ability to snatch incoming projectiles out of the air in front of the user, allowing them to be thrown back.
 
 ### Star Finger
 Briefly winds up, slowing the player, before extending two fingers to pierce all mobs in a straight line up to 8 blocks away, bypassing shields and inflicting [Bleed II](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) for 10 seconds. Left-clicking during the wind-up instantly performs the attack, dealing damage proportional to the time charged, but with weaker or no Bleed. Being hit during the wind-up will cancel the move.
@@ -60,6 +63,9 @@ Causes your stand to dampen the impact of a fall, absorbing most fall damage. Mo
 
 ### Vaulting
 If facing a ledge in midair, your stand grabs it and pulls you up. Useful for climbing trees or making risky jumps.
+
+### Super Inhale
+Causes Star Platinum to suck in air continuously, pulling items, experience, mobs, and players towards the user. If used on a summoned Justice, it will gradually shrink before being completely inhaled, dealing suffocation damage to its user and disabling its abilities.
 
 ### Time Stop
 When first activated, begins charging a Time Stop. Retriggering the ability or allowing it to fully charge halts the flow of time. The longer it’s charged, the longer time remains stopped, but charging too long risks being hit and canceling the ability. Retriggering the ability while time is stopped resumes its flow. The cooldown increases with the duration of the Time Stop, as well as the actions taken during it (attacking, eating, and setting up projectiles all increase the cooldown).
