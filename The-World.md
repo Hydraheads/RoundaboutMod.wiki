@@ -3,6 +3,10 @@ The World is a powerful, close-ranged Main Stand similar to Star Platinum, but i
 <img src="https://github.com/user-attachments/assets/9c303563-508e-4b23-bb10-c6e69fd0fa87" height="320"/>
 
 # Stand Abilities
+## Passive Abilities
+### Oxygen Tanks
+While The World is summoned, users gain an additional oxygen bar, doubling their effective oxygen capacity before drowning. The World’s oxygen supply is depleted before and restored after the player’s. The World must be summoned for its oxygen tanks to be used or refilled.
+
 ## Skills
 ### Punch
 Throws a stand punch. If held or pressed repeatedly, a combo of up to 3 punches can be performed with the final hit having boosted damage, knockback, and guard-breaking. The punch cooldown is increased if the third punch is thrown.
