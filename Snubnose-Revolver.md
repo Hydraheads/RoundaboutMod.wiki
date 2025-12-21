@@ -64,6 +64,6 @@
 
 The Snubnose Revolver is a firearm that fires Revolver Ammunition. 
 
-As a firearm, it can be fired repeatedly on intervals until emptied, firing fast-moving bullets that excel at dealing damage and inflicting Bleed over moderate to long distances. Like other firearms, the Snubnose Revolver must be reloaded by shift right-clicking, but switching the selected slot or taking damage during this process will cancel the reload. 
+As a firearm, it can be fired repeatedly at intervals until emptied, firing fast-moving bullets that excel at dealing damage and inflicting Bleed over moderate to long distances. Like other firearms, the Snubnose Revolver must be reloaded by shift right-clicking, but switching the selected slot or taking damage during this process will cancel the reload. 
 
 Snubnose Revolver bullets can damage targets during invincibility frames at the cost of 1 base damage.
