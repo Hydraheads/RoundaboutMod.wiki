@@ -64,6 +64,6 @@
 
 The Jackal Rifle is a firearm that fires Rifle Ammunition. 
 
-As a firearm, it fires fast-moving bullets that excel at dealing damage and inflicting Bleed over moderate to long distances. Like other firearms, the Jackal Rifle must be reloaded by shift right-clicking, but switching the selected slot or taking damage during this process will cancel the reload. 
+Unlike other firearms, the bullets fired from a Jackal Rifle move 50% faster than normal and deal damage proportional to the time they are allowed to fly, dealing up to 28 base damage if allowed to fly for 7+ ticks (0.35s) before hitting a target. The Jackal Rifle can only hold a single round, demanding it be reloaded by shift right-clicking after each shot. Switching the selected slot or taking damage while reloading will cancel the process. 
 
-Bullets fired from a Jackal Rifle fly 50% faster than normal and deal more damage the longer they fly, dealing up to 28 base damage if allowed to fly for 7+ ticks (0.35s) before striking a target. All firearms deal reduced damage when fired in stopped time, but Jackal Rifle shots are the most severely affected, with their maximum damage reduced to 3.7 (86.8% reduction).
+All firearms deal reduced damage when fired in stopped time, but Jackal Rifle shots are the most severely affected, with their maximum damage reduced to 3.7 (86.8% reduction).
