@@ -62,7 +62,7 @@
   </tr>
 </table>
 
-The Colt Revolver is a firearm that fires Revolver Ammunition. 
+The Colt Revolver is a firearm that fires [Revolver Ammunition](https://github.com/Hydraheads/RoundaboutMod/wiki/Revolver-Ammunition). 
 
 As a firearm, it can be fired repeatedly at intervals until emptied, firing fast-moving bullets that excel at dealing damage and inflicting Bleed over moderate to long distances. Like other firearms, the Colt Revolver must be reloaded by shift right-clicking, but switching the selected slot or taking damage during this process will cancel the reload. 
 
