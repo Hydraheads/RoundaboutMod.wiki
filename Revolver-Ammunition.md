@@ -16,4 +16,6 @@
   </tr>
 </table>
 
-Revolver Ammunition is a consumable item used to load revolvers, including the [Snubnose Revolver](https://github.com/Hydraheads/RoundaboutMod/wiki/Snubnose-Revolver) and [Colt Revolver](https://github.com/Hydraheads/RoundaboutMod/wiki/Colt-Revolver). Once fired, bullets cannot be retrieved.
+Revolver Ammunition is a consumable item used to load revolvers, including the [Snubnose Revolver](https://github.com/Hydraheads/RoundaboutMod/wiki/Snubnose-Revolver) and [Colt Revolver](https://github.com/Hydraheads/RoundaboutMod/wiki/Colt-Revolver). 
+
+Once fired, bullets cannot be retrieved.
