@@ -2,7 +2,7 @@
   <tr>
   <b>
     <th rowspan="6">
-      <img src="https://github.com/user-attachments/assets/e6885ec3-a49e-43d6-abd0-90aad531323b" alt="RevolverAmmo" width="128"/>
+      <img src="https://github.com/user-attachments/assets/e6885ec3-a49e-43d6-abd0-90aad531323b" alt="SMGAmmo" width="128"/>
     </th>
     <th>
       Recipe:
@@ -11,7 +11,7 @@
   </tr>
   <tr>
     <td rowspan="4">
-      <img src="https://github.com/user-attachments/assets/5a0bb78c-298e-4978-915b-4147d95b71f5" alt="RevolverAmmoRecipe" height="128"/>
+      <img src="https://github.com/user-attachments/assets/5a0bb78c-298e-4978-915b-4147d95b71f5" alt="SMGAmmoRecipe" height="128"/>
     </td>
   </tr>
 </table>
