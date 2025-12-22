@@ -62,7 +62,7 @@
   </tr>
 </table>
 
-The Tommy Gun is a firearm that fires Submachine Gun Ammunition. 
+The Tommy Gun is a firearm that fires [Submachine Gun Ammunition](https://github.com/Hydraheads/RoundaboutMod/wiki/Submachine-Gun-Ammunition). 
 
 As a firearm, it can be fired repeatedly at intervals until emptied, firing fast-moving bullets that excel at dealing damage and inflicting Bleed over moderate to long distances. Like other firearms, the Tommy Gun must be reloaded by shift right-clicking, but switching the selected slot or taking damage during this process will cancel the reload. 
 
