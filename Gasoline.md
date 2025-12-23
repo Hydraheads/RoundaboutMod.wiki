@@ -2,14 +2,71 @@
 <table style="width:100%">
   <tr>
   <b>
-    <th rowspan="2">
+    <th rowspan="5">
       <img height="128" alt="gasoline_can" src="https://github.com/user-attachments/assets/e97cef9e-43f3-449d-b817-6ce448041dc9" />
     </th>
     <th>
       Recipe:
     </th>
+    <th colspan="2">
+      Attributes:
+    </th>
     <th>
-      Tiles:
+      Effects:
+    </th>
+  </b>
+  </tr>
+  <tr>
+    <td rowspan="4">
+      <img height="128" alt="Gasoline_Recipe" src="https://github.com/user-attachments/assets/060ca6aa-688e-4cf7-b871-9e206bb82e96" />
+    </td>
+    <td>
+      <b>Damage:</b><br><sub>(Thrown Can)</sub>
+    </td>
+    <td>
+      ???
+    </td>
+    <td>
+      Gasoline-Doused (00:??)<br><sub>Pseudo-effect</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Damage:</b><br><sub>(Splatter Explosion)</sub>
+    </td>
+    <td>
+      ???
+    </td>
+    <td rowspan="2">
+      Burning (00:??)<br><sub>Pseudo-effect</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Damage:</b><br><sub>(Doused Explosion)</sub>
+    </td>
+    <td>
+      ???
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Cooldown:</b>
+    </td>
+    <td>
+      ???
+    </td>
+  </tr>
+</table>
+
+The Gasoline Can is a medium-range throwing weapon that bounces 3 times, creating Gasoline Splatters and dousing nearby entities in gasoline wherever it lands. Upon hitting an entity, Gasoline Cans deal 2 damage and douse the target. Entities doused in gasoline will take significant damage and catch on fire if hit by a source of flame such as a [Match](https://github.com/Hydraheads/RoundaboutMod/wiki/Match), fire, or a flaming projectile. Gasoline can be rinsed off by entering water.
+
+# Gasoline Splatter
+<table style="width:100%">
+  <tr>
+  <b>
+    <th rowspan="2">
+      <img height="128" alt="gasoline_Splatter" src="https://github.com/user-attachments/assets/70600215-6ddf-4dc2-b712-a58bae18d3b5"/>
     </th>
     <th>
       Splash Pattern:
@@ -18,17 +75,12 @@
   </tr>
   <tr>
     <td>
-      <img height="128" alt="Gasoline_Recipe" src="https://github.com/user-attachments/assets/060ca6aa-688e-4cf7-b871-9e206bb82e96" />
-    </td>
-    <td rowspan="4" align="center">
-      <img height="128" alt="gasoline_tiles" src="https://github.com/user-attachments/assets/704d52ad-1bd8-4e9d-967e-668da770a41f" />
-    <td rowspan="3">
-      <img height="128" alt="gasoline_splash" src="https://github.com/user-attachments/assets/a26766cb-db93-4d87-9f7e-8214a7173a4b" />
+      <img height="128" alt="gasoline_splash" src="https://github.com/user-attachments/assets/6f0b6cec-6ffb-48aa-b138-865ef600b0f2" />
     </td>
   </tr>
 </table>
 
-The Gasoline Can is a medium-range throwing weapon that bounces 3 times, creating Gasoline Splatters and dousing nearby entities in gasoline wherever it lands. Upon hitting an entity, Gasoline Cans deal 2 damage and douse the target. Entities doused in gasoline will take significant damage and catch on fire if hit by a source of flame such as a [Match](https://github.com/Hydraheads/RoundaboutMod/wiki/Match), fire, or a flaming projectile. Gasoline can be rinsed off by entering water.
+???
 
 # Bucket of Gasoline Splatter
 <table style="width:100%">
