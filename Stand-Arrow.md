@@ -40,8 +40,8 @@ Stand Arrows have 5 uses before they must be repaired by combining the arrow wit
 ![Stand Arrow Menu](https://github.com/user-attachments/assets/3b1b5b64-0cf9-4c4b-b9e6-ea3d80169139)
 
 Roundabout stands are categorized into 2 types:
-* **Main Stands:** More combat-focused, have a leveling system, a larger number of abilities, and require 15 XP levels to obtain (Star Platinum and Magician's Red)
-* **Secondary Stands:** Have no leveling system, a smaller ability set, more noncombatant abilities, and require 0 XP to obtain (Cinderella, Hey-Ya, and Mr. President)
+* **Main Stands:** More combat-focused, have a leveling system, a larger number of abilities, and require 15 XP levels to obtain ([Star Platinum](https://github.com/Hydraheads/RoundaboutMod/wiki/Star-Platinum) and [Magician's Red](https://github.com/Hydraheads/RoundaboutMod/wiki/Magician's-Red))
+* **Secondary Stands:** Have no leveling system, a smaller ability set, more noncombatant abilities, and require 0 XP to obtain ([Cinderella](https://github.com/Hydraheads/RoundaboutMod/wiki/Cinderella), [Hey Ya!](https://github.com/Hydraheads/RoundaboutMod/wiki/Hey-Ya!), and Mr. President)
 
 ## Worthiness
 Worthiness determines if a player or mob can obtain a stand by using a Stand Arrow. If an unworthy mob is struck by a Stand Arrow, they will contract the [Stand Virus](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#stand-virus) effect. Player worthiness and Mob worthiness behave differently:
