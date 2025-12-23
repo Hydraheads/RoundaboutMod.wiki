@@ -1,4 +1,3 @@
-# Stand Arrow
 ![StandDisc](https://github.com/user-attachments/assets/6309c5e6-b419-4058-9e99-3f2d0c19f88a)
 ![StandDiscCraft](https://github.com/user-attachments/assets/957f64e9-23d9-4b6b-a956-3dbfa40adcbb)
 ![StandDiscSP](https://github.com/user-attachments/assets/3976369a-f4ae-49f9-87ba-f06b303db843)
