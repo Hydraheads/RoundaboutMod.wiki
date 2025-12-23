@@ -8,6 +8,9 @@
       Recipe:
     </th>
     <th>
+      Repair:
+    </th>
+    <th>
       Effects:
     </th>
   </b>
@@ -15,6 +18,8 @@
   <tr>
     <td rowspan="4">
       <img src="https://github.com/user-attachments/assets/59b28fd6-80b3-49f0-860b-bfecb1666dfb" alt="StandArrowRecipe" height="128"/>
+    </td>
+    <td rowspan="4">
       <img src="https://github.com/user-attachments/assets/bfcfd303-99c7-4c89-9f6f-aed011483bd0" alt="StandArrowRepair" height="128"/>
     </td>
     <td rowspan="2">
