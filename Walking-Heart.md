@@ -7,6 +7,9 @@ Walking Heart is a Main Stand that elongates the heels of its user, allowing the
 ### Firm Swing
 Makes all melee attacks critical while heels are planted by the "Heel Plant" skill.
 
+### Fall Absorb
+Fall damage taken by the user is halved.
+
 ## Skills
 ### Attack Mode
 Raises a leg forward, preparing to extend your heel as an attack, but preventing movement. Pressing left or right click will extend the heel, dealing damage and inflicting [Bleed I](https://github.com/Hydraheads/RoundaboutMod/wiki/Potion-Effects#bleed) for 15 seconds. While in Attack Mode, a meter replaces the EXP bar and gradually drains, decreasing significantly with each attack. When the meter is empty, no more kicks can be performed, and Attack Mode ends automatically. It cannot be reactivated until the meter is full. Kicks performed with left click cause knockback, while right-click kicks pull targets closer when struck. This attack can hit targets through walls.
