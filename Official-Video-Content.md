@@ -272,7 +272,85 @@
 
   <tr>
     <td rowspan="3">
-      <a href=""><img alt="" src="" width="1200"</a>
+      <a href="https://www.youtube.com/watch?v=FhKncTO-GY8"><img alt="CinderellaShowcase" src="https://github.com/user-attachments/assets/d74d0135-c0b8-4fa1-8085-c3fc03f8d2f6" width="1200"</a>
+    </td>
+    <td colspan="2">
+      <b><a href="https://www.youtube.com/watch?v=FhKncTO-GY8">Cinderella Showcase | Roundabout: The JoJo Mod</a></b>
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+      Date:
+    </td>
+    <td>
+      Dec 27, 2025
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Topic:
+    </td>
+    <td>
+      Cinderella Stand Showcase. Demonstrates Cinderella's abilities and applications with additional focus on Visages, Salons, and Aesthetician NPCs.
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="3">
+      <a href="https://www.youtube.com/watch?v=uq93hq7FD8g"><img alt="AchtungBabyShowcase" src="https://github.com/user-attachments/assets/4faec5a3-d0e2-479a-84c5-a8b4c349dc0c" width="1200"</a>
+    </td>
+    <td colspan="2">
+      <b><a href="https://www.youtube.com/watch?v=uq93hq7FD8g">Achtung Baby Showcase | Roundabout: The JoJo Mod</a></b>
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+      Date:
+    </td>
+    <td>
+      Jan 1, 2026
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Topic:
+    </td>
+    <td>
+      Achtung Baby Stand Showcase. Demonstrates Achtung Baby's abilities, and applications.
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="3">
+      <a href="https://www.youtube.com/watch?v=3vTFnyligpY"><img alt="TimeStopShaders" src="https://github.com/user-attachments/assets/d4b658df-5642-4cec-831a-00a67235ca7b" width="1200"</a>
+    </td>
+    <td colspan="2">
+      <b><a href="https://www.youtube.com/watch?v=3vTFnyligpY">Roundabout: New Time Stop Shaders</a></b>
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+      Date:
+    </td>
+    <td>
+      Jan 10, 2026
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Topic:
+    </td>
+    <td>
+      Hydra shows off newly-added Time Stop VFX shaders made by goldengate9.
+    </td>
+  </tr>
+
+  <tr>
+    <td rowspan="3">
+      <a href=""><img alt="???" src="" width="1200"</a>
     </td>
     <td colspan="2">
       <b><a href="">???</a></b>
