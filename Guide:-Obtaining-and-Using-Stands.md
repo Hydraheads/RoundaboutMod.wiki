@@ -1,4 +1,4 @@
-Stands are an essential part of Roundabout: The JoJo Mod. There are currently [11 stands](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Roster) in the mod, 6 Main Stands and 5 Secondary Stands, with many more planned for the future. You can get a stand by crafting a [Stand Arrow](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Arrow) and using 15 levels of experience (or for free if obtaining a Secondary Stand).
+Stands are an essential part of Roundabout: The JoJo Mod. There are currently [12 stands](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Roster) in the mod, 7 Main Stands and 5 Secondary Stands, with many more planned for the future. You can get a stand by crafting a [Stand Arrow](https://github.com/Hydraheads/RoundaboutMod/wiki/Stand-Arrow) and using 15 levels of experience (or for free if obtaining a Secondary Stand).
 
 
 ***
