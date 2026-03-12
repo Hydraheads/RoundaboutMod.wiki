@@ -38,10 +38,10 @@ Begins charging a powerful ankh made of flames that gains power, knockback, and 
 Reactivating the ability while an ankh is held will fire it forward. Ankhs explode on impact, dealing direct/splash damage as well as applying knockback and setting targets and terrain on fire.
 
 #### Concealed Crossfire Hurricane
-Pressing "C" while and ankh is held will send it into the ground. Underground ankhs will track the last target attacked and explode once it reaches them.
+While holding a block in your hand and having an ankh held, pressing "Z" will conceal it in the block and send it slowly drifting forward. If it hits a mob or block, it will harmlessly break, but, if attacked by someone other than the user, it will explode dealing heavy damage and igniting them.
 
 #### Crossfire Hurricane Variation
-While holding a block in your hand and having an ankh held, pressing "Z" will conceal it in the block and send it slowly drifting forward. If it hits a mob or block, it will harmlessly break, but, if attacked by someone other than the user, it will explode dealing heavy damage and igniting them.
+Pressing "C" while and ankh is held will send it into the ground. Underground ankhs will track the last target attacked and explode once it reaches them.
 
 ### Crossfire Hurricane Special
 Creates a 2-block radius ring of fire around the user and prepares 4 flame ankhs that will orbit the player for several seconds. Pressing "X" while an ankh is orbiting you will fire it in the direction faced.
